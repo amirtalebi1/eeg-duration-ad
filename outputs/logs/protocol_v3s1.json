@@ -1,0 +1,162 @@
+{
+  "created_utc": "2026-11-30T13:21:18+00:00",
+  "config_hash": "e6d14f597e49ba35e10e693bcbf05d11b756034419c8c80433bec5d1df84c7f4",
+  "config": {
+    "run_tag": "v3s1",
+    "feature_sets": {
+      "N0_car_spectral_coh": {
+        "blocks": [
+          "B",
+          "S",
+          "K"
+        ],
+        "n_features": 1539
+      },
+      "N1_car_coh_icoh": {
+        "blocks": [
+          "B",
+          "S",
+          "K",
+          "I"
+        ],
+        "n_features": 2394
+      },
+      "N4_car_derived": {
+        "blocks": [
+          "B",
+          "S",
+          "D"
+        ],
+        "n_features": 1194
+      },
+      "N5_car_coh_icoh_derived_cx": {
+        "blocks": [
+          "B",
+          "S",
+          "K",
+          "I",
+          "D",
+          "X"
+        ],
+        "n_features": 2961
+      },
+      "N2_car_coh_subband": {
+        "blocks": [
+          "B",
+          "S",
+          "K",
+          "SC"
+        ],
+        "n_features": 2907
+      },
+      "N3_car_spectral_complexity": {
+        "blocks": [
+          "B",
+          "S",
+          "X"
+        ],
+        "n_features": 741
+      },
+      "N6_car_all": {
+        "blocks": [
+          "B",
+          "S",
+          "K",
+          "W",
+          "I",
+          "SC",
+          "K2",
+          "D",
+          "X"
+        ],
+        "n_features": 6039
+      }
+    },
+    "models": {
+      "lr": {
+        "grid": {
+          "clf__C": [
+            0.0001,
+            0.001,
+            0.01,
+            0.1,
+            1.0,
+            10.0,
+            100.0
+          ]
+        },
+        "uses_sample_weights": true
+      },
+      "lda": {
+        "grid": {},
+        "uses_sample_weights": false
+      },
+      "xgb": {
+        "grid": {
+          "clf__max_depth": [
+            2,
+            3,
+            4
+          ]
+        },
+        "uses_sample_weights": true
+      },
+      "et": {
+        "grid": {
+          "clf__max_depth": [
+            3,
+            6,
+            null
+          ]
+        },
+        "uses_sample_weights": true
+      },
+      "rf": {
+        "grid": {
+          "clf__max_depth": [
+            3,
+            6,
+            null
+          ]
+        },
+        "uses_sample_weights": true
+      }
+    },
+    "feature_selection": {
+      "method": "SelectKBest(f_classif) inside every training fold",
+      "k_grid": [
+        100,
+        300,
+        800
+      ]
+    },
+    "inner_cv": {
+      "splits": 5,
+      "repeats": 2,
+      "grouped_by_participant": true,
+      "criterion": "participant-level AUC of mean segment probability"
+    },
+    "outer_cv": {
+      "n_splits": 5,
+      "n_repeats": 10,
+      "seed": 42,
+      "participant_level": true
+    },
+    "primary_pipeline_rule": "highest mean inner-CV AUC (training participants only)",
+    "nested_selection_pool": "all pipelines of this run, chosen per outer split by inner AUC",
+    "stage2_rule": "the three pipelines with the highest mean inner AUC are rerun with 50 outer repetitions; permutation test and retraining bootstrap apply to the primary pipeline only",
+    "seed": 42,
+    "input_sha256": {
+      "features_247.csv": "01acfc98a3bf53035846976462298917f49039df6db4e55efc7bd8667dc6fc3c",
+      "features_extended_30s.csv": "6b8af14fb9294a376937a95fe1f9057a67fb2570c364da061c9b1d2536edfc68",
+      "features_car_30s.csv": "3ddd1a92a23a232a3a1eaf7fe9b0e02131f9c81c303ad8ff60df1b7ee53e5ef3",
+      "features_extra_car_30s.csv": "3b3aac1a82d149949f02cac9a57b9b2443acd34379024ae0d96fcb72cf67df67",
+      "features_derived_car_30s.csv": "9ae8ac8b9f757dc8c867ef08d4c469f0de4f477a72df39222e1ffbf4fd92213a"
+    },
+    "module_sha256": {
+      "modeling_v3.py": "0c70ff50df0a9b6bf9e35b9960c5320baa7e710f76e7dabd30ecd5b9068090f8",
+      "modeling.py": "e809e5eeae4ba84fa4e57c9bc57724e142af4e528328eb7450a081359ac53001",
+      "evaluation.py": "59a3f3e5190f5551352a920a298ad30de4645d84f22921fa362cddb272e76431"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Paired comparison of the primary pipeline with the other finalists (exploratory, no multiplicity correction).}
+\label{tab:finalists}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llccc}
+\toprule
+Comparison & Metric & Window & Difference [95\% CI] & p (bootstrap) \\
+\midrule
+N2 / xgb minus N6 / xgb & roc\_auc & 30 s & 0.005 [0.000, 0.010] & 0.033 \\
+N2 / xgb minus N6 / xgb & roc\_auc & 240 s & 0.002 [$-$0.002, 0.009] & 0.361 \\
+N2 / xgb minus N6 / xgb & brier & 30 s & $-$0.005 [$-$0.010, $-$0.001] & 0.016 \\
+N2 / xgb minus N6 / xgb & brier & 240 s & $-$0.002 [$-$0.006, 0.002] & 0.505 \\
+N2 / xgb minus N0 / xgb & roc\_auc & 30 s & 0.012 [$-$0.000, 0.026] & 0.053 \\
+N2 / xgb minus N0 / xgb & roc\_auc & 240 s & 0.016 [0.003, 0.032] & 0.010 \\
+N2 / xgb minus N0 / xgb & brier & 30 s & $-$0.009 [$-$0.020, 0.001] & 0.086 \\
+N2 / xgb minus N0 / xgb & brier & 240 s & $-$0.011 [$-$0.023, $-$0.001] & 0.028 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

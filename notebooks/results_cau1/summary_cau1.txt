@@ -1,0 +1,47 @@
+AD+CN recordings: 689
+  100/689  7 s
+  200/689  14 s
+  300/689  21 s
+  400/689  28 s
+  500/689  35 s
+  600/689  41 s
+
+=== QC gate: max(AUC, 1-AUC) of each recording property, AD vs CN ===
+(gate rule from ds004504/BrainLat: fail if a property > ~0.75; age and
+ rel_alpha_INFO are shown for information, rel_alpha is a disease signal)
+set                  S8_all  S8_agematched  S240_all  S240_agematched
+n_AD                119.000         88.000    29.000           17.000
+n_CN                174.000         88.000    28.000           17.000
+age_AD               73.900         70.800    74.100           69.900
+age_CN               65.300         70.800    66.800           69.600
+age                   0.750          0.506     0.735            0.509
+dur_s                 0.748          0.672     0.635            0.595
+med_abs_uV            0.579          0.542     0.530            0.517
+med_ch_sd_uV          0.620          0.594     0.611            0.609
+avgref_idx            0.551          0.532     0.586            0.516
+hf41_48_over_31_39    0.637          0.641     0.642            0.720
+line60_over_31_39     0.646          0.644     0.693            0.657
+n_seg                 0.534          0.519     0.601            0.651
+n_montage_ev          0.504          0.506       NaN              NaN
+n_filter_ev           0.510          0.511     0.518              NaN
+n_artifact_ev         0.641          0.618     0.593            0.631
+rel_alpha_INFO        0.724          0.770     0.741            0.682
+
+Medians by group (S8_agematched):
+group                    AD       CN
+age                  73.000   73.000
+dur_s               887.000  839.000
+med_abs_uV            7.000    7.000
+med_ch_sd_uV         11.406    9.800
+avgref_idx            0.125    0.120
+hf41_48_over_31_39    0.562    0.497
+line60_over_31_39     0.067    0.045
+n_seg                11.000   10.500
+n_montage_ev          1.000    1.000
+n_filter_ev           0.000    0.000
+n_artifact_ev         0.500    0.000
+
+Montage check: files whose per-segment avg-ref index ever exceeds 0.05: 544 of 544
+symptom mix in S8_agematched: {'dementia|ad|load': 59, 'normal|cb_normal': 40, 'normal|smi': 45, 'normal': 1, 'dementia|ad|eoad': 29, 'normal|hc_normal': 2}
+
+total time 47 s; outputs in notebooks\results_cau1

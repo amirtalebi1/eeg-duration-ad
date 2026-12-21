@@ -1,0 +1,15 @@
+check,value
+rows,3206.0
+participants,65.0
+feature_columns,247.0
+channels,19.0
+missing_values,0.0
+infinite_values,0.0
+non_numeric_feature_columns,0.0
+constant_features,0.0
+min_feature_std,0.008543302386518136
+duplicate_segment_records,0.0
+max_abs_deviation_of_relative_power_sum_from_1,6.661338147750939e-16
+min_hjorth_activity,431.4966950372554
+min_hjorth_mobility,10.065549808423329
+min_hjorth_complexity,1.742910910899745

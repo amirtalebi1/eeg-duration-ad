@@ -1,0 +1,6 @@
+test,set,model,split,seconds
+single_fold,N2_car_coh_subband,xgb,0,143.7
+single_fold,N2_car_coh_subband,xgb,1,141.4
+single_fold,N0_car_spectral_coh,xgb,0,141.1
+single_fold,N6_car_all,xgb,0,151.9
+parallel12,N2_car_coh_subband,xgb,-1,250.9

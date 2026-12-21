@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Calibration of window-level probabilities. Ideal values: slope 1, calibration-in-the-large 0. Recalibration was fitted inside the training folds.}
+\label{tab:calibration}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lllcc}
+\toprule
+Pipeline & Probabilities & Metric & 30 s & 240 s \\
+\midrule
+N2/XGB & raw & Calibration slope & 0.666 [0.544, 1.300] & 0.910 [0.734, 1.697] \\
+N2/XGB & raw & Calibration-in-the-large & 0.616 [$-$0.242, 1.373] & 0.448 [$-$0.238, 1.065] \\
+N2/XGB & recalibrated & Calibration slope & 1.070 [0.871, 1.835] & 1.081 [0.857, 1.998] \\
+N2/XGB & recalibrated & Calibration-in-the-large & 0.077 [$-$0.403, 0.509] & 0.048 [$-$0.525, 0.567] \\
+\midrule
+N6/XGB & raw & Calibration slope & 0.632 [0.516, 1.129] & 0.867 [0.694, 1.685] \\
+N6/XGB & raw & Calibration-in-the-large & 0.653 [$-$0.250, 1.441] & 0.466 [$-$0.237, 1.085] \\
+N6/XGB & recalibrated & Calibration slope & 1.069 [0.866, 1.781] & 1.059 [0.841, 2.045] \\
+N6/XGB & recalibrated & Calibration-in-the-large & 0.098 [$-$0.392, 0.526] & 0.079 [$-$0.492, 0.591] \\
+\midrule
+Nested & raw & Calibration slope & 0.363 [0.273, 0.638] & 0.524 [0.385, 1.089] \\
+Nested & raw & Calibration-in-the-large & 0.949 [$-$0.183, 2.048] & 0.598 [$-$0.188, 1.300] \\
+Nested & recalibrated & Calibration slope & 0.884 [0.708, 1.355] & 0.759 [0.581, 1.437] \\
+Nested & recalibrated & Calibration-in-the-large & 0.105 [$-$0.359, 0.550] & 0.116 [$-$0.501, 0.664] \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

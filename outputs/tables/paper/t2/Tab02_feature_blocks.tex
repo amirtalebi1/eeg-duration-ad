@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Feature blocks computed for every 30-s segment (19 channels).}
+\label{tab:blocks}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llp{0.42\linewidth}lr}
+\toprule
+Block & Name & Features & Unit & Count \\
+\midrule
+B & Base spectral & Log and relative power in 5 bands (delta, theta, alpha, beta, gamma); Hjorth activity, mobility, complexity & per channel & 247 \\
+S & Extended spectral & Log and relative power in 8 sub-bands; aperiodic exponent and offset; alpha peak frequency and height; spectral entropy; spectral edge frequencies (50, 95\%) & per channel & 437 \\
+K & Coherence & Magnitude-squared coherence, 5 bands, 4-s epochs & 171 channel pairs & 855 \\
+W & wPLI & Weighted phase lag index, 5 bands & 171 channel pairs & 855 \\
+I & Imaginary coherency & Absolute imaginary part of coherency, 5 bands, 4-s epochs & 171 channel pairs & 855 \\
+SC & Sub-band coherence & Magnitude-squared coherence, 8 sub-bands, 4-s epochs & 171 channel pairs & 1368 \\
+K2 & Coherence, 2-s epochs & Magnitude-squared coherence, 5 bands, 2-s epochs & 171 channel pairs & 855 \\
+D & Derived connectivity & Region-pair and node-strength summaries of coherence, wPLI and imaginary coherency & summaries & 510 \\
+X & Complexity & Permutation entropy (two delays) and Higuchi fractal dimension & per channel & 57 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

@@ -1,0 +1,3 @@
+Dataset,Duration,Median amplitude,Channel SD,Re-reference index,41-48 / 31-39 Hz power,50 Hz line noise,Gate
+ds004504 (65 participants),0.540,0.596,0.581,0.553,0.623,0.504,passed
+BrainLat pilot (15 files),0.643,1.000,1.000,0.732,0.911,0.732,failed

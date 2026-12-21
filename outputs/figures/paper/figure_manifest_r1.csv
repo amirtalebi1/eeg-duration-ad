@@ -1,0 +1,29 @@
+figure,theme,file,source
+Fig03_discrimination,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\Fig03_discrimination_r1.pdf,"tableS2_1, tableS2_2, tableF1, tableF2"
+Fig04_stability,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\Fig04_stability_r1.pdf,table8_stability_v3s2
+Fig05_calibration,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\Fig05_calibration_r1.pdf,"table9, tableR4 (v3s2, v3s1), saved predictions"
+Fig06_recalibration,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\Fig06_recalibration_r1.pdf,"tableR2, tableR3 (v3s2, v3s1)"
+Fig07_feature_reliability,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\Fig07_feature_reliability_r1.pdf,"tableM2, tableM3"
+Fig08_importance,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\Fig08_importance_r1.pdf,"tableI1, tableI3"
+Fig09_variability,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\Fig09_variability_r1.pdf,"tableS2_4, tableM4"
+FigS02_permutation,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\FigS02_permutation_r1.pdf,"tableP1, tableP2"
+FigS03_pipeline_grid,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\FigS03_pipeline_grid_r1.pdf,table_pipeline_overview_v3s1
+FigS04_nested_selection,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\FigS04_nested_selection_r1.pdf,tableF5
+FigS05_artifact_sensitivity,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\FigS05_artifact_sensitivity_r1.pdf,tableC2
+FigS06_finalist_comparison,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\FigS06_finalist_comparison_r1.pdf,tableS2_3
+FigS07_v3s1_vs_v2,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\FigS07_v3s1_vs_v2_r1.pdf,tableF3
+FigS08_importance_type_band,nature,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\nature\FigS08_importance_type_band_r1.pdf,tableI2
+Fig03_discrimination,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\Fig03_discrimination_r1.pdf,"tableS2_1, tableS2_2, tableF1, tableF2"
+Fig04_stability,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\Fig04_stability_r1.pdf,table8_stability_v3s2
+Fig05_calibration,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\Fig05_calibration_r1.pdf,"table9, tableR4 (v3s2, v3s1), saved predictions"
+Fig06_recalibration,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\Fig06_recalibration_r1.pdf,"tableR2, tableR3 (v3s2, v3s1)"
+Fig07_feature_reliability,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\Fig07_feature_reliability_r1.pdf,"tableM2, tableM3"
+Fig08_importance,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\Fig08_importance_r1.pdf,"tableI1, tableI3"
+Fig09_variability,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\Fig09_variability_r1.pdf,"tableS2_4, tableM4"
+FigS02_permutation,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\FigS02_permutation_r1.pdf,"tableP1, tableP2"
+FigS03_pipeline_grid,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\FigS03_pipeline_grid_r1.pdf,table_pipeline_overview_v3s1
+FigS04_nested_selection,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\FigS04_nested_selection_r1.pdf,tableF5
+FigS05_artifact_sensitivity,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\FigS05_artifact_sensitivity_r1.pdf,tableC2
+FigS06_finalist_comparison,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\FigS06_finalist_comparison_r1.pdf,tableS2_3
+FigS07_v3s1_vs_v2,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\FigS07_v3s1_vs_v2_r1.pdf,tableF3
+FigS08_importance_type_band,tol,C:\Users\nzd\Desktop\eeg_gnn\eeg_duration_paper\figures\paper\tol\FigS08_importance_type_band_r1.pdf,tableI2

@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Permutation test of the primary pipeline (N2/XGB).}
+\label{tab:perm}
+\begin{tabular}{lc}
+\toprule
+Quantity & Value \\
+\midrule
+Permutations & 100 \\
+Observed AUC, repeat 1 & 0.901 \\
+Observed AUC, minimum over 50 repeats & 0.895 \\
+Observed AUC, median over 50 repeats & 0.943 \\
+Null mean (SD) & 0.503 (0.100) \\
+Null 2.5th - 97.5th percentile & 0.329 - 0.683 \\
+Null maximum & 0.725 \\
+Null permutations at least as high as observed & 0 \\
+One-sided p (smallest attainable 0.0099) & 0.0099 \\
+Mean inner AUC under shuffled labels & 0.524 \\
+\bottomrule
+\end{tabular}
+\end{table}

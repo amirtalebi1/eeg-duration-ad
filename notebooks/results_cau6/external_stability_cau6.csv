@@ -1,0 +1,13 @@
+analysis,duration,n_recordings_2plus_blocks,icc_logit,sd_probability,class_agreement
+N2_car_coh_subband | raw,30 s,19,0.773,0.105,0.921
+N2_car_coh_subband | raw,60 s,19,0.82,0.085,0.947
+N2_car_coh_subband | raw,120 s,19,0.843,0.061,0.947
+N2_car_coh_subband | raw,240 s,19,0.864,0.051,0.974
+N0_car_spectral_coh | raw,30 s,19,0.748,0.107,0.895
+N0_car_spectral_coh | raw,60 s,19,0.802,0.074,0.947
+N0_car_spectral_coh | raw,120 s,19,0.859,0.056,0.974
+N0_car_spectral_coh | raw,240 s,19,0.863,0.043,0.974
+N6_car_all | raw,30 s,19,0.767,0.095,0.921
+N6_car_all | raw,60 s,19,0.809,0.089,0.921
+N6_car_all | raw,120 s,19,0.84,0.056,0.947
+N6_car_all | raw,240 s,19,0.875,0.045,1.0

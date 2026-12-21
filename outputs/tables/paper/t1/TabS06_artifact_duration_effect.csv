@@ -1,0 +1,10 @@
+Metric,Contrast,Estimate [95% CI],p (bootstrap)
+roc_auc,any blocks: 240 s minus 30 s,"0.014 [-0.002, 0.032]",0.085
+roc_auc,clean blocks: 240 s minus 30 s,"0.004 [-0.012, 0.018]",0.609
+roc_auc,"duration effect, clean minus any","-0.011 [-0.026, 0.002]",0.113
+balanced_accuracy,any blocks: 240 s minus 30 s,"0.005 [-0.017, 0.025]",0.673
+balanced_accuracy,clean blocks: 240 s minus 30 s,"-0.005 [-0.034, 0.022]",0.727
+balanced_accuracy,"duration effect, clean minus any","-0.009 [-0.031, 0.012]",0.385
+brier,any blocks: 240 s minus 30 s,"-0.013 [-0.030, 0.004]",0.126
+brier,clean blocks: 240 s minus 30 s,"-0.004 [-0.020, 0.013]",0.666
+brier,"duration effect, clean minus any","0.009 [-0.002, 0.022]",0.127

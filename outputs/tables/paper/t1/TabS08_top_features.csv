@@ -1,0 +1,21 @@
+Feature,Type,Mean importance,Selected in (of 6 models)
+T6_theta1_relative_power,relative band power,0.0676,6
+T5_theta1_relative_power,relative band power,0.0643,6
+F8-Fz_alpha_coh,coherence,0.0253,6
+P4_theta_relative_power,relative band power,0.0237,6
+Fz_theta1_relative_power,relative band power,0.0235,6
+F7-Fz_alpha_coh,coherence,0.0177,6
+F3-F4_alpha_coh,coherence,0.0171,6
+Fz_theta_relative_power,relative band power,0.0171,6
+T3_beta1_relative_power,relative band power,0.0148,6
+F3-F8_alpha_coh,coherence,0.0123,6
+O2_theta1_relative_power,relative band power,0.0121,6
+Fp1-F4_alpha2_scoh,sub-band coherence,0.0121,6
+Fp1-F4_alpha_coh,coherence,0.0119,6
+O1-Cz_alpha_coh,coherence,0.0109,6
+P4-O2_theta_coh,coherence,0.0106,5
+F4-F8_alpha_coh,coherence,0.0104,5
+T4_theta1_relative_power,relative band power,0.0102,6
+O1_alpha_log_power,log band power,0.0101,6
+T3_theta_relative_power,relative band power,0.0098,6
+P4-O2_beta2_scoh,sub-band coherence,0.0094,5

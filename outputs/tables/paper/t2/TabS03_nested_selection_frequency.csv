@@ -1,0 +1,13 @@
+Pipeline,Times selected (of 50 splits),Mean inner AUC
+N6_all / xgb,16,0.930
+N2_coh_subband / xgb,16,0.943
+N2_coh_subband / lr,3,0.947
+N3_spectral_complexity / lda,3,0.943
+N2_coh_subband / lda,2,0.951
+N4_derived / lda,2,0.945
+N1_coh_icoh / lr,2,0.910
+N0_spectral_coh / xgb,2,0.927
+N1_coh_icoh / lda,1,0.933
+N0_spectral_coh / lda,1,0.947
+N5_coh_icoh_derived_cx / lr,1,0.923
+N6_all / lda,1,0.954

@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-12-05T02:33:18+00:00",
+  "config_hash": "f8047b3d3c42088bd6e0a6badebc3af9f1ac134b341feb0a0cdd618b8126cabb",
+  "config": {
+    "run_tag": "v3s2",
+    "pipelines": [
+      [
+        "N2_car_coh_subband",
+        "xgb"
+      ],
+      [
+        "N6_car_all",
+        "xgb"
+      ],
+      [
+        "N0_car_spectral_coh",
+        "xgb"
+      ]
+    ],
+    "n_repeats": 50,
+    "reused": "repeats 1-10 from v3s1 (identical splits and seeds)",
+    "seed": 42,
+    "seed_rule": "seed = RANDOM_STATE + global split index k (k = 0..249)",
+    "module_sha256": {
+      "modeling_v3.py": "0c70ff50df0a9b6bf9e35b9960c5320baa7e710f76e7dabd30ecd5b9068090f8",
+      "modeling.py": "e809e5eeae4ba84fa4e57c9bc57724e142af4e528328eb7450a081359ac53001",
+      "evaluation.py": "59a3f3e5190f5551352a920a298ad30de4645d84f22921fa362cddb272e76431"
+    }
+  }
+}

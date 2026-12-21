@@ -1,0 +1,6 @@
+{
+  "dataset_manifest.csv": "d435c261f06ca36f17f4664d381e432050e569ae2c82939102b9b9cc311b6dca",
+  "segment_manifest.csv": "4b0aeb916e2071cf21facc83f5f5492198433760351b125808c8e36e7371f59f",
+  "segment_availability_per_participant.csv": "e786d6f69f041f76723710d6c9f7e91f4e16530064ddf850d43503693c31ea7a",
+  "raw_vs_preprocessed_correlation.csv": "254388cf3ce97753fafe135ab017d0aa451c0e6df951315811f660eb0969c7cf"
+}

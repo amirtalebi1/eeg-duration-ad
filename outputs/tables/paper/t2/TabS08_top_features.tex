@@ -1,0 +1,34 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Top 20 features by XGBoost gain importance of the primary pipeline (descriptive; average of five fold models and one full-data model).}
+\label{tab:topfeat}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llcc}
+\toprule
+Feature & Type & Mean importance & Selected in (of 6 models) \\
+\midrule
+T6\_theta1\_relative\_power & relative band power & 0.0676 & 6 \\
+T5\_theta1\_relative\_power & relative band power & 0.0643 & 6 \\
+F8-Fz\_alpha\_coh & coherence & 0.0253 & 6 \\
+P4\_theta\_relative\_power & relative band power & 0.0237 & 6 \\
+Fz\_theta1\_relative\_power & relative band power & 0.0235 & 6 \\
+F7-Fz\_alpha\_coh & coherence & 0.0177 & 6 \\
+F3-F4\_alpha\_coh & coherence & 0.0171 & 6 \\
+Fz\_theta\_relative\_power & relative band power & 0.0171 & 6 \\
+T3\_beta1\_relative\_power & relative band power & 0.0148 & 6 \\
+F3-F8\_alpha\_coh & coherence & 0.0123 & 6 \\
+O2\_theta1\_relative\_power & relative band power & 0.0121 & 6 \\
+Fp1-F4\_alpha2\_scoh & sub-band coherence & 0.0121 & 6 \\
+Fp1-F4\_alpha\_coh & coherence & 0.0119 & 6 \\
+O1-Cz\_alpha\_coh & coherence & 0.0109 & 6 \\
+P4-O2\_theta\_coh & coherence & 0.0106 & 5 \\
+F4-F8\_alpha\_coh & coherence & 0.0104 & 5 \\
+T4\_theta1\_relative\_power & relative band power & 0.0102 & 6 \\
+O1\_alpha\_log\_power & log band power & 0.0101 & 6 \\
+T3\_theta\_relative\_power & relative band power & 0.0098 & 6 \\
+P4-O2\_beta2\_scoh & sub-band coherence & 0.0094 & 5 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

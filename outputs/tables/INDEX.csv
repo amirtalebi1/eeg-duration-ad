@@ -1,0 +1,132 @@
+file,run_tag,made_by_notebook,used_in_paper
+ext_brainlat_manifest_v1.csv,v1,ext01_brainlat_manifest,not in the paper
+ext_brainlat_qc_pilot_v1.csv,v1,ext01_brainlat_manifest,"Table 41 (BrainLat row, via TabS14)"
+table1_participant_characteristics.csv,–,01_dataset_manifest,"Tables 1, 4"
+table2_segment_availability.csv,–,01_dataset_manifest,Table 3
+table3_pipelines_by_duration_v2.csv,v2,05_duration_analysis,not in the paper
+table4_duration_contrasts_v2.csv,v2,05_duration_analysis,not in the paper
+table5_primary_vs_others_v2.csv,v2,05_duration_analysis,not in the paper
+table6_shortest_sufficient_duration_v2.csv,v2,05_duration_analysis,not in the paper
+table7_nested_selection_frequency_v2.csv,v2,05_duration_analysis,not in the paper
+table8_stability_v2.csv,v2,06_stability_calibration,not in the paper
+table8_stability_v3s1.csv,v3s1,06_v3s1_stability_calibration,not in the paper
+table8_stability_v3s2.csv,v3s2,06_v3s2_stability_calibration,"Tables 29, 46; Figure 17"
+table9_calibration_v2.csv,v2,06_stability_calibration,not in the paper
+table9_calibration_v3s1.csv,v3s1,06_v3s1_stability_calibration,Table 30 (nested rows)
+table9_calibration_v3s2.csv,v3s2,06_v3s2_stability_calibration,"Tables 30, 45; Figure 18"
+tableC1_sensitivity_metrics_v3s2c.csv,v3s2c,07c_artifact_sensitivity,not in the paper
+tableC2_sensitivity_paired_v3s2c.csv,v3s2c,07c_artifact_sensitivity,Table 37; Figure 23
+tableC3_sensitivity_duration_contrasts_v3s2c.csv,v3s2c,07c_artifact_sensitivity,Table 38
+tableD1_shortest_sufficient_v3s2d.csv,v3s2d,08_v3s2d_sufficient_duration_and_confounds,"Tables 25, 26; Figure 14"
+tableD2_confound_checks_v3s2d.csv,v3s2d,08_v3s2d_sufficient_duration_and_confounds,Table 39; Figure 14
+tableF1_v3s1_all_pipelines_by_duration.csv,–,05_v3s1_outer_fold_report,"Tables 20, 22, 23; Figure 13"
+tableF2_v3s1_duration_contrasts.csv,–,05_v3s1_outer_fold_report,Table 24
+tableF3_v3s1_vs_v2.csv,v2,05_v3s1_outer_fold_report,Table 40; Figure 24
+tableF4_v3s1_each_pipeline_vs_v2_best.csv,–,05_v3s1_outer_fold_report,not in the paper
+tableF5_v3s1_nested_selection_frequency.csv,–,05_v3s1_outer_fold_report,Table 21; Figure 12
+tableI1_importance_features_v3s2.csv,v3s2,07b_importance_primary,Table 36; Figure 21
+tableI2_importance_type_by_band_v3s2.csv,v3s2,07b_importance_primary,Table 35; Figure 22
+tableI3_importance_by_region_v3s2.csv,v3s2,07b_importance_primary,Table 35; Figure 21
+tableM1_feature_icc_by_duration_v3s2.csv,v3s2,07a_feature_reliability_and_windows,not in the paper
+tableM2_family_icc_v3s2.csv,v3s2,07a_feature_reliability_and_windows,Table 33; Figure 20
+tableM3_univariate_auc_v3s2.csv,v3s2,07a_feature_reliability_and_windows,Table 34; Figure 20
+tableM4_window_draw_variability_v3s2.csv,v3s2,07a_feature_reliability_and_windows,Table 28; Figure 16
+tableP1_permutation_null_v3perm.csv,v3perm,04d_v3_permutation_primary,Table 48; Figure 31
+tableP2_permutation_summary_v3perm.csv,v3perm,04d_v3_permutation_primary,Table 48; Figure 31
+tableR1_recal_params_v3s1.csv,v3s1,06b_v3s1_recalibration,not in the paper
+tableR1_recal_params_v3s2.csv,v3s2,06b_v3s2_recalibration,not in the paper
+tableR2_recal_metrics_v3s1.csv,v3s1,06b_v3s1_recalibration,not in the paper
+tableR2_recal_metrics_v3s2.csv,v3s2,06b_v3s2_recalibration,Figure 19
+tableR3_recal_paired_v3s1.csv,v3s1,06b_v3s1_recalibration,Table 31; Figure 19
+tableR3_recal_paired_v3s2.csv,v3s2,06b_v3s2_recalibration,Table 31; Figure 19
+tableR4_recal_calibration_v3s1.csv,v3s1,06b_v3s1_recalibration,Table 30; Figure 18
+tableR4_recal_calibration_v3s2.csv,v3s2,06b_v3s2_recalibration,Table 30; Figure 18
+tableR5_recal_duration_contrasts_v3s1.csv,v3s1,06b_v3s1_recalibration,not in the paper
+tableR5_recal_duration_contrasts_v3s2.csv,v3s2,06b_v3s2_recalibration,Table 32
+tableS1_preprocessing_correlation_paired.csv,–,01_dataset_manifest,Table 5
+tableS2_1_by_duration_v3s2.csv,v3s2,05_v3s2_stage2_report,"Tables 22, 23, 43; Figure 13"
+tableS2_2_duration_contrasts_v3s2.csv,v3s2,05_v3s2_stage2_report,Table 24; Figure 13
+tableS2_3_finalist_comparison_v3s2.csv,v3s2,05_v3s2_stage2_report,Table 27; Figure 15
+tableS2_4_per_repeat_auc_v3s2.csv,v3s2,05_v3s2_stage2_report,Table 28; Figure 16
+tableS2_preprocessing_correlation_group_comparison.csv,–,01_dataset_manifest,Table 5
+tableS3_feature_integrity.csv,–,02_feature_extraction,not in the paper
+tableS4_feature_distribution_summary.csv,–,02_feature_extraction,not in the paper
+tableS5_feature_by_duration.csv,–,02_feature_extraction,not in the paper
+tableS6_extreme_amplitude_segments.csv,–,02_feature_extraction,not in the paper
+tableS7_extreme_segment_amplitudes.csv,–,02_feature_extraction,not in the paper
+tableV1_validity_checks.csv,–,04_primary_experiment,not in the paper
+tableV2_global_coupling_single_feature.csv,–,04_primary_experiment,not in the paper
+tableV3_negative_control_v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+table_ablation_v2.csv,v2,04_primary_experiment,not in the paper
+table_first_look_S0.csv,–,early first look before run tags; the code was later replaced and is not kept,not in the paper
+table_pipeline_overview_v2.csv,v2,04_primary_experiment,not in the paper
+table_pipeline_overview_v3s1.csv,v3s1,04b_v3_stage1,Table 20; Figure 11
+timing_probe_v3s1.csv,v3s1,07a_timing_probe_v3s1,Table 19
+tuning_log__C0_car_base247__lr__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C0_car_base247__rf__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C0_car_base247__xgb__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C1_car_spectral__lr__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C1_car_spectral__rf__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C1_car_spectral__xgb__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C2_car_full__lr__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C2_car_full__rf__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C2_car_full__xgb__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C3_car_coh_only__lr__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C3_car_coh_only__xgb__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C4_car_wpli_only__lr__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C4_car_wpli_only__xgb__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C5_car_global_coupling__lr__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C5_car_global_coupling__xgb__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C6_car_spectral_wpli__lr__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C6_car_spectral_wpli__xgb__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C7_car_spectral_coh__lr__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__C7_car_spectral_coh__xgb__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__N0_car_spectral_coh__et__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N0_car_spectral_coh__lda__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N0_car_spectral_coh__lr__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N0_car_spectral_coh__rf__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N0_car_spectral_coh__xgb__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N0_car_spectral_coh__xgb__v3s2.csv,v3s2,04c_v3_stage2,not in the paper
+tuning_log__N1_car_coh_icoh__et__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N1_car_coh_icoh__lda__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N1_car_coh_icoh__lr__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N1_car_coh_icoh__rf__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N1_car_coh_icoh__xgb__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N2_car_coh_subband__et__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N2_car_coh_subband__lda__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N2_car_coh_subband__lr__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N2_car_coh_subband__rf__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N2_car_coh_subband__xgb__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N2_car_coh_subband__xgb__v3s2.csv,v3s2,04c_v3_stage2,not in the paper
+tuning_log__N3_car_spectral_complexity__et__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N3_car_spectral_complexity__lda__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N3_car_spectral_complexity__lr__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N3_car_spectral_complexity__rf__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N3_car_spectral_complexity__xgb__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N4_car_derived__et__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N4_car_derived__lda__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N4_car_derived__lr__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N4_car_derived__rf__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N4_car_derived__xgb__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N5_car_coh_icoh_derived_cx__et__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N5_car_coh_icoh_derived_cx__lda__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N5_car_coh_icoh_derived_cx__lr__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N5_car_coh_icoh_derived_cx__rf__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N5_car_coh_icoh_derived_cx__xgb__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N6_car_all__et__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N6_car_all__lda__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N6_car_all__lr__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N6_car_all__rf__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N6_car_all__xgb__v3s1.csv,v3s1,04b_v3_stage1,not in the paper
+tuning_log__N6_car_all__xgb__v3s2.csv,v3s2,04c_v3_stage2,not in the paper
+tuning_log__S0_base247__lr.csv,– (before run tags),"04_primary_experiment, earlier run before run tags",not in the paper
+tuning_log__S0_base247__lr__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__S0_base247__rf.csv,– (before run tags),"04_primary_experiment, earlier run before run tags",not in the paper
+tuning_log__S0_base247__rf__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__S0_base247__xgb__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__S1_base_spectral__lr__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__S1_base_spectral__rf__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__S1_base_spectral__xgb__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__S2_full__lr__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__S2_full__rf__v2.csv,v2,04_primary_experiment,not in the paper
+tuning_log__S2_full__xgb__v2.csv,v2,04_primary_experiment,not in the paper

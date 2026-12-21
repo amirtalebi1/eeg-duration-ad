@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-05T07:44:25+00:00",
+  "config_hash": "8f52cf0492cfeb8f12bb10e4b6520f93894fc39e4aa1092f0d6fbffc227d7ab6",
+  "config": {
+    "run_tag": "v3perm",
+    "pipeline": [
+      "N2_car_coh_subband",
+      "xgb"
+    ],
+    "n_permutations": 100,
+    "scheme": "labels shuffled among participants within each outer test fold of repeat 1; entire pipeline (selection, tuning, fit) rerun on shuffled labels",
+    "statistic": "pooled participant-level AUC of mean segment probability over the 5 folds of repeat 1",
+    "observed": "same statistic from repeat 1 of the real run; all repeats also reported",
+    "p_value": "(1 + #null >= observed) / (N + 1), one-sided",
+    "permutation_seed": "default_rng(100000 + permutation_id)",
+    "model_seed": "RANDOM_STATE + fold_index",
+    "module_sha256": {
+      "modeling_v3.py": "0c70ff50df0a9b6bf9e35b9960c5320baa7e710f76e7dabd30ecd5b9068090f8",
+      "modeling.py": "e809e5eeae4ba84fa4e57c9bc57724e142af4e528328eb7450a081359ac53001",
+      "evaluation.py": "59a3f3e5190f5551352a920a298ad30de4645d84f22921fa362cddb272e76431"
+    }
+  }
+}

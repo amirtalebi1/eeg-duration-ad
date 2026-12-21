@@ -1,0 +1,13 @@
+pipeline,times_selected,mean_inner_auc
+N6_car_all / xgb,16,0.9299683305668595
+N2_car_coh_subband / xgb,16,0.9428451231973299
+N2_car_coh_subband / lr,3,0.9470264867566217
+N3_car_spectral_complexity / lda,3,0.9428920212512791
+N2_car_coh_subband / lda,2,0.9512743628185907
+N4_car_derived / lda,2,0.944767571571357
+N1_car_coh_icoh / lr,2,0.9100449775112445
+N0_car_spectral_coh / xgb,2,0.9272863568215891
+N1_car_coh_icoh / lda,1,0.9325337331334334
+N0_car_spectral_coh / lda,1,0.946776611694153
+N5_car_coh_icoh_derived_cx / lr,1,0.9226190476190477
+N6_car_all / lda,1,0.9542728635682158

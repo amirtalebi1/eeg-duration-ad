@@ -1,0 +1,153 @@
+{
+  "created_utc": "2026-12-12T19:00:03+00:00",
+  "models": {
+    "N2_car_coh_subband__seed42": {
+      "params": {
+        "clf__max_depth": 2,
+        "select__k": 800
+      },
+      "inner_auc": 0.9444444444444444
+    },
+    "N0_car_spectral_coh__seed42": {
+      "params": {
+        "clf__max_depth": 2,
+        "select__k": 800
+      },
+      "inner_auc": 0.9272030651340997
+    },
+    "N6_car_all__seed42": {
+      "params": {
+        "clf__max_depth": 2,
+        "select__k": 800
+      },
+      "inner_auc": 0.9415708812260537
+    },
+    "N2_car_coh_subband__seed43": {
+      "params": {
+        "clf__max_depth": 4,
+        "select__k": 800
+      },
+      "inner_auc": 0.9640804597701149
+    },
+    "N2_car_coh_subband__seed44": {
+      "params": {
+        "clf__max_depth": 2,
+        "select__k": 800
+      },
+      "inner_auc": 0.9626436781609196
+    },
+    "N2_car_coh_subband__seed45": {
+      "params": {
+        "clf__max_depth": 3,
+        "select__k": 800
+      },
+      "inner_auc": 0.9631226053639846
+    },
+    "N2_car_coh_subband__seed46": {
+      "params": {
+        "clf__max_depth": 2,
+        "select__k": 800
+      },
+      "inner_auc": 0.935823754789272
+    },
+    "N2_car_coh_subband__seed47": {
+      "params": {
+        "clf__max_depth": 2,
+        "select__k": 800
+      },
+      "inner_auc": 0.9573754789272031
+    },
+    "N2_car_coh_subband__seed48": {
+      "params": {
+        "clf__max_depth": 2,
+        "select__k": 800
+      },
+      "inner_auc": 0.9545019157088123
+    },
+    "N2_car_coh_subband__seed49": {
+      "params": {
+        "clf__max_depth": 2,
+        "select__k": 800
+      },
+      "inner_auc": 0.9592911877394636
+    },
+    "N2_car_coh_subband__seed50": {
+      "params": {
+        "clf__max_depth": 2,
+        "select__k": 300
+      },
+      "inner_auc": 0.9626436781609196
+    },
+    "N2_car_coh_subband__seed51": {
+      "params": {
+        "clf__max_depth": 2,
+        "select__k": 800
+      },
+      "inner_auc": 0.9568965517241379
+    }
+  },
+  "recalibration_map": {
+    "N2_car_coh_subband": {
+      "30": [
+        0.27638194289083395,
+        0.7224878521923249
+      ],
+      "60": [
+        0.28307291726908806,
+        0.790946617164505
+      ],
+      "120": [
+        0.2923336875825244,
+        0.797411113766078
+      ],
+      "240": [
+        0.30620604125407347,
+        0.9118564182425506
+      ]
+    },
+    "N0_car_spectral_coh": {
+      "30": [
+        0.2168947584910775,
+        0.6721469690373278
+      ],
+      "60": [
+        0.22942654258638534,
+        0.7035573121433605
+      ],
+      "120": [
+        0.24776479629236317,
+        0.7351902318278589
+      ],
+      "240": [
+        0.20906943172277787,
+        0.7873876713869221
+      ]
+    },
+    "N6_car_all": {
+      "30": [
+        0.24242592934380075,
+        0.6679804884922653
+      ],
+      "60": [
+        0.2656192939725329,
+        0.7411682322509778
+      ],
+      "120": [
+        0.28489185402816236,
+        0.7555732200423938
+      ],
+      "240": [
+        0.2723624800673885,
+        0.8536141331884509
+      ]
+    }
+  },
+  "module_sha256": {
+    "modeling_v3.py": "0c70ff50df0a9b6bf9e35b9960c5320baa7e710f76e7dabd30ecd5b9068090f8",
+    "modeling.py": "e809e5eeae4ba84fa4e57c9bc57724e142af4e528328eb7450a081359ac53001",
+    "evaluation.py": "59a3f3e5190f5551352a920a298ad30de4645d84f22921fa362cddb272e76431",
+    "inference.py": "129b4c55bd9b0d13c2f7aaf299676cdf69cf6b453cd4d788ae316f4afd258ae0",
+    "calibration.py": "263a5469c0a5a77a0623c9f0f28159917c693217970bda2a3664f6168ecdd9ff",
+    "stability.py": "e2e6d0db9b606b50e90e8c44568b6ecbb7a1a75a043448510b00c8e901cc26f7"
+  }
+}

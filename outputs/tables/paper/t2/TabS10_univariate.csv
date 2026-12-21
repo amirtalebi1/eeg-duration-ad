@@ -1,0 +1,21 @@
+Feature,AUC 30 s,AUC 240 s,Higher in
+O2_alpha_relative_power,0.149,0.150,CN
+O2_alpha_log_power,0.169,0.162,CN
+T5_alpha_relative_power,0.163,0.162,CN
+O2_hjorth_complexity,0.808,0.816,AD
+T5_alpha_log_power,0.186,0.185,CN
+Fz_theta_relative_power,0.785,0.808,AD
+O1_alpha_relative_power,0.197,0.193,CN
+O2_delta_relative_power,0.805,0.802,AD
+T6_alpha_relative_power,0.200,0.201,CN
+P3_alpha_relative_power,0.213,0.207,CN
+O2_beta_log_power,0.194,0.210,CN
+O1_alpha_log_power,0.208,0.210,CN
+F7_theta_log_power,0.768,0.789,AD
+F3_theta_relative_power,0.780,0.785,AD
+T6_alpha_log_power,0.224,0.216,CN
+F4_theta_relative_power,0.762,0.781,AD
+T6_theta_relative_power,0.775,0.780,AD
+Fp1_theta_relative_power,0.780,0.779,AD
+P3_alpha_log_power,0.226,0.225,CN
+T3_theta_relative_power,0.770,0.774,AD

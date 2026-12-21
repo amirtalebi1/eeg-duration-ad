@@ -1,0 +1,615 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Participants analysed from OpenNeuro ds004504 (frontotemporal dementia group excluded).}
+\label{tab:cohort}
+\begin{tabular}{lccccc}
+\toprule
+Group & n & Age, years (mean $\pm$ SD) & Female / male & MMSE (mean $\pm$ SD) & Recording length, min (mean $\pm$ SD) \\
+\midrule
+Alzheimer's disease & 36 & 66.4 $\pm$ 7.9 & 24 / 12 & 17.8 $\pm$ 4.5 & 13.5 $\pm$ 2.7 \\
+Cognitively normal & 29 & 67.9 $\pm$ 5.4 & 11 / 18 & 30.0 $\pm$ 0.0 & 13.9 $\pm$ 1.1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Feature blocks computed for every 30-s segment (19 channels).}
+\label{tab:blocks}
+\begin{tabular}{llp{7.6cm}lr}
+\toprule
+Block & Name & Features & Unit & Count \\
+\midrule
+B & Base spectral & Log and relative power in 5 bands (delta, theta, alpha, beta, gamma); Hjorth activity, mobility, complexity & per channel & 247 \\
+S & Extended spectral & Log and relative power in 8 sub-bands; aperiodic exponent and offset; alpha peak frequency and height; spectral entropy; spectral edge frequencies (50, 95\%) & per channel & 437 \\
+K & Coherence & Magnitude-squared coherence, 5 bands, 4-s epochs & 171 channel pairs & 855 \\
+W & wPLI & Weighted phase lag index, 5 bands & 171 channel pairs & 855 \\
+I & Imaginary coherency & Absolute imaginary part of coherency, 5 bands, 4-s epochs & 171 channel pairs & 855 \\
+SC & Sub-band coherence & Magnitude-squared coherence, 8 sub-bands, 4-s epochs & 171 channel pairs & 1368 \\
+K2 & Coherence, 2-s epochs & Magnitude-squared coherence, 5 bands, 2-s epochs & 171 channel pairs & 855 \\
+D & Derived connectivity & Region-pair and node-strength summaries of coherence, wPLI and imaginary coherency & summaries & 510 \\
+X & Complexity & Permutation entropy (two delays) and Higuchi fractal dimension & per channel & 57 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Candidate feature sets (counts verified against the saved pipeline overview).}
+\label{tab:sets}
+\begin{tabular}{llll}
+\toprule
+Set & Name & Blocks & Features \\
+\midrule
+N0 & N0\_car\_spectral\_coh & B + S + K & 1539 \\
+N1 & N1\_car\_coh\_icoh & B + S + K + I & 2394 \\
+N2 & N2\_car\_coh\_subband & B + S + K + SC & 2907 \\
+N3 & N3\_car\_spectral\_complexity & B + S + X & 741 \\
+N4 & N4\_car\_derived & B + S + D & 1194 \\
+N5 & N5\_car\_coh\_icoh\_derived\_cx & B + S + K + I + D + X & 2961 \\
+N6 & N6\_car\_all & B + S + K + W + I + SC + K2 + D + X & 6039 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Classifiers and tuning grids. Feature selection, scaling and tuning were fitted inside the training participants only.}
+\label{tab:models}
+\begin{tabular}{llllp{3cm}}
+\toprule
+Model & Fixed settings & Tuned (inner CV) & Training weights & Feature selection \\
+\midrule
+LR & Logistic regression, L2, lbfgs; standardised inputs & C in \{1e-4, 1e-3, ..., 100\} & participant-equal weights & ANOVA F, k in \{100, 300, 800\} \\
+LDA & Linear discriminant analysis, shrinkage 'auto'; standardised inputs & no model grid & no sample weights & ANOVA F, k in \{100, 300, 800\} \\
+XGB & 300 trees, learning rate 0.05, subsample 0.8, colsample 0.5, min child weight 2 & max depth in \{2, 3, 4\} & participant-equal weights & ANOVA F, k in \{100, 300, 800\} \\
+ET & Extra trees, 500 trees, min leaf 5, sqrt features & max depth in \{3, 6, none\} & participant-equal weights & ANOVA F, k in \{100, 300, 800\} \\
+RF & Random forest, 500 trees, min leaf 5, sqrt features & max depth in \{3, 6, none\} & participant-equal weights & ANOVA F, k in \{100, 300, 800\} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Evaluation and statistical settings. All analyses are exploratory.}
+\label{tab:evalsettings}
+\begin{tabular}{lp{11cm}}
+\toprule
+Component & Setting \\
+\midrule
+Participants & 65 (36 AD, 29 CN); the participant is the independent unit \\
+Segments and windows & 30-s segments; windows of 30, 60, 120, 240 s = first 1, 2, 4, 8 segments of a complete 240-s block; prediction = mean of segment probabilities; all complete blocks per participant \\
+Outer cross-validation & Repeated stratified 5-fold over participants; 10 repeats in stage 1 (35 pipelines), 50 repeats for 3 finalists (repeats 1-10 shared) \\
+Inner cross-validation & Stratified group 5-fold, 2 repeats, selection by participant-level AUC; ties go to the more regularised setting \\
+Window draws & 100 random complete blocks per participant, metrics averaged \\
+Confidence intervals & Participant bootstrap, 5000 resamples (stratified), percentile intervals; Holm correction over the three duration contrasts \\
+Stability & Window arm (same model, different blocks) and split arm (same block, different training splits): logit ICC, SD of probability, class agreement; 5000 bootstrap resamples \\
+Calibration & Slope and calibration-in-the-large per repetition; 2000 bootstrap resamples; recalibration (intercept and slope per duration) fitted on inner out-of-fold windows of the training participants \\
+Permutation test & 100 label permutations within outer test folds (repeat 1), primary pipeline, full pipeline re-run \\
+Sensitivity & Segments with robust z > 5 on amplitude (79) removed from training and/or test blocks \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Participant-level performance by window duration. The nested estimate is the primary honest estimate; the finalists were selected on inner AUC from the same participants and are optimistic upper bounds.}
+\label{tab:headline}
+\begin{tabular}{llccc}
+\toprule
+Pipeline & Window & ROC-AUC [95\% CI] & Balanced accuracy [95\% CI] & Brier score [95\% CI] \\
+\midrule
+Nested selection over 35 pipelines, 10 repeats & 30 s & 0.878 [0.813, 0.932] & 0.834 [0.771, 0.889] & 0.143 [0.093, 0.199] \\
+Nested selection over 35 pipelines, 10 repeats & 240 s & 0.908 [0.845, 0.959] & 0.844 [0.778, 0.904] & 0.120 [0.074, 0.171] \\
+Nested selection over 35 pipelines, 10 repeats & Full recording & 0.918 [0.858, 0.966] & 0.852 [0.784, 0.916] & 0.110 [0.066, 0.159] \\
+\midrule
+N2 / XGB (primary), 50 repeats & 30 s & 0.926 [0.874, 0.964] & 0.850 [0.786, 0.906] & 0.116 [0.073, 0.166] \\
+N2 / XGB (primary), 50 repeats & 240 s & 0.938 [0.889, 0.974] & 0.857 [0.791, 0.915] & 0.101 [0.062, 0.147] \\
+N2 / XGB (primary), 50 repeats & Full recording & 0.944 [0.896, 0.979] & 0.866 [0.796, 0.927] & 0.093 [0.056, 0.137] \\
+\midrule
+N6 / XGB, 50 repeats & 30 s & 0.921 [0.867, 0.961] & 0.843 [0.777, 0.901] & 0.121 [0.077, 0.173] \\
+N6 / XGB, 50 repeats & 240 s & 0.936 [0.885, 0.973] & 0.856 [0.790, 0.914] & 0.103 [0.062, 0.149] \\
+N6 / XGB, 50 repeats & Full recording & 0.942 [0.891, 0.978] & 0.866 [0.796, 0.927] & 0.095 [0.056, 0.140] \\
+\midrule
+N0 / XGB, 50 repeats & 30 s & 0.914 [0.856, 0.958] & 0.841 [0.775, 0.899] & 0.125 [0.079, 0.177] \\
+N0 / XGB, 50 repeats & 240 s & 0.923 [0.864, 0.967] & 0.846 [0.777, 0.907] & 0.112 [0.070, 0.162] \\
+N0 / XGB, 50 repeats & Full recording & 0.927 [0.867, 0.971] & 0.852 [0.780, 0.916] & 0.105 [0.064, 0.154] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Effect of window duration: differences in performance relative to shorter windows (participant bootstrap; Holm-adjusted over the three contrasts).}
+\label{tab:contrasts}
+\begin{tabular}{llcccccc}
+\toprule
+Pipeline & Contrast & ROC-AUC: change [95\% CI] & ROC-AUC: Holm p & Balanced accuracy: change [95\% CI] & Balanced accuracy: Holm p & Brier score: change [95\% CI] & Brier score: Holm p \\
+\midrule
+Nested & 240 s vs 30 s & 0.031 [0.012, 0.050] & 0.006 & 0.010 [$-$0.012, 0.033] & 0.731 & $-$0.023 [$-$0.041, $-$0.006] & 0.014 \\
+Nested & 240 s vs 60 s & 0.014 [0.004, 0.025] & 0.006 & 0.003 [$-$0.010, 0.015] & 0.731 & $-$0.008 [$-$0.017, 0.001] & 0.072 \\
+Nested & 240 s vs 120 s & 0.011 [0.004, 0.020] & 0.006 & 0.008 [$-$0.003, 0.020] & 0.437 & $-$0.010 [$-$0.017, $-$0.003] & 0.013 \\
+\midrule
+N2/XGB & 240 s vs 30 s & 0.013 [$-$0.002, 0.030] & 0.221 & 0.007 [$-$0.012, 0.026] & 0.634 & $-$0.015 [$-$0.031, 0.000] & 0.111 \\
+N2/XGB & 240 s vs 60 s & 0.004 [$-$0.003, 0.012] & 0.245 & 0.006 [$-$0.005, 0.017] & 0.634 & $-$0.007 [$-$0.014, 0.001] & 0.111 \\
+N2/XGB & 240 s vs 120 s & 0.008 [0.000, 0.016] & 0.119 & 0.010 [0.000, 0.020] & 0.125 & $-$0.011 [$-$0.019, $-$0.003] & 0.007 \\
+\midrule
+N6/XGB & 240 s vs 30 s & 0.015 [$-$0.001, 0.033] & 0.147 & 0.013 [$-$0.004, 0.031] & 0.256 & $-$0.018 [$-$0.035, $-$0.004] & 0.028 \\
+N6/XGB & 240 s vs 60 s & 0.005 [$-$0.002, 0.013] & 0.188 & 0.008 [$-$0.003, 0.019] & 0.256 & $-$0.008 [$-$0.016, $-$0.001] & 0.028 \\
+N6/XGB & 240 s vs 120 s & 0.009 [0.001, 0.017] & 0.082 & 0.010 [0.000, 0.022] & 0.118 & $-$0.011 [$-$0.020, $-$0.003] & 0.010 \\
+\midrule
+N0/XGB & 240 s vs 30 s & 0.008 [$-$0.006, 0.024] & 0.519 & 0.004 [$-$0.014, 0.022] & 0.827 & $-$0.012 [$-$0.026, 0.001] & 0.146 \\
+N0/XGB & 240 s vs 60 s & 0.005 [$-$0.004, 0.014] & 0.519 & 0.005 [$-$0.007, 0.017] & 0.827 & $-$0.007 [$-$0.015, 0.001] & 0.146 \\
+N0/XGB & 240 s vs 120 s & 0.006 [$-$0.001, 0.015] & 0.320 & 0.007 [$-$0.004, 0.018] & 0.608 & $-$0.008 [$-$0.016, $-$0.001] & 0.056 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Prediction stability at 30 and 240 s. Window arm: same trained model, different time block; split arm: same block, models trained on different splits.}
+\label{tab:stability}
+\begin{tabular}{lllcccc}
+\toprule
+Arm & Metric & Pipeline & 30 s & 240 s & Change [95\% CI] & Holm p \\
+\midrule
+Window arm & ICC (logit) & N2/XGB & 0.880 [0.828, 0.920] & 0.945 [0.925, 0.960] & 0.065 [0.031, 0.107] & 0.001 \\
+Window arm & ICC (logit) & N6/XGB & 0.879 [0.824, 0.920] & 0.944 [0.923, 0.959] & 0.065 [0.030, 0.109] & 0.001 \\
+Window arm & ICC (logit) & Nested & 0.844 [0.786, 0.892] & 0.921 [0.896, 0.940] & 0.077 [0.036, 0.124] & 0.001 \\
+\midrule
+Window arm & SD of probability & N2/XGB & 0.104 [0.076, 0.133] & 0.064 [0.047, 0.081] & $-$0.040 [$-$0.058, $-$0.023] & 0.001 \\
+Window arm & SD of probability & N6/XGB & 0.104 [0.076, 0.134] & 0.065 [0.048, 0.083] & $-$0.039 [$-$0.058, $-$0.021] & 0.001 \\
+Window arm & SD of probability & Nested & 0.111 [0.082, 0.139] & 0.068 [0.052, 0.085] & $-$0.043 [$-$0.063, $-$0.024] & 0.001 \\
+\midrule
+Window arm & Class agreement & N2/XGB & 0.935 [0.911, 0.958] & 0.955 [0.936, 0.974] & 0.020 [0.006, 0.034] & 0.012 \\
+Window arm & Class agreement & N6/XGB & 0.933 [0.909, 0.956] & 0.953 [0.933, 0.972] & 0.020 [0.006, 0.035] & 0.012 \\
+Window arm & Class agreement & Nested & 0.928 [0.904, 0.951] & 0.955 [0.934, 0.973] & 0.026 [0.011, 0.043] & 0.002 \\
+\midrule
+Split arm & ICC (logit) & N2/XGB & 0.930 [0.908, 0.944] & 0.945 [0.927, 0.956] & 0.015 [0.009, 0.023] & 0.001 \\
+Split arm & ICC (logit) & N6/XGB & 0.930 [0.908, 0.944] & 0.944 [0.926, 0.955] & 0.014 [0.008, 0.022] & 0.001 \\
+Split arm & ICC (logit) & Nested & 0.748 [0.680, 0.802] & 0.791 [0.735, 0.831] & 0.042 [0.009, 0.079] & 0.041 \\
+\midrule
+Split arm & SD of probability & N2/XGB & 0.089 [0.070, 0.109] & 0.073 [0.058, 0.089] & $-$0.016 [$-$0.023, $-$0.009] & 0.001 \\
+Split arm & SD of probability & N6/XGB & 0.092 [0.072, 0.112] & 0.075 [0.060, 0.091] & $-$0.016 [$-$0.024, $-$0.009] & 0.001 \\
+Split arm & SD of probability & Nested & 0.129 [0.102, 0.159] & 0.105 [0.083, 0.129] & $-$0.024 [$-$0.038, $-$0.011] & 0.002 \\
+\midrule
+Split arm & Class agreement & N2/XGB & 0.941 [0.917, 0.962] & 0.942 [0.917, 0.965] & 0.001 [$-$0.010, 0.012] & 1.000 \\
+Split arm & Class agreement & N6/XGB & 0.940 [0.917, 0.961] & 0.941 [0.916, 0.964] & 0.001 [$-$0.009, 0.011] & 1.000 \\
+Split arm & Class agreement & Nested & 0.923 [0.900, 0.945] & 0.934 [0.906, 0.958] & 0.010 [$-$0.006, 0.026] & 0.667 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Calibration of window-level probabilities. Ideal values: slope 1, calibration-in-the-large 0. Recalibration was fitted inside the training folds.}
+\label{tab:calibration}
+\begin{tabular}{lllcc}
+\toprule
+Pipeline & Probabilities & Metric & 30 s & 240 s \\
+\midrule
+N2/XGB & raw & Calibration slope & 0.666 [0.544, 1.300] & 0.910 [0.734, 1.697] \\
+N2/XGB & raw & Calibration-in-the-large & 0.616 [$-$0.242, 1.373] & 0.448 [$-$0.238, 1.065] \\
+N2/XGB & recalibrated & Calibration slope & 1.070 [0.871, 1.835] & 1.081 [0.857, 1.998] \\
+N2/XGB & recalibrated & Calibration-in-the-large & 0.077 [$-$0.403, 0.509] & 0.048 [$-$0.525, 0.567] \\
+\midrule
+N6/XGB & raw & Calibration slope & 0.632 [0.516, 1.129] & 0.867 [0.694, 1.685] \\
+N6/XGB & raw & Calibration-in-the-large & 0.653 [$-$0.250, 1.441] & 0.466 [$-$0.237, 1.085] \\
+N6/XGB & recalibrated & Calibration slope & 1.069 [0.866, 1.781] & 1.059 [0.841, 2.045] \\
+N6/XGB & recalibrated & Calibration-in-the-large & 0.098 [$-$0.392, 0.526] & 0.079 [$-$0.492, 0.591] \\
+\midrule
+Nested & raw & Calibration slope & 0.363 [0.273, 0.638] & 0.524 [0.385, 1.089] \\
+Nested & raw & Calibration-in-the-large & 0.949 [$-$0.183, 2.048] & 0.598 [$-$0.188, 1.300] \\
+Nested & recalibrated & Calibration slope & 0.884 [0.708, 1.355] & 0.759 [0.581, 1.437] \\
+Nested & recalibrated & Calibration-in-the-large & 0.105 [$-$0.359, 0.550] & 0.116 [$-$0.501, 0.664] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Effect of recalibration (after minus before) on performance at probability threshold 0.5.}
+\label{tab:recal}
+\begin{tabular}{llccccc}
+\toprule
+Pipeline & Window & ROC-AUC & Bal. acc. & Brier & Sensitivity & Specificity \\
+\midrule
+N2/XGB & 30 s & $-$0.003 [$-$0.007, $-$0.001] & 0.001 [$-$0.007, 0.009] & $-$0.007 [$-$0.017, 0.002] & 0.023 [0.012, 0.035] & $-$0.021 [$-$0.033, $-$0.011] \\
+N2/XGB & 240 s & $-$0.002 [$-$0.006, 0.001] & $-$0.003 [$-$0.015, 0.010] & $-$0.001 [$-$0.009, 0.006] & 0.031 [0.014, 0.050] & $-$0.036 [$-$0.056, $-$0.017] \\
+\midrule
+N6/XGB & 30 s & $-$0.003 [$-$0.007, $-$0.000] & 0.000 [$-$0.006, 0.008] & $-$0.009 [$-$0.020, 0.001] & 0.020 [0.011, 0.032] & $-$0.020 [$-$0.030, $-$0.010] \\
+N6/XGB & 240 s & $-$0.002 [$-$0.007, 0.001] & $-$0.003 [$-$0.015, 0.010] & $-$0.002 [$-$0.009, 0.005] & 0.029 [0.014, 0.046] & $-$0.035 [$-$0.055, $-$0.016] \\
+\midrule
+Nested & 30 s & 0.019 [0.006, 0.034] & $-$0.003 [$-$0.013, 0.007] & $-$0.016 [$-$0.029, $-$0.004] & 0.021 [0.008, 0.036] & $-$0.027 [$-$0.042, $-$0.013] \\
+Nested & 240 s & 0.003 [$-$0.001, 0.009] & $-$0.006 [$-$0.021, 0.008] & $-$0.003 [$-$0.011, 0.004] & 0.033 [0.014, 0.054] & $-$0.045 [$-$0.069, $-$0.024] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{All metrics by pipeline and window duration (point estimates; classification at probability 0.5).}
+\label{tab:allmetrics}
+\begin{tabular}{llccccccc}
+\toprule
+Pipeline & Window & AUC & Accuracy & Bal. acc. & Sensitivity & Specificity & F1 & Brier \\
+\midrule
+Nested & 30 s & 0.878 & 0.831 & 0.834 & 0.807 & 0.860 & 0.841 & 0.143 \\
+Nested & 60 s & 0.894 & 0.838 & 0.841 & 0.812 & 0.870 & 0.847 & 0.127 \\
+Nested & 120 s & 0.897 & 0.831 & 0.836 & 0.794 & 0.878 & 0.839 & 0.129 \\
+Nested & 240 s & 0.908 & 0.839 & 0.844 & 0.800 & 0.888 & 0.846 & 0.120 \\
+Nested & Full recording & 0.918 & 0.848 & 0.852 & 0.808 & 0.897 & 0.854 & 0.110 \\
+\midrule
+N2/XGB & 30 s & 0.926 & 0.847 & 0.850 & 0.822 & 0.877 & 0.856 & 0.116 \\
+N2/XGB & 60 s & 0.934 & 0.848 & 0.851 & 0.825 & 0.877 & 0.857 & 0.108 \\
+N2/XGB & 120 s & 0.930 & 0.843 & 0.847 & 0.810 & 0.884 & 0.851 & 0.112 \\
+N2/XGB & 240 s & 0.938 & 0.853 & 0.857 & 0.820 & 0.893 & 0.860 & 0.101 \\
+N2/XGB & Full recording & 0.944 & 0.862 & 0.866 & 0.824 & 0.909 & 0.869 & 0.093 \\
+\midrule
+N6/XGB & 30 s & 0.921 & 0.840 & 0.843 & 0.815 & 0.871 & 0.849 & 0.121 \\
+N6/XGB & 60 s & 0.931 & 0.845 & 0.849 & 0.819 & 0.878 & 0.854 & 0.111 \\
+N6/XGB & 120 s & 0.927 & 0.842 & 0.846 & 0.810 & 0.882 & 0.850 & 0.114 \\
+N6/XGB & 240 s & 0.936 & 0.852 & 0.856 & 0.818 & 0.894 & 0.860 & 0.103 \\
+N6/XGB & Full recording & 0.942 & 0.862 & 0.866 & 0.825 & 0.908 & 0.869 & 0.095 \\
+\midrule
+N0/XGB & 30 s & 0.914 & 0.838 & 0.841 & 0.811 & 0.871 & 0.847 & 0.125 \\
+N0/XGB & 60 s & 0.918 & 0.837 & 0.841 & 0.808 & 0.873 & 0.846 & 0.119 \\
+N0/XGB & 120 s & 0.916 & 0.834 & 0.839 & 0.799 & 0.879 & 0.842 & 0.121 \\
+N0/XGB & 240 s & 0.923 & 0.841 & 0.846 & 0.804 & 0.887 & 0.849 & 0.112 \\
+N0/XGB & Full recording & 0.927 & 0.846 & 0.852 & 0.802 & 0.901 & 0.852 & 0.105 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{All 35 pipelines of stage 1 (10 repeats), ordered by mean inner AUC.}
+\label{tab:overview}
+\begin{tabular}{llrcccccc}
+\toprule
+Feature set & Model & Features & Inner AUC & AUC 30 s & AUC 240 s & AUC full & Bal. acc. 240 s & Brier 240 s \\
+\midrule
+N2 & XGB & 2907 & 0.931 & 0.934 & 0.945 & 0.950 & 0.863 & 0.096 \\
+N6 & XGB & 6039 & 0.930 & 0.927 & 0.941 & 0.946 & 0.853 & 0.100 \\
+N0 & XGB & 1539 & 0.918 & 0.923 & 0.929 & 0.934 & 0.843 & 0.109 \\
+N1 & XGB & 2394 & 0.917 & 0.922 & 0.930 & 0.935 & 0.855 & 0.108 \\
+N5 & XGB & 2961 & 0.915 & 0.915 & 0.922 & 0.929 & 0.840 & 0.114 \\
+N2 & LR & 2907 & 0.912 & 0.886 & 0.904 & 0.911 & 0.835 & 0.127 \\
+N6 & RF & 6039 & 0.907 & 0.906 & 0.917 & 0.923 & 0.840 & 0.121 \\
+N6 & LR & 6039 & 0.905 & 0.872 & 0.891 & 0.896 & 0.829 & 0.134 \\
+N0 & LR & 1539 & 0.905 & 0.872 & 0.889 & 0.894 & 0.815 & 0.137 \\
+N2 & RF & 2907 & 0.904 & 0.910 & 0.916 & 0.922 & 0.836 & 0.121 \\
+N1 & LR & 2394 & 0.904 & 0.871 & 0.890 & 0.894 & 0.812 & 0.134 \\
+N5 & LR & 2961 & 0.900 & 0.870 & 0.887 & 0.892 & 0.820 & 0.135 \\
+N2 & LDA & 2907 & 0.899 & 0.883 & 0.899 & 0.905 & 0.830 & 0.139 \\
+N0 & LDA & 1539 & 0.897 & 0.894 & 0.918 & 0.925 & 0.838 & 0.124 \\
+N6 & LDA & 6039 & 0.896 & 0.872 & 0.892 & 0.895 & 0.823 & 0.144 \\
+N1 & LDA & 2394 & 0.894 & 0.883 & 0.905 & 0.912 & 0.827 & 0.136 \\
+N0 & RF & 1539 & 0.892 & 0.892 & 0.897 & 0.902 & 0.826 & 0.130 \\
+N6 & ET & 6039 & 0.892 & 0.887 & 0.894 & 0.900 & 0.824 & 0.131 \\
+N1 & RF & 2394 & 0.892 & 0.893 & 0.899 & 0.904 & 0.824 & 0.129 \\
+N5 & LDA & 2961 & 0.890 & 0.871 & 0.892 & 0.898 & 0.817 & 0.145 \\
+N5 & RF & 2961 & 0.890 & 0.888 & 0.895 & 0.900 & 0.818 & 0.130 \\
+N4 & LDA & 1194 & 0.889 & 0.867 & 0.895 & 0.903 & 0.822 & 0.142 \\
+N2 & ET & 2907 & 0.889 & 0.882 & 0.889 & 0.895 & 0.826 & 0.133 \\
+N3 & LR & 741 & 0.885 & 0.842 & 0.859 & 0.865 & 0.781 & 0.154 \\
+N4 & LR & 1194 & 0.884 & 0.836 & 0.854 & 0.856 & 0.774 & 0.160 \\
+N3 & LDA & 741 & 0.883 & 0.862 & 0.887 & 0.899 & 0.829 & 0.138 \\
+N0 & ET & 1539 & 0.883 & 0.878 & 0.880 & 0.883 & 0.819 & 0.137 \\
+N1 & ET & 2394 & 0.882 & 0.879 & 0.881 & 0.886 & 0.818 & 0.137 \\
+N5 & ET & 2961 & 0.880 & 0.873 & 0.877 & 0.881 & 0.815 & 0.139 \\
+N4 & XGB & 1194 & 0.870 & 0.860 & 0.851 & 0.853 & 0.804 & 0.158 \\
+N3 & XGB & 741 & 0.863 & 0.857 & 0.844 & 0.843 & 0.792 & 0.166 \\
+N4 & ET & 1194 & 0.862 & 0.855 & 0.852 & 0.854 & 0.786 & 0.148 \\
+N4 & RF & 1194 & 0.861 & 0.854 & 0.850 & 0.851 & 0.788 & 0.151 \\
+N3 & ET & 741 & 0.860 & 0.853 & 0.846 & 0.847 & 0.782 & 0.151 \\
+N3 & RF & 741 & 0.858 & 0.854 & 0.847 & 0.848 & 0.780 & 0.152 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{How often each pipeline was selected by the nested procedure.}
+\label{tab:selection}
+\begin{tabular}{lcc}
+\toprule
+Pipeline & Times selected (of 50 splits) & Mean inner AUC \\
+\midrule
+N6\_all / xgb & 16 & 0.930 \\
+N2\_coh\_subband / xgb & 16 & 0.943 \\
+N2\_coh\_subband / lr & 3 & 0.947 \\
+N3\_spectral\_complexity / lda & 3 & 0.943 \\
+N2\_coh\_subband / lda & 2 & 0.951 \\
+N4\_derived / lda & 2 & 0.945 \\
+N1\_coh\_icoh / lr & 2 & 0.910 \\
+N0\_spectral\_coh / xgb & 2 & 0.927 \\
+N1\_coh\_icoh / lda & 1 & 0.933 \\
+N0\_spectral\_coh / lda & 1 & 0.947 \\
+N5\_coh\_icoh\_derived\_cx / lr & 1 & 0.923 \\
+N6\_all / lda & 1 & 0.954 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Permutation test of the primary pipeline (N2/XGB).}
+\label{tab:perm}
+\begin{tabular}{lc}
+\toprule
+Quantity & Value \\
+\midrule
+Permutations & 100 \\
+Observed AUC, repeat 1 & 0.901 \\
+Observed AUC, minimum over 50 repeats & 0.895 \\
+Observed AUC, median over 50 repeats & 0.943 \\
+Null mean (SD) & 0.503 (0.100) \\
+Null 2.5th - 97.5th percentile & 0.329 - 0.683 \\
+Null maximum & 0.725 \\
+Null permutations at least as high as observed & 0 \\
+One-sided p (smallest attainable 0.0099) & 0.0099 \\
+Mean inner AUC under shuffled labels & 0.524 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Artifact sensitivity (N2/XGB, 63 participants with at least one clean block, 10 repeats): paired differences relative to the original analysis.}
+\label{tab:artifact}
+\begin{tabular}{llccc}
+\toprule
+Analysis & Window & ROC-AUC & Bal. acc. & Brier \\
+\midrule
+Retrain without flagged segments & 30 s & $-$0.001 [$-$0.009, 0.007] & $-$0.015 [$-$0.028, $-$0.002] & 0.003 [$-$0.003, 0.010] \\
+Retrain without flagged segments & 240 s & $-$0.002 [$-$0.011, 0.006] & $-$0.005 [$-$0.021, 0.010] & 0.002 [$-$0.004, 0.008] \\
+\midrule
+Test blocks free of flagged segments & 30 s & 0.014 [0.001, 0.031] & 0.015 [$-$0.000, 0.033] & $-$0.013 [$-$0.026, $-$0.002] \\
+Test blocks free of flagged segments & 240 s & 0.004 [$-$0.002, 0.010] & 0.006 [$-$0.005, 0.019] & $-$0.004 [$-$0.010, 0.001] \\
+\midrule
+Both & 30 s & 0.013 [$-$0.001, 0.029] & $-$0.003 [$-$0.022, 0.015] & $-$0.008 [$-$0.021, 0.005] \\
+Both & 240 s & 0.001 [$-$0.009, 0.012] & 0.003 [$-$0.013, 0.019] & $-$0.002 [$-$0.010, 0.007] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Duration effect (240 s minus 30 s) with all blocks versus blocks free of flagged segments (post hoc, descriptive).}
+\label{tab:artifact_dur}
+\begin{tabular}{llcc}
+\toprule
+Metric & Contrast & Estimate [95\% CI] & p (bootstrap) \\
+\midrule
+roc\_auc & any blocks: 240 s minus 30 s & 0.014 [$-$0.002, 0.032] & 0.085 \\
+roc\_auc & clean blocks: 240 s minus 30 s & 0.004 [$-$0.012, 0.018] & 0.609 \\
+roc\_auc & duration effect, clean minus any & $-$0.011 [$-$0.026, 0.002] & 0.113 \\
+balanced\_accuracy & any blocks: 240 s minus 30 s & 0.005 [$-$0.017, 0.025] & 0.673 \\
+balanced\_accuracy & clean blocks: 240 s minus 30 s & $-$0.005 [$-$0.034, 0.022] & 0.727 \\
+balanced\_accuracy & duration effect, clean minus any & $-$0.009 [$-$0.031, 0.012] & 0.385 \\
+brier & any blocks: 240 s minus 30 s & $-$0.013 [$-$0.030, 0.004] & 0.126 \\
+brier & clean blocks: 240 s minus 30 s & $-$0.004 [$-$0.020, 0.013] & 0.666 \\
+brier & duration effect, clean minus any & 0.009 [$-$0.002, 0.022] & 0.127 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Median intraclass correlation (ICC) of base features by window duration and family (participant bootstrap).}
+\label{tab:icc}
+\begin{tabular}{lccccc}
+\toprule
+Feature family & 30 s & 60 s & 120 s & 240 s & Change, 240 minus 30 s [95\% CI] \\
+\midrule
+delta log power & 0.27 & 0.40 & 0.52 & 0.64 & 0.374 [0.282, 0.479] \\
+delta relative power & 0.55 & 0.65 & 0.74 & 0.81 & 0.254 [0.223, 0.312] \\
+theta log power & 0.57 & 0.65 & 0.71 & 0.77 & 0.206 [0.173, 0.306] \\
+theta relative power & 0.42 & 0.56 & 0.66 & 0.73 & 0.310 [0.258, 0.436] \\
+alpha log power & 0.81 & 0.84 & 0.87 & 0.89 & 0.083 [0.061, 0.124] \\
+alpha relative power & 0.79 & 0.84 & 0.86 & 0.89 & 0.097 [0.069, 0.146] \\
+beta log power & 0.60 & 0.66 & 0.73 & 0.84 & 0.237 [0.111, 0.325] \\
+beta relative power & 0.50 & 0.55 & 0.64 & 0.73 & 0.232 [0.164, 0.335] \\
+gamma log power & 0.48 & 0.51 & 0.58 & 0.71 & 0.235 [0.116, 0.366] \\
+gamma relative power & 0.38 & 0.46 & 0.56 & 0.67 & 0.283 [0.168, 0.339] \\
+hjorth activity & 0.22 & 0.30 & 0.40 & 0.59 & 0.369 [0.281, 0.440] \\
+hjorth mobility & 0.42 & 0.49 & 0.57 & 0.73 & 0.314 [0.213, 0.404] \\
+hjorth complexity & 0.50 & 0.56 & 0.66 & 0.78 & 0.284 [0.201, 0.331] \\
+All 247 base features & 0.49 & 0.57 & 0.66 & 0.76 & 0.267 [0.225, 0.310] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Top 20 features by XGBoost gain importance of the primary pipeline (descriptive; average of five fold models and one full-data model).}
+\label{tab:topfeat}
+\begin{tabular}{llcc}
+\toprule
+Feature & Type & Mean importance & Selected in (of 6 models) \\
+\midrule
+T6\_theta1\_relative\_power & relative band power & 0.0676 & 6 \\
+T5\_theta1\_relative\_power & relative band power & 0.0643 & 6 \\
+F8-Fz\_alpha\_coh & coherence & 0.0253 & 6 \\
+P4\_theta\_relative\_power & relative band power & 0.0237 & 6 \\
+Fz\_theta1\_relative\_power & relative band power & 0.0235 & 6 \\
+F7-Fz\_alpha\_coh & coherence & 0.0177 & 6 \\
+F3-F4\_alpha\_coh & coherence & 0.0171 & 6 \\
+Fz\_theta\_relative\_power & relative band power & 0.0171 & 6 \\
+T3\_beta1\_relative\_power & relative band power & 0.0148 & 6 \\
+F3-F8\_alpha\_coh & coherence & 0.0123 & 6 \\
+O2\_theta1\_relative\_power & relative band power & 0.0121 & 6 \\
+Fp1-F4\_alpha2\_scoh & sub-band coherence & 0.0121 & 6 \\
+Fp1-F4\_alpha\_coh & coherence & 0.0119 & 6 \\
+O1-Cz\_alpha\_coh & coherence & 0.0109 & 6 \\
+P4-O2\_theta\_coh & coherence & 0.0106 & 5 \\
+F4-F8\_alpha\_coh & coherence & 0.0104 & 5 \\
+T4\_theta1\_relative\_power & relative band power & 0.0102 & 6 \\
+O1\_alpha\_log\_power & log band power & 0.0101 & 6 \\
+T3\_theta\_relative\_power & relative band power & 0.0098 & 6 \\
+P4-O2\_beta2\_scoh & sub-band coherence & 0.0094 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Importance shares by feature type and, for power and descriptor features, by scalp region.}
+\label{tab:impshares}
+\begin{tabular}{lc}
+\toprule
+Group & Share of total importance \\
+\midrule
+relative band power & 0.382 \\
+coherence & 0.267 \\
+sub-band coherence & 0.164 \\
+log band power & 0.142 \\
+Hjorth and spectral descriptors & 0.045 \\
+Region: Temporal & 0.264 \\
+Region: Frontal & 0.124 \\
+Region: Parietal & 0.093 \\
+Region: Occipital & 0.069 \\
+Region: Central & 0.019 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Top 20 single-feature AUCs for AD versus CN (participant means; exploratory, no multiplicity correction).}
+\label{tab:univ}
+\begin{tabular}{lccc}
+\toprule
+Feature & AUC 30 s & AUC 240 s & Higher in \\
+\midrule
+O2\_alpha\_relative\_power & 0.149 & 0.150 & CN \\
+O2\_alpha\_log\_power & 0.169 & 0.162 & CN \\
+T5\_alpha\_relative\_power & 0.163 & 0.162 & CN \\
+O2\_hjorth\_complexity & 0.808 & 0.816 & AD \\
+T5\_alpha\_log\_power & 0.186 & 0.185 & CN \\
+Fz\_theta\_relative\_power & 0.785 & 0.808 & AD \\
+O1\_alpha\_relative\_power & 0.197 & 0.193 & CN \\
+O2\_delta\_relative\_power & 0.805 & 0.802 & AD \\
+T6\_alpha\_relative\_power & 0.200 & 0.201 & CN \\
+P3\_alpha\_relative\_power & 0.213 & 0.207 & CN \\
+O2\_beta\_log\_power & 0.194 & 0.210 & CN \\
+O1\_alpha\_log\_power & 0.208 & 0.210 & CN \\
+F7\_theta\_log\_power & 0.768 & 0.789 & AD \\
+F3\_theta\_relative\_power & 0.780 & 0.785 & AD \\
+T6\_alpha\_log\_power & 0.224 & 0.216 & CN \\
+F4\_theta\_relative\_power & 0.762 & 0.781 & AD \\
+T6\_theta\_relative\_power & 0.775 & 0.780 & AD \\
+Fp1\_theta\_relative\_power & 0.780 & 0.779 & AD \\
+P3\_alpha\_log\_power & 0.226 & 0.225 & CN \\
+T3\_theta\_relative\_power & 0.770 & 0.774 & AD \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Calibration slope and calibration-in-the-large at all durations.}
+\label{tab:calibration_all}
+\begin{tabular}{lllcccc}
+\toprule
+Pipeline & Probabilities & Metric & 30 s & 60 s & 120 s & 240 s \\
+\midrule
+N2/XGB & raw & Slope & 0.666 [0.544, 1.300] & 0.796 [0.647, 1.608] & 0.802 [0.647, 1.446] & 0.910 [0.734, 1.697] \\
+N2/XGB & raw & CITL & 0.616 [$-$0.242, 1.373] & 0.559 [$-$0.192, 1.235] & 0.558 [$-$0.189, 1.212] & 0.448 [$-$0.238, 1.065] \\
+N2/XGB & recalibrated & Slope & 1.070 [0.871, 1.835] & 1.101 [0.885, 2.030] & 1.064 [0.854, 1.944] & 1.081 [0.857, 1.998] \\
+N2/XGB & recalibrated & CITL & 0.077 [$-$0.403, 0.509] & 0.067 [$-$0.447, 0.529] & 0.059 [$-$0.475, 0.541] & 0.048 [$-$0.525, 0.567] \\
+N6/XGB & raw & Slope & 0.632 [0.516, 1.129] & 0.751 [0.604, 1.487] & 0.763 [0.613, 1.460] & 0.867 [0.694, 1.685] \\
+N6/XGB & raw & CITL & 0.653 [$-$0.250, 1.441] & 0.604 [$-$0.180, 1.291] & 0.588 [$-$0.189, 1.267] & 0.466 [$-$0.237, 1.085] \\
+N6/XGB & recalibrated & Slope & 1.069 [0.866, 1.781] & 1.087 [0.866, 2.007] & 1.051 [0.835, 1.880] & 1.059 [0.841, 2.045] \\
+N6/XGB & recalibrated & CITL & 0.098 [$-$0.392, 0.526] & 0.103 [$-$0.407, 0.564] & 0.094 [$-$0.444, 0.572] & 0.079 [$-$0.492, 0.591] \\
+N0/XGB & raw & Slope & 0.617 [0.487, 1.079] & 0.696 [0.545, 1.286] & 0.719 [0.557, 1.265] & 0.793 [0.614, 1.424] \\
+N0/XGB & raw & CITL & 0.634 [$-$0.235, 1.376] & 0.559 [$-$0.207, 1.253] & 0.556 [$-$0.198, 1.223] & 0.464 [$-$0.251, 1.097] \\
+Nested & raw & Slope & 0.363 [0.273, 0.638] & 0.427 [0.318, 0.806] & 0.459 [0.343, 0.857] & 0.524 [0.385, 1.089] \\
+Nested & raw & CITL & 0.949 [$-$0.183, 2.048] & 0.753 [$-$0.129, 1.650] & 0.773 [$-$0.094, 1.585] & 0.598 [$-$0.188, 1.300] \\
+Nested & recalibrated & Slope & 0.884 [0.708, 1.355] & 0.857 [0.680, 1.411] & 0.822 [0.642, 1.366] & 0.759 [0.581, 1.437] \\
+Nested & recalibrated & CITL & 0.105 [$-$0.359, 0.550] & 0.104 [$-$0.426, 0.592] & 0.144 [$-$0.420, 0.650] & 0.116 [$-$0.501, 0.664] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Paired comparison of the primary pipeline with the other finalists (exploratory, no multiplicity correction).}
+\label{tab:finalists}
+\begin{tabular}{llccc}
+\toprule
+Comparison & Metric & Window & Difference [95\% CI] & p (bootstrap) \\
+\midrule
+N2 / xgb minus N6 / xgb & roc\_auc & 30 s & 0.005 [0.000, 0.010] & 0.033 \\
+N2 / xgb minus N6 / xgb & roc\_auc & 240 s & 0.002 [$-$0.002, 0.009] & 0.361 \\
+N2 / xgb minus N6 / xgb & brier & 30 s & $-$0.005 [$-$0.010, $-$0.001] & 0.016 \\
+N2 / xgb minus N6 / xgb & brier & 240 s & $-$0.002 [$-$0.006, 0.002] & 0.505 \\
+N2 / xgb minus N0 / xgb & roc\_auc & 30 s & 0.012 [$-$0.000, 0.026] & 0.053 \\
+N2 / xgb minus N0 / xgb & roc\_auc & 240 s & 0.016 [0.003, 0.032] & 0.010 \\
+N2 / xgb minus N0 / xgb & brier & 30 s & $-$0.009 [$-$0.020, 0.001] & 0.086 \\
+N2 / xgb minus N0 / xgb & brier & 240 s & $-$0.011 [$-$0.023, $-$0.001] & 0.028 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Variability of the pooled AUC across cross-validation repeats and across random block draws.}
+\label{tab:variability}
+\begin{tabular}{lllcccc}
+\toprule
+Source & Pipeline & Window & Min & Median & Max & SD \\
+\midrule
+Per CV repeat (50) & N0/XGB & 240 s & 0.878 & 0.926 & 0.958 & 0.020 \\
+Per CV repeat (50) & N0/XGB & 30 s & 0.870 & 0.917 & 0.950 & 0.020 \\
+Per CV repeat (50) & N2/XGB & 240 s & 0.895 & 0.939 & 0.970 & 0.019 \\
+Per CV repeat (50) & N2/XGB & 30 s & 0.887 & 0.932 & 0.960 & 0.018 \\
+Per CV repeat (50) & N6/XGB & 240 s & 0.901 & 0.936 & 0.971 & 0.018 \\
+Per CV repeat (50) & N6/XGB & 30 s & 0.886 & 0.927 & 0.957 & 0.018 \\
+Per window draw (100) & N2/XGB & 30 s & 0.888 & 0.926 (mean) & 0.954 & 0.014 \\
+Per window draw (100) & N2/XGB & 60 s & 0.906 & 0.934 (mean) & 0.954 & 0.009 \\
+Per window draw (100) & N2/XGB & 120 s & 0.906 & 0.930 (mean) & 0.954 & 0.010 \\
+Per window draw (100) & N2/XGB & 240 s & 0.917 & 0.938 (mean) & 0.953 & 0.008 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Label-free recording-quality metrics as single predictors of AD versus control (AUC; values transcribed from the screening notebooks). A dataset was rejected if any metric separated the groups with AUC above about 0.75.}
+\label{tab:qcgate}
+\begin{tabular}{lccccccc}
+\toprule
+Dataset & Duration & Median amplitude & Channel SD & Re-reference index & 41-48 / 31-39 Hz power & 50 Hz line noise & Gate \\
+\midrule
+ds004504 (65 participants) & 0.540 & 0.596 & 0.581 & 0.553 & 0.623 & 0.504 & passed \\
+BrainLat pilot (15 files) & 0.643 & 1.000 & 1.000 & 0.732 & 0.911 & 0.732 & failed \\
+\bottomrule
+\end{tabular}
+\end{table}
+

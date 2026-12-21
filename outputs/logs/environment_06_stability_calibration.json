@@ -1,0 +1,15 @@
+{
+  "notebook": "06_stability_calibration",
+  "python": "3.11.4",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "random_state": 42,
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1",
+    "mne": "1.13.2",
+    "matplotlib": "3.11.2",
+    "xgboost": "3.2.0"
+  }
+}

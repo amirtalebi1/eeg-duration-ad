@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Duration effect (240 s minus 30 s) with all blocks versus blocks free of flagged segments (post hoc, descriptive).}
+\label{tab:artifact_dur}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llcc}
+\toprule
+Metric & Contrast & Estimate [95\% CI] & p (bootstrap) \\
+\midrule
+roc\_auc & any blocks: 240 s minus 30 s & 0.014 [$-$0.002, 0.032] & 0.085 \\
+roc\_auc & clean blocks: 240 s minus 30 s & 0.004 [$-$0.012, 0.018] & 0.609 \\
+roc\_auc & duration effect, clean minus any & $-$0.011 [$-$0.026, 0.002] & 0.113 \\
+balanced\_accuracy & any blocks: 240 s minus 30 s & 0.005 [$-$0.017, 0.025] & 0.673 \\
+balanced\_accuracy & clean blocks: 240 s minus 30 s & $-$0.005 [$-$0.034, 0.022] & 0.727 \\
+balanced\_accuracy & duration effect, clean minus any & $-$0.009 [$-$0.031, 0.012] & 0.385 \\
+brier & any blocks: 240 s minus 30 s & $-$0.013 [$-$0.030, 0.004] & 0.126 \\
+brier & clean blocks: 240 s minus 30 s & $-$0.004 [$-$0.020, 0.013] & 0.666 \\
+brier & duration effect, clean minus any & 0.009 [$-$0.002, 0.022] & 0.127 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

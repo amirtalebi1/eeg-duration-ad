@@ -1,0 +1,9 @@
+duration_sec,diagnosis,participants,at_least_1_segment,at_least_2_segments,min_segments,median_segments,max_segments,total_segments
+30,AD,36,36,36,10,27.0,42,953
+30,CN,29,29,29,24,27.0,32,790
+60,AD,36,36,36,5,13.0,21,469
+60,CN,29,29,29,12,13.0,16,388
+120,AD,36,36,36,2,6.0,10,224
+120,CN,29,29,29,6,6.0,8,188
+240,AD,36,36,35,1,3.0,5,104
+240,CN,29,29,29,3,3.0,4,90

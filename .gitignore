@@ -1,0 +1,15 @@
+# downloaded EEG data (see README)
+datasets/*
+!datasets/README.md
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+# large intermediate files that are rebuilt by the notebooks
+outputs/data/features_car_30s.csv
+outputs/data/features_extended_30s.csv
+outputs/data/features_extra_car_30s.csv
+outputs/data/features_derived_car_30s.csv
+outputs/data/stage2_chunks/
+outputs/data/permutation_chunks/
+notebooks/results_cau*/clean_fif/

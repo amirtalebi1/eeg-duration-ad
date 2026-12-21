@@ -1,0 +1,3 @@
+diagnosis,n,age_mean,age_sd,n_female,n_male,MMSE_mean,MMSE_sd,recording_min_mean,recording_min_sd
+AD,36,66.39,7.89,24,12,17.75,4.5,13.49,2.74
+CN,29,67.9,5.4,11,18,30.0,0.0,13.86,1.11

@@ -1,0 +1,8 @@
+Set,Name,Blocks,Features
+N0,N0_car_spectral_coh,B + S + K,1539
+N1,N1_car_coh_icoh,B + S + K + I,2394
+N2,N2_car_coh_subband,B + S + K + SC,2907
+N3,N3_car_spectral_complexity,B + S + X,741
+N4,N4_car_derived,B + S + D,1194
+N5,N5_car_coh_icoh_derived_cx,B + S + K + I + D + X,2961
+N6,N6_car_all,B + S + K + W + I + SC + K2 + D + X,6039

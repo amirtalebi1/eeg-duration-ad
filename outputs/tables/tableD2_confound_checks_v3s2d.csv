@@ -1,0 +1,15 @@
+score,check,n,value,ci_lo,ci_hi,p_value
+240 s window (mean over draws and repeats),AUC within female,AD 24 / CN 11,0.9659090909090909,0.9052083333333333,1.0,
+240 s window (mean over draws and repeats),AUC within male,AD 12 / CN 18,0.9537037037037037,0.8611111111111112,1.0,
+240 s window (mean over draws and repeats),AUC within all,AD 36 / CN 29,0.9568965517241379,0.9090038314176245,0.9904454022988505,
+240 s window (mean over draws and repeats),"Spearman rho, score vs age, within AD",36,-0.031711288348229914,,,0.8543281632448363
+240 s window (mean over draws and repeats),"Spearman rho, score vs age, within CN",29,-0.05409432716704422,,,0.7804773257116611
+240 s window (mean over draws and repeats),"Spearman rho, score vs MMSE, within AD",36,0.027969408287854207,,,0.8713645853264607
+full recording (mean over repeats),AUC within female,AD 24 / CN 11,0.9659090909090909,0.9015151515151515,1.0,
+full recording (mean over repeats),AUC within male,AD 12 / CN 18,0.9583333333333334,0.875,1.0,
+full recording (mean over repeats),AUC within all,AD 36 / CN 29,0.960727969348659,0.9166666666666666,0.9904214559386973,
+full recording (mean over repeats),"Spearman rho, score vs age, within AD",36,-0.017531443964875073,,,0.9191662311484045
+full recording (mean over repeats),"Spearman rho, score vs age, within CN",29,-0.04767216960383349,,,0.8060155872914349
+full recording (mean over repeats),"Spearman rho, score vs MMSE, within AD",36,0.0034141061759822037,,,0.9842334503202854
+demographic only,AUC of sex alone (female = AD direction),65,0.6436781609195402,,,
+demographic only,AUC of age alone (older = AD direction),65,0.4363026819923372,,,

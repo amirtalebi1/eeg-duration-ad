@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Classifiers and tuning grids. Feature selection, scaling and tuning were fitted inside the training participants only.}
+\label{tab:models}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llllp{3cm}}
+\toprule
+Model & Fixed settings & Tuned (inner CV) & Training weights & Feature selection \\
+\midrule
+LR & Logistic regression, L2, lbfgs; standardised inputs & C in \{1e-4, 1e-3, ..., 100\} & participant-equal weights & ANOVA F, k in \{100, 300, 800\} \\
+LDA & Linear discriminant analysis, shrinkage 'auto'; standardised inputs & no model grid & no sample weights & ANOVA F, k in \{100, 300, 800\} \\
+XGB & 300 trees, learning rate 0.05, subsample 0.8, colsample 0.5, min child weight 2 & max depth in \{2, 3, 4\} & participant-equal weights & ANOVA F, k in \{100, 300, 800\} \\
+ET & Extra trees, 500 trees, min leaf 5, sqrt features & max depth in \{3, 6, none\} & participant-equal weights & ANOVA F, k in \{100, 300, 800\} \\
+RF & Random forest, 500 trees, min leaf 5, sqrt features & max depth in \{3, 6, none\} & participant-equal weights & ANOVA F, k in \{100, 300, 800\} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

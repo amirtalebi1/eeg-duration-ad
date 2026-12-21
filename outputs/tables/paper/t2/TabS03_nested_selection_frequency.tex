@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{How often each pipeline was selected by the nested procedure.}
+\label{tab:selection}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcc}
+\toprule
+Pipeline & Times selected (of 50 splits) & Mean inner AUC \\
+\midrule
+N6\_all / xgb & 16 & 0.930 \\
+N2\_coh\_subband / xgb & 16 & 0.943 \\
+N2\_coh\_subband / lr & 3 & 0.947 \\
+N3\_spectral\_complexity / lda & 3 & 0.943 \\
+N2\_coh\_subband / lda & 2 & 0.951 \\
+N4\_derived / lda & 2 & 0.945 \\
+N1\_coh\_icoh / lr & 2 & 0.910 \\
+N0\_spectral\_coh / xgb & 2 & 0.927 \\
+N1\_coh\_icoh / lda & 1 & 0.933 \\
+N0\_spectral\_coh / lda & 1 & 0.947 \\
+N5\_coh\_icoh\_derived\_cx / lr & 1 & 0.923 \\
+N6\_all / lda & 1 & 0.954 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

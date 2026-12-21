@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Evaluation and statistical settings. All analyses are exploratory.}
+\label{tab:evalsettings}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lp{0.72\linewidth}}
+\toprule
+Component & Setting \\
+\midrule
+Participants & 65 (36 AD, 29 CN); the participant is the independent unit \\
+Segments and windows & 30-s segments; windows of 30, 60, 120, 240 s = first 1, 2, 4, 8 segments of a complete 240-s block; prediction = mean of segment probabilities; all complete blocks per participant \\
+Outer cross-validation & Repeated stratified 5-fold over participants; 10 repeats in stage 1 (35 pipelines), 50 repeats for 3 finalists (repeats 1-10 shared) \\
+Inner cross-validation & Stratified group 5-fold, 2 repeats, selection by participant-level AUC; ties go to the more regularised setting \\
+Window draws & 100 random complete blocks per participant, metrics averaged \\
+Confidence intervals & Participant bootstrap, 5000 resamples (stratified), percentile intervals; Holm correction over the three duration contrasts \\
+Stability & Window arm (same model, different blocks) and split arm (same block, different training splits): logit ICC, SD of probability, class agreement; 5000 bootstrap resamples \\
+Calibration & Slope and calibration-in-the-large per repetition; 2000 bootstrap resamples; recalibration (intercept and slope per duration) fitted on inner out-of-fold windows of the training participants \\
+Permutation test & 100 label permutations within outer test folds (repeat 1), primary pipeline, full pipeline re-run \\
+Sensitivity & Segments with robust z > 5 on amplitude (79) removed from training and/or test blocks \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

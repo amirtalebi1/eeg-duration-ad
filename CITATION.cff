@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Code for: Effect of Resting-State EEG Recording Duration on Alzheimer's Disease Classification: Stability, Calibration and External Validation"
+version: 1.0.0
+license: MIT
+authors:
+  - given-names: Amir
+    family-names: Talebi
+  - given-names: Hadis
+    family-names: Khani
+  - given-names: Kimia
+    family-names: Shirini
+  - given-names: Sina
+    family-names: Samadi Gharehveran

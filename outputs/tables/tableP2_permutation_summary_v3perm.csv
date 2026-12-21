@@ -1,0 +1,2 @@
+observed_file,n_permutations,observed_auc_repeat1,observed_auc_min_over_repeats,observed_auc_median_over_repeats,n_repeats_observed,null_mean,null_sd,null_q025,null_q975,null_max,n_null_ge_observed_repeat1,p_value_one_sided,null_mean_inner_auc
+segment_predictions__N2_car_coh_subband__xgb__v3s2.csv.gz,100,0.9013409961685823,0.8946360153256706,0.9434865900383143,50,0.5026340996168581,0.09988669173692225,0.32935823754789273,0.6829980842911877,0.7250957854406129,0,0.009900990099009901,0.5240467244056543

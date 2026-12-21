@@ -1,0 +1,11 @@
+Group,Share of total importance
+relative band power,0.382
+coherence,0.267
+sub-band coherence,0.164
+log band power,0.142
+Hjorth and spectral descriptors,0.045
+Region: Temporal,0.264
+Region: Frontal,0.124
+Region: Parietal,0.093
+Region: Occipital,0.069
+Region: Central,0.019

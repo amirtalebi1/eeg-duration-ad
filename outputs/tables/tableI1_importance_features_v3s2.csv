@@ -1,0 +1,2908 @@
+feature,type,band,channel,mean_importance,n_models_selected,importance_full_data_model
+Fp1_delta_log_power,log band power,delta,Fp1,0.0,0,0.0
+Fp1_delta_relative_power,relative band power,delta,Fp1,6.459727592300624e-05,3,0.0
+Fp1_theta_log_power,log band power,theta,Fp1,0.0002785290125757456,4,0.0
+Fp1_theta_relative_power,relative band power,theta,Fp1,0.001244384446181357,6,0.0
+Fp1_alpha_log_power,log band power,alpha,Fp1,0.003041395713808015,5,0.0004359434242360294
+Fp1_alpha_relative_power,relative band power,alpha,Fp1,0.0,5,0.0
+Fp1_beta_log_power,log band power,beta,Fp1,0.0,0,0.0
+Fp1_beta_relative_power,relative band power,beta,Fp1,0.0,0,0.0
+Fp1_gamma_log_power,log band power,gamma,Fp1,0.0,0,0.0
+Fp1_gamma_relative_power,relative band power,gamma,Fp1,0.0,0,0.0
+Fp1_hjorth_activity,Hjorth,-,Fp1,0.0,0,0.0
+Fp1_hjorth_mobility,Hjorth,-,Fp1,0.0,0,0.0
+Fp1_hjorth_complexity,Hjorth,-,Fp1,0.0,0,0.0
+Fp2_delta_log_power,log band power,delta,Fp2,0.0,0,0.0
+Fp2_delta_relative_power,relative band power,delta,Fp2,0.0003968494323392709,3,0.0
+Fp2_theta_log_power,log band power,theta,Fp2,2.2589364865173895e-05,3,0.0
+Fp2_theta_relative_power,relative band power,theta,Fp2,0.0005921492217263827,6,0.0
+Fp2_alpha_log_power,log band power,alpha,Fp2,7.561384700238705e-05,5,0.0
+Fp2_alpha_relative_power,relative band power,alpha,Fp2,0.0037119047774467617,6,0.02176164649426937
+Fp2_beta_log_power,log band power,beta,Fp2,0.0,0,0.0
+Fp2_beta_relative_power,relative band power,beta,Fp2,0.0,0,0.0
+Fp2_gamma_log_power,log band power,gamma,Fp2,0.0,0,0.0
+Fp2_gamma_relative_power,relative band power,gamma,Fp2,0.0,0,0.0
+Fp2_hjorth_activity,Hjorth,-,Fp2,0.0,0,0.0
+Fp2_hjorth_mobility,Hjorth,-,Fp2,0.0,0,0.0
+Fp2_hjorth_complexity,Hjorth,-,Fp2,0.0,0,0.0
+F3_delta_log_power,log band power,delta,F3,0.0,0,0.0
+F3_delta_relative_power,relative band power,delta,F3,9.82941419351846e-05,1,0.0005897648516111076
+F3_theta_log_power,log band power,theta,F3,0.0006426986074075103,4,0.0
+F3_theta_relative_power,relative band power,theta,F3,0.0007633867984016737,6,0.0
+F3_alpha_log_power,log band power,alpha,F3,0.0,4,0.0
+F3_alpha_relative_power,relative band power,alpha,F3,0.00040725098612407845,6,0.0
+F3_beta_log_power,log band power,beta,F3,0.0,0,0.0
+F3_beta_relative_power,relative band power,beta,F3,0.0,0,0.0
+F3_gamma_log_power,log band power,gamma,F3,0.0,0,0.0
+F3_gamma_relative_power,relative band power,gamma,F3,0.0,0,0.0
+F3_hjorth_activity,Hjorth,-,F3,0.0,0,0.0
+F3_hjorth_mobility,Hjorth,-,F3,0.0,0,0.0
+F3_hjorth_complexity,Hjorth,-,F3,0.0,0,0.0
+F4_delta_log_power,log band power,delta,F4,0.0,1,0.0
+F4_delta_relative_power,relative band power,delta,F4,0.0,2,0.0
+F4_theta_log_power,log band power,theta,F4,0.00042991274191687506,4,0.0
+F4_theta_relative_power,relative band power,theta,F4,0.0005615485909705361,6,0.0
+F4_alpha_log_power,log band power,alpha,F4,0.00016782997893945625,4,0.0005574548849835992
+F4_alpha_relative_power,relative band power,alpha,F4,6.720311648678035e-05,6,0.0
+F4_beta_log_power,log band power,beta,F4,0.0,0,0.0
+F4_beta_relative_power,relative band power,beta,F4,0.0,0,0.0
+F4_gamma_log_power,log band power,gamma,F4,0.0,0,0.0
+F4_gamma_relative_power,relative band power,gamma,F4,0.0,0,0.0
+F4_hjorth_activity,Hjorth,-,F4,0.0,0,0.0
+F4_hjorth_mobility,Hjorth,-,F4,0.0,0,0.0
+F4_hjorth_complexity,Hjorth,-,F4,0.0,0,0.0
+C3_delta_log_power,log band power,delta,C3,0.0,0,0.0
+C3_delta_relative_power,relative band power,delta,C3,0.00030347217883293826,3,0.0006825688760727644
+C3_theta_log_power,log band power,theta,C3,0.0,2,0.0
+C3_theta_relative_power,relative band power,theta,C3,0.0009868462026740115,6,0.00251905620098114
+C3_alpha_log_power,log band power,alpha,C3,0.00015581714008779576,4,0.00010250418563373387
+C3_alpha_relative_power,relative band power,alpha,C3,0.00023561229075615606,5,0.0
+C3_beta_log_power,log band power,beta,C3,2.170614607166499e-05,1,0.0
+C3_beta_relative_power,relative band power,beta,C3,0.0,1,0.0
+C3_gamma_log_power,log band power,gamma,C3,0.0,0,0.0
+C3_gamma_relative_power,relative band power,gamma,C3,0.0,0,0.0
+C3_hjorth_activity,Hjorth,-,C3,0.0,0,0.0
+C3_hjorth_mobility,Hjorth,-,C3,0.0,0,0.0
+C3_hjorth_complexity,Hjorth,-,C3,0.0,0,0.0
+C4_delta_log_power,log band power,delta,C4,0.0,0,0.0
+C4_delta_relative_power,relative band power,delta,C4,3.0512882707019646e-05,4,0.0
+C4_theta_log_power,log band power,theta,C4,0.0,4,0.0
+C4_theta_relative_power,relative band power,theta,C4,3.144943912047893e-05,5,0.0
+C4_alpha_log_power,log band power,alpha,C4,0.00017671075571949282,4,0.0
+C4_alpha_relative_power,relative band power,alpha,C4,0.0,5,0.0
+C4_beta_log_power,log band power,beta,C4,0.0,0,0.0
+C4_beta_relative_power,relative band power,beta,C4,0.0,4,0.0
+C4_gamma_log_power,log band power,gamma,C4,0.0,0,0.0
+C4_gamma_relative_power,relative band power,gamma,C4,0.0,0,0.0
+C4_hjorth_activity,Hjorth,-,C4,0.0,0,0.0
+C4_hjorth_mobility,Hjorth,-,C4,0.0,0,0.0
+C4_hjorth_complexity,Hjorth,-,C4,0.0,0,0.0
+P3_delta_log_power,log band power,delta,P3,0.0,0,0.0
+P3_delta_relative_power,relative band power,delta,P3,0.0002479811179606865,5,0.0
+P3_theta_log_power,log band power,theta,P3,0.0,0,0.0
+P3_theta_relative_power,relative band power,theta,P3,0.006127775355707854,6,0.0011719410540536046
+P3_alpha_log_power,log band power,alpha,P3,0.0061750963019828005,5,0.0
+P3_alpha_relative_power,relative band power,alpha,P3,0.0010013225255534053,6,0.0
+P3_beta_log_power,log band power,beta,P3,0.002922402364977946,5,0.0029486187268048525
+P3_beta_relative_power,relative band power,beta,P3,0.00023092442643246613,4,7.019137410679832e-05
+P3_gamma_log_power,log band power,gamma,P3,0.0,0,0.0
+P3_gamma_relative_power,relative band power,gamma,P3,0.0,0,0.0
+P3_hjorth_activity,Hjorth,-,P3,0.0,0,0.0
+P3_hjorth_mobility,Hjorth,-,P3,0.0,0,0.0
+P3_hjorth_complexity,Hjorth,-,P3,0.0,0,0.0
+P4_delta_log_power,log band power,delta,P4,9.144615614786744e-05,4,0.0
+P4_delta_relative_power,relative band power,delta,P4,0.00010244172881357372,5,0.0
+P4_theta_log_power,log band power,theta,P4,0.0,4,0.0
+P4_theta_relative_power,relative band power,theta,P4,0.023733207296269637,6,0.04031727463006973
+P4_alpha_log_power,log band power,alpha,P4,0.0,4,0.0
+P4_alpha_relative_power,relative band power,alpha,P4,0.0016528069196889799,6,0.0
+P4_beta_log_power,log band power,beta,P4,0.0015475698746740818,4,0.0
+P4_beta_relative_power,relative band power,beta,P4,0.00017213973721178869,4,0.0
+P4_gamma_log_power,log band power,gamma,P4,0.0,0,0.0
+P4_gamma_relative_power,relative band power,gamma,P4,0.0,0,0.0
+P4_hjorth_activity,Hjorth,-,P4,0.0,0,0.0
+P4_hjorth_mobility,Hjorth,-,P4,0.0,0,0.0
+P4_hjorth_complexity,Hjorth,-,P4,0.0,0,0.0
+O1_delta_log_power,log band power,delta,O1,0.0,0,0.0
+O1_delta_relative_power,relative band power,delta,O1,0.0,5,0.0
+O1_theta_log_power,log band power,theta,O1,0.0,0,0.0
+O1_theta_relative_power,relative band power,theta,O1,0.0033168278362912438,6,0.0
+O1_alpha_log_power,log band power,alpha,O1,0.010082756673606733,6,0.013118516653776169
+O1_alpha_relative_power,relative band power,alpha,O1,0.0004981373003829503,6,0.0
+O1_beta_log_power,log band power,beta,O1,0.00017074313655029982,4,0.0
+O1_beta_relative_power,relative band power,beta,O1,0.0,0,0.0
+O1_gamma_log_power,log band power,gamma,O1,0.0,0,0.0
+O1_gamma_relative_power,relative band power,gamma,O1,0.0,0,0.0
+O1_hjorth_activity,Hjorth,-,O1,0.0,0,0.0
+O1_hjorth_mobility,Hjorth,-,O1,0.0,1,0.0
+O1_hjorth_complexity,Hjorth,-,O1,0.0,3,0.0
+O2_delta_log_power,log band power,delta,O2,0.0,0,0.0
+O2_delta_relative_power,relative band power,delta,O2,0.00012253907334525138,5,0.0
+O2_theta_log_power,log band power,theta,O2,0.0,0,0.0
+O2_theta_relative_power,relative band power,theta,O2,0.00022281492905070385,6,0.0
+O2_alpha_log_power,log band power,alpha,O2,0.008253576723897519,6,0.020786773413419724
+O2_alpha_relative_power,relative band power,alpha,O2,0.0,6,0.0
+O2_beta_log_power,log band power,beta,O2,0.002487342387515431,5,0.0012174759758636355
+O2_beta_relative_power,relative band power,beta,O2,0.0,0,0.0
+O2_gamma_log_power,log band power,gamma,O2,0.0,0,0.0
+O2_gamma_relative_power,relative band power,gamma,O2,0.0,0,0.0
+O2_hjorth_activity,Hjorth,-,O2,0.0,1,0.0
+O2_hjorth_mobility,Hjorth,-,O2,0.0,0,0.0
+O2_hjorth_complexity,Hjorth,-,O2,0.0,2,0.0
+F7_delta_log_power,log band power,delta,F7,0.0,5,0.0
+F7_delta_relative_power,relative band power,delta,F7,0.0006879218951022873,4,0.00032191205536946654
+F7_theta_log_power,log band power,theta,F7,0.008107304417838654,5,0.012563973665237427
+F7_theta_relative_power,relative band power,theta,F7,0.0012048755306750536,5,0.005675539840012789
+F7_alpha_log_power,log band power,alpha,F7,0.0,1,0.0
+F7_alpha_relative_power,relative band power,alpha,F7,0.0,5,0.0
+F7_beta_log_power,log band power,beta,F7,0.0,0,0.0
+F7_beta_relative_power,relative band power,beta,F7,0.00011165042330200474,4,0.0
+F7_gamma_log_power,log band power,gamma,F7,0.0,0,0.0
+F7_gamma_relative_power,relative band power,gamma,F7,0.0,0,0.0
+F7_hjorth_activity,Hjorth,-,F7,0.0,0,0.0
+F7_hjorth_mobility,Hjorth,-,F7,0.0,0,0.0
+F7_hjorth_complexity,Hjorth,-,F7,0.0,0,0.0
+F8_delta_log_power,log band power,delta,F8,0.0,0,0.0
+F8_delta_relative_power,relative band power,delta,F8,0.0,0,0.0
+F8_theta_log_power,log band power,theta,F8,0.0,3,0.0
+F8_theta_relative_power,relative band power,theta,F8,0.00015504842546458045,5,0.0
+F8_alpha_log_power,log band power,alpha,F8,0.00014776213599058488,4,0.0
+F8_alpha_relative_power,relative band power,alpha,F8,0.001023198594339192,5,0.0
+F8_beta_log_power,log band power,beta,F8,0.0,0,0.0
+F8_beta_relative_power,relative band power,beta,F8,0.0,0,0.0
+F8_gamma_log_power,log band power,gamma,F8,0.0,0,0.0
+F8_gamma_relative_power,relative band power,gamma,F8,0.0,0,0.0
+F8_hjorth_activity,Hjorth,-,F8,0.0,0,0.0
+F8_hjorth_mobility,Hjorth,-,F8,0.0,0,0.0
+F8_hjorth_complexity,Hjorth,-,F8,0.0,0,0.0
+T3_delta_log_power,log band power,delta,T3,0.0,4,0.0
+T3_delta_relative_power,relative band power,delta,T3,0.0008435663961184522,5,0.0
+T3_theta_log_power,log band power,theta,T3,0.0011956862872466445,5,0.0
+T3_theta_relative_power,relative band power,theta,T3,0.009795297247668108,6,0.019861670210957527
+T3_alpha_log_power,log band power,alpha,T3,7.705283254229774e-05,4,0.00035740999737754464
+T3_alpha_relative_power,relative band power,alpha,T3,5.6632224489779524e-05,5,0.0
+T3_beta_log_power,log band power,beta,T3,0.003306138018767039,3,0.005228593945503235
+T3_beta_relative_power,relative band power,beta,T3,0.0018870869535021484,5,0.002645770786330104
+T3_gamma_log_power,log band power,gamma,T3,0.0,0,0.0
+T3_gamma_relative_power,relative band power,gamma,T3,0.0,0,0.0
+T3_hjorth_activity,Hjorth,-,T3,0.0,0,0.0
+T3_hjorth_mobility,Hjorth,-,T3,0.0,1,0.0
+T3_hjorth_complexity,Hjorth,-,T3,0.0,1,0.0
+T4_delta_log_power,log band power,delta,T4,0.0,0,0.0
+T4_delta_relative_power,relative band power,delta,T4,0.0,0,0.0
+T4_theta_log_power,log band power,theta,T4,0.002662332592687259,5,0.002554698148742318
+T4_theta_relative_power,relative band power,theta,T4,0.003955713027001669,5,0.005650992970913649
+T4_alpha_log_power,log band power,alpha,T4,0.0007996219986428817,2,0.0
+T4_alpha_relative_power,relative band power,alpha,T4,0.0001539968749663482,5,0.0
+T4_beta_log_power,log band power,beta,T4,0.0,0,0.0
+T4_beta_relative_power,relative band power,beta,T4,0.0,2,0.0
+T4_gamma_log_power,log band power,gamma,T4,0.0,0,0.0
+T4_gamma_relative_power,relative band power,gamma,T4,0.0,0,0.0
+T4_hjorth_activity,Hjorth,-,T4,0.0,0,0.0
+T4_hjorth_mobility,Hjorth,-,T4,0.0,0,0.0
+T4_hjorth_complexity,Hjorth,-,T4,0.0,0,0.0
+T5_delta_log_power,log band power,delta,T5,0.0,0,0.0
+T5_delta_relative_power,relative band power,delta,T5,0.00043603676992158097,5,0.00043328176252543926
+T5_theta_log_power,log band power,theta,T5,0.0,0,0.0
+T5_theta_relative_power,relative band power,theta,T5,0.0008517877819637457,6,0.0
+T5_alpha_log_power,log band power,alpha,T5,0.004388453516488274,6,0.0030001939740031958
+T5_alpha_relative_power,relative band power,alpha,T5,0.0002594063771539368,6,0.0
+T5_beta_log_power,log band power,beta,T5,0.00764191053652515,5,0.015531294047832489
+T5_beta_relative_power,relative band power,beta,T5,0.0006233159995948275,1,0.0
+T5_gamma_log_power,log band power,gamma,T5,0.0,0,0.0
+T5_gamma_relative_power,relative band power,gamma,T5,0.0,0,0.0
+T5_hjorth_activity,Hjorth,-,T5,0.0,0,0.0
+T5_hjorth_mobility,Hjorth,-,T5,0.0,0,0.0
+T5_hjorth_complexity,Hjorth,-,T5,0.0,0,0.0
+T6_delta_log_power,log band power,delta,T6,0.0,0,0.0
+T6_delta_relative_power,relative band power,delta,T6,0.0002845727334109445,4,0.0
+T6_theta_log_power,log band power,theta,T6,0.00030176238700126606,3,0.0
+T6_theta_relative_power,relative band power,theta,T6,0.001880672915528218,6,0.0
+T6_alpha_log_power,log band power,alpha,T6,5.0629450318713985e-05,5,0.0
+T6_alpha_relative_power,relative band power,alpha,T6,0.000391492125345394,6,0.0
+T6_beta_log_power,log band power,beta,T6,0.0049050065378348036,4,0.0
+T6_beta_relative_power,relative band power,beta,T6,0.0,1,0.0
+T6_gamma_log_power,log band power,gamma,T6,0.0,0,0.0
+T6_gamma_relative_power,relative band power,gamma,T6,0.0,0,0.0
+T6_hjorth_activity,Hjorth,-,T6,0.0,0,0.0
+T6_hjorth_mobility,Hjorth,-,T6,0.0,0,0.0
+T6_hjorth_complexity,Hjorth,-,T6,0.0,0,0.0
+Fz_delta_log_power,log band power,delta,Fz,0.0,0,0.0
+Fz_delta_relative_power,relative band power,delta,Fz,0.00011978449037997052,4,0.0
+Fz_theta_log_power,log band power,theta,Fz,0.001473844478217264,5,0.0
+Fz_theta_relative_power,relative band power,theta,Fz,0.01708023416479894,6,0.045132312923669815
+Fz_alpha_log_power,log band power,alpha,Fz,0.0,4,0.0
+Fz_alpha_relative_power,relative band power,alpha,Fz,0.0006773758990069231,6,0.0
+Fz_beta_log_power,log band power,beta,Fz,0.0012698341743089259,4,0.000941496982704848
+Fz_beta_relative_power,relative band power,beta,Fz,0.0,4,0.0
+Fz_gamma_log_power,log band power,gamma,Fz,0.0,0,0.0
+Fz_gamma_relative_power,relative band power,gamma,Fz,0.0,0,0.0
+Fz_hjorth_activity,Hjorth,-,Fz,0.0,0,0.0
+Fz_hjorth_mobility,Hjorth,-,Fz,0.0,0,0.0
+Fz_hjorth_complexity,Hjorth,-,Fz,0.0,0,0.0
+Cz_delta_log_power,log band power,delta,Cz,0.0,0,0.0
+Cz_delta_relative_power,relative band power,delta,Cz,0.0,4,0.0
+Cz_theta_log_power,log band power,theta,Cz,0.0,1,0.0
+Cz_theta_relative_power,relative band power,theta,Cz,0.004270014973978202,6,0.0
+Cz_alpha_log_power,log band power,alpha,Cz,0.0,4,0.0
+Cz_alpha_relative_power,relative band power,alpha,Cz,8.75401795686533e-05,5,0.0005252410774119198
+Cz_beta_log_power,log band power,beta,Cz,0.00038168048437607166,2,0.0
+Cz_beta_relative_power,relative band power,beta,Cz,0.0,1,0.0
+Cz_gamma_log_power,log band power,gamma,Cz,0.0,0,0.0
+Cz_gamma_relative_power,relative band power,gamma,Cz,0.0,0,0.0
+Cz_hjorth_activity,Hjorth,-,Cz,0.0,0,0.0
+Cz_hjorth_mobility,Hjorth,-,Cz,0.0,0,0.0
+Cz_hjorth_complexity,Hjorth,-,Cz,0.0,0,0.0
+Pz_delta_log_power,log band power,delta,Pz,0.0,0,0.0
+Pz_delta_relative_power,relative band power,delta,Pz,0.0,4,0.0
+Pz_theta_log_power,log band power,theta,Pz,0.0,3,0.0
+Pz_theta_relative_power,relative band power,theta,Pz,0.00602678536476257,6,0.0007866726373322308
+Pz_alpha_log_power,log band power,alpha,Pz,0.00015277926771280667,4,0.0
+Pz_alpha_relative_power,relative band power,alpha,Pz,0.00049003508562843,6,0.0
+Pz_beta_log_power,log band power,beta,Pz,0.0003815847837055723,4,0.0
+Pz_beta_relative_power,relative band power,beta,Pz,0.0,4,0.0
+Pz_gamma_log_power,log band power,gamma,Pz,0.0,0,0.0
+Pz_gamma_relative_power,relative band power,gamma,Pz,0.0,0,0.0
+Pz_hjorth_activity,Hjorth,-,Pz,0.0,0,0.0
+Pz_hjorth_mobility,Hjorth,-,Pz,0.0,0,0.0
+Pz_hjorth_complexity,Hjorth,-,Pz,0.0,0,0.0
+Fp1_delta1_log_power,log band power,delta1,Fp1,0.0,0,0.0
+Fp1_delta1_relative_power,relative band power,delta1,Fp1,0.00011654619205122192,3,0.0
+Fp1_delta2_log_power,log band power,delta2,Fp1,0.0,0,0.0
+Fp1_delta2_relative_power,relative band power,delta2,Fp1,0.0004212658095639199,5,0.0015127751976251602
+Fp1_theta1_log_power,log band power,theta1,Fp1,0.00018560915001823256,5,0.0
+Fp1_theta1_relative_power,relative band power,theta1,Fp1,0.0018385130291183789,6,0.0
+Fp1_theta2_log_power,log band power,theta2,Fp1,0.00010628075688146055,1,0.0
+Fp1_theta2_relative_power,relative band power,theta2,Fp1,0.0,4,0.0
+Fp1_alpha1_log_power,log band power,alpha1,Fp1,0.0016101847092310588,3,0.0
+Fp1_alpha1_relative_power,relative band power,alpha1,Fp1,5.838967626914382e-05,5,0.0
+Fp1_alpha2_log_power,log band power,alpha2,Fp1,0.0,4,0.0
+Fp1_alpha2_relative_power,relative band power,alpha2,Fp1,0.0,4,0.0
+Fp1_beta1_log_power,log band power,beta1,Fp1,0.0,0,0.0
+Fp1_beta1_relative_power,relative band power,beta1,Fp1,0.0,0,0.0
+Fp1_beta2_log_power,log band power,beta2,Fp1,0.0,0,0.0
+Fp1_beta2_relative_power,relative band power,beta2,Fp1,0.0,0,0.0
+Fp1_aperiodic_exponent,Hjorth,-,Fp1,0.0,1,0.0
+Fp1_aperiodic_offset,Hjorth,-,Fp1,5.161396984476596e-05,3,0.0
+Fp1_alpha_peak_freq,Hjorth,-,Fp1,4.7399584824840226e-05,4,0.0
+Fp1_alpha_peak_height,Hjorth,-,Fp1,4.701222133007832e-05,6,0.0
+Fp1_spectral_entropy,Hjorth,-,Fp1,0.0,0,0.0
+Fp1_sef50,Hjorth,-,Fp1,0.0,3,0.0
+Fp1_sef95,Hjorth,-,Fp1,0.0,0,0.0
+Fp2_delta1_log_power,log band power,delta1,Fp2,0.0,0,0.0
+Fp2_delta1_relative_power,relative band power,delta1,Fp2,0.0,0,0.0
+Fp2_delta2_log_power,log band power,delta2,Fp2,0.0,0,0.0
+Fp2_delta2_relative_power,relative band power,delta2,Fp2,3.7107512374253325e-05,4,0.00022264507424551994
+Fp2_theta1_log_power,log band power,theta1,Fp2,0.0,4,0.0
+Fp2_theta1_relative_power,relative band power,theta1,Fp2,0.0005276729740823308,6,0.0
+Fp2_theta2_log_power,log band power,theta2,Fp2,0.0,1,0.0
+Fp2_theta2_relative_power,relative band power,theta2,Fp2,0.0,3,0.0
+Fp2_alpha1_log_power,log band power,alpha1,Fp2,0.0014332214680810769,4,0.0
+Fp2_alpha1_relative_power,relative band power,alpha1,Fp2,0.0001287805765362767,5,0.0
+Fp2_alpha2_log_power,log band power,alpha2,Fp2,0.0,4,0.0
+Fp2_alpha2_relative_power,relative band power,alpha2,Fp2,0.0008995046227937564,4,0.0003315032518003136
+Fp2_beta1_log_power,log band power,beta1,Fp2,0.0,0,0.0
+Fp2_beta1_relative_power,relative band power,beta1,Fp2,0.0,0,0.0
+Fp2_beta2_log_power,log band power,beta2,Fp2,0.0,0,0.0
+Fp2_beta2_relative_power,relative band power,beta2,Fp2,0.0,0,0.0
+Fp2_aperiodic_exponent,Hjorth,-,Fp2,0.0,0,0.0
+Fp2_aperiodic_offset,Hjorth,-,Fp2,0.0,2,0.0
+Fp2_alpha_peak_freq,Hjorth,-,Fp2,0.0,4,0.0
+Fp2_alpha_peak_height,Hjorth,-,Fp2,0.0038169559702510014,6,0.0005157729028724134
+Fp2_spectral_entropy,Hjorth,-,Fp2,0.0,0,0.0
+Fp2_sef50,Hjorth,-,Fp2,0.0,0,0.0
+Fp2_sef95,Hjorth,-,Fp2,0.0,0,0.0
+F3_delta1_log_power,log band power,delta1,F3,0.0,0,0.0
+F3_delta1_relative_power,relative band power,delta1,F3,0.0,0,0.0
+F3_delta2_log_power,log band power,delta2,F3,0.0,4,0.0
+F3_delta2_relative_power,relative band power,delta2,F3,0.0005416543523703391,5,0.001179386512376368
+F3_theta1_log_power,log band power,theta1,F3,0.00015549094920667508,5,0.0
+F3_theta1_relative_power,relative band power,theta1,F3,0.0017465746107821662,6,0.0
+F3_theta2_log_power,log band power,theta2,F3,0.0006465006736107171,3,0.0017933949129655957
+F3_theta2_relative_power,relative band power,theta2,F3,0.0,3,0.0
+F3_alpha1_log_power,log band power,alpha1,F3,0.00022428593365475535,3,0.0
+F3_alpha1_relative_power,relative band power,alpha1,F3,2.865322312572971e-05,5,0.0
+F3_alpha2_log_power,log band power,alpha2,F3,0.0,3,0.0
+F3_alpha2_relative_power,relative band power,alpha2,F3,0.0,4,0.0
+F3_beta1_log_power,log band power,beta1,F3,0.0,0,0.0
+F3_beta1_relative_power,relative band power,beta1,F3,0.0,0,0.0
+F3_beta2_log_power,log band power,beta2,F3,0.0,0,0.0
+F3_beta2_relative_power,relative band power,beta2,F3,0.0,0,0.0
+F3_aperiodic_exponent,Hjorth,-,F3,0.0,0,0.0
+F3_aperiodic_offset,Hjorth,-,F3,0.0003285099131365617,3,0.0
+F3_alpha_peak_freq,Hjorth,-,F3,0.0,1,0.0
+F3_alpha_peak_height,Hjorth,-,F3,5.6894185642401375e-05,6,0.0
+F3_spectral_entropy,Hjorth,-,F3,0.0,0,0.0
+F3_sef50,Hjorth,-,F3,0.0,0,0.0
+F3_sef95,Hjorth,-,F3,0.0,0,0.0
+F4_delta1_log_power,log band power,delta1,F4,0.0,0,0.0
+F4_delta1_relative_power,relative band power,delta1,F4,0.0,0,0.0
+F4_delta2_log_power,log band power,delta2,F4,9.437555369610588e-05,3,0.0
+F4_delta2_relative_power,relative band power,delta2,F4,0.0,4,0.0
+F4_theta1_log_power,log band power,theta1,F4,0.001787974751399209,5,0.0
+F4_theta1_relative_power,relative band power,theta1,F4,0.002419344207737595,6,0.0
+F4_theta2_log_power,log band power,theta2,F4,0.00105885222243766,2,0.0
+F4_theta2_relative_power,relative band power,theta2,F4,0.0,4,0.0
+F4_alpha1_log_power,log band power,alpha1,F4,9.111801773542538e-06,3,0.0
+F4_alpha1_relative_power,relative band power,alpha1,F4,0.0,5,0.0
+F4_alpha2_log_power,log band power,alpha2,F4,0.0,3,0.0
+F4_alpha2_relative_power,relative band power,alpha2,F4,0.0034542740225636712,5,0.0
+F4_beta1_log_power,log band power,beta1,F4,0.0,0,0.0
+F4_beta1_relative_power,relative band power,beta1,F4,0.0,0,0.0
+F4_beta2_log_power,log band power,beta2,F4,0.0,0,0.0
+F4_beta2_relative_power,relative band power,beta2,F4,0.0,0,0.0
+F4_aperiodic_exponent,Hjorth,-,F4,0.0,1,0.0
+F4_aperiodic_offset,Hjorth,-,F4,0.0,3,0.0
+F4_alpha_peak_freq,Hjorth,-,F4,0.0,1,0.0
+F4_alpha_peak_height,Hjorth,-,F4,0.002100216685600268,6,0.00045059979311190546
+F4_spectral_entropy,Hjorth,-,F4,0.0,0,0.0
+F4_sef50,Hjorth,-,F4,0.0,1,0.0
+F4_sef95,Hjorth,-,F4,0.0,0,0.0
+C3_delta1_log_power,log band power,delta1,C3,0.0,0,0.0
+C3_delta1_relative_power,relative band power,delta1,C3,0.0,0,0.0
+C3_delta2_log_power,log band power,delta2,C3,0.0,0,0.0
+C3_delta2_relative_power,relative band power,delta2,C3,9.667398262536153e-05,4,0.00019490286649670452
+C3_theta1_log_power,log band power,theta1,C3,0.0,4,0.0
+C3_theta1_relative_power,relative band power,theta1,C3,0.0024376639048568904,6,0.0
+C3_theta2_log_power,log band power,theta2,C3,0.0,0,0.0
+C3_theta2_relative_power,relative band power,theta2,C3,0.0007396510724599162,4,0.0
+C3_alpha1_log_power,log band power,alpha1,C3,9.008307824842632e-05,4,0.0
+C3_alpha1_relative_power,relative band power,alpha1,C3,0.0002743219180653493,5,0.0
+C3_alpha2_log_power,log band power,alpha2,C3,0.0,4,0.0
+C3_alpha2_relative_power,relative band power,alpha2,C3,0.0,4,0.0
+C3_beta1_log_power,log band power,beta1,C3,0.00022795796394348145,2,0.0
+C3_beta1_relative_power,relative band power,beta1,C3,0.0004604903127377232,3,0.0
+C3_beta2_log_power,log band power,beta2,C3,0.00047413771972060204,1,0.0
+C3_beta2_relative_power,relative band power,beta2,C3,0.0,0,0.0
+C3_aperiodic_exponent,Hjorth,-,C3,0.0,1,0.0
+C3_aperiodic_offset,Hjorth,-,C3,0.0,0,0.0
+C3_alpha_peak_freq,Hjorth,-,C3,0.0,1,0.0
+C3_alpha_peak_height,Hjorth,-,C3,0.00031759989603112143,6,0.0
+C3_spectral_entropy,Hjorth,-,C3,0.0,0,0.0
+C3_sef50,Hjorth,-,C3,0.0,0,0.0
+C3_sef95,Hjorth,-,C3,0.0,0,0.0
+C4_delta1_log_power,log band power,delta1,C4,0.0,0,0.0
+C4_delta1_relative_power,relative band power,delta1,C4,0.0,0,0.0
+C4_delta2_log_power,log band power,delta2,C4,0.0,2,0.0
+C4_delta2_relative_power,relative band power,delta2,C4,0.0014096257897714775,4,0.0
+C4_theta1_log_power,log band power,theta1,C4,6.597593892365694e-05,4,0.0
+C4_theta1_relative_power,relative band power,theta1,C4,0.0016456805169582367,6,0.0
+C4_theta2_log_power,log band power,theta2,C4,0.0,0,0.0
+C4_theta2_relative_power,relative band power,theta2,C4,0.00020456381025724113,4,0.0
+C4_alpha1_log_power,log band power,alpha1,C4,0.0,2,0.0
+C4_alpha1_relative_power,relative band power,alpha1,C4,0.0,4,0.0
+C4_alpha2_log_power,log band power,alpha2,C4,0.0,4,0.0
+C4_alpha2_relative_power,relative band power,alpha2,C4,0.0,4,0.0
+C4_beta1_log_power,log band power,beta1,C4,0.0,0,0.0
+C4_beta1_relative_power,relative band power,beta1,C4,0.0004418310321246584,4,0.0
+C4_beta2_log_power,log band power,beta2,C4,0.0,0,0.0
+C4_beta2_relative_power,relative band power,beta2,C4,0.0,0,0.0
+C4_aperiodic_exponent,Hjorth,-,C4,0.0,0,0.0
+C4_aperiodic_offset,Hjorth,-,C4,0.0,0,0.0
+C4_alpha_peak_freq,Hjorth,-,C4,0.0005188538149620096,4,0.0
+C4_alpha_peak_height,Hjorth,-,C4,0.0,5,0.0
+C4_spectral_entropy,Hjorth,-,C4,0.0,0,0.0
+C4_sef50,Hjorth,-,C4,0.0,0,0.0
+C4_sef95,Hjorth,-,C4,0.0,0,0.0
+P3_delta1_log_power,log band power,delta1,P3,0.0,0,0.0
+P3_delta1_relative_power,relative band power,delta1,P3,0.00010604226069214444,3,0.0006362535641528666
+P3_delta2_log_power,log band power,delta2,P3,0.0,0,0.0
+P3_delta2_relative_power,relative band power,delta2,P3,0.00339605127616475,5,0.011169521138072014
+P3_theta1_log_power,log band power,theta1,P3,0.00046728720190003514,4,0.00126147351693362
+P3_theta1_relative_power,relative band power,theta1,P3,0.0036750797917193267,6,0.005985484458506107
+P3_theta2_log_power,log band power,theta2,P3,0.0,0,0.0
+P3_theta2_relative_power,relative band power,theta2,P3,0.0006784501262397195,5,0.00268075754866004
+P3_alpha1_log_power,log band power,alpha1,P3,0.0029225543063754835,5,0.0016993131721392274
+P3_alpha1_relative_power,relative band power,alpha1,P3,0.0002389507038363566,5,0.0
+P3_alpha2_log_power,log band power,alpha2,P3,0.00018581131007522345,5,0.0
+P3_alpha2_relative_power,relative band power,alpha2,P3,1.6898866306291893e-05,5,0.0
+P3_beta1_log_power,log band power,beta1,P3,0.003894265149331962,5,0.000760730414185673
+P3_beta1_relative_power,relative band power,beta1,P3,0.0,4,0.0
+P3_beta2_log_power,log band power,beta2,P3,0.0011722626416788746,4,0.003994970116764307
+P3_beta2_relative_power,relative band power,beta2,P3,0.0,0,0.0
+P3_aperiodic_exponent,Hjorth,-,P3,9.07512391374136e-05,4,0.0003519135352689773
+P3_aperiodic_offset,Hjorth,-,P3,0.0,2,0.0
+P3_alpha_peak_freq,Hjorth,-,P3,0.0007443063950631768,4,0.000362409686204046
+P3_alpha_peak_height,Hjorth,-,P3,0.0008812433419128259,6,0.0
+P3_spectral_entropy,Hjorth,-,P3,0.0,0,0.0
+P3_sef50,Hjorth,-,P3,0.0,4,0.0
+P3_sef95,Hjorth,-,P3,0.0,0,0.0
+P4_delta1_log_power,log band power,delta1,P4,5.165371597589304e-05,4,0.0
+P4_delta1_relative_power,relative band power,delta1,P4,0.0,4,0.0
+P4_delta2_log_power,log band power,delta2,P4,0.0,4,0.0
+P4_delta2_relative_power,relative band power,delta2,P4,3.3527971633399524e-05,5,0.0
+P4_theta1_log_power,log band power,theta1,P4,0.0008913942147046328,5,0.0
+P4_theta1_relative_power,relative band power,theta1,P4,0.0020625824108719826,6,0.0
+P4_theta2_log_power,log band power,theta2,P4,0.0001329857671710973,3,0.00033467155299149454
+P4_theta2_relative_power,relative band power,theta2,P4,0.0036812700952092805,5,0.008109964430332184
+P4_alpha1_log_power,log band power,alpha1,P4,9.593216236680746e-05,3,0.0005755929742008448
+P4_alpha1_relative_power,relative band power,alpha1,P4,0.000543455903728803,5,0.0
+P4_alpha2_log_power,log band power,alpha2,P4,6.432353984564543e-05,4,0.0
+P4_alpha2_relative_power,relative band power,alpha2,P4,0.0,5,0.0
+P4_beta1_log_power,log band power,beta1,P4,0.0010840781809141238,4,0.0
+P4_beta1_relative_power,relative band power,beta1,P4,0.0014002389677140552,4,0.0030716191977262497
+P4_beta2_log_power,log band power,beta2,P4,0.0,4,0.0
+P4_beta2_relative_power,relative band power,beta2,P4,3.3872330580682806e-05,2,0.0
+P4_aperiodic_exponent,Hjorth,-,P4,0.0,4,0.0
+P4_aperiodic_offset,Hjorth,-,P4,0.0,3,0.0
+P4_alpha_peak_freq,Hjorth,-,P4,0.00012465191927428046,3,0.00032729885424487293
+P4_alpha_peak_height,Hjorth,-,P4,0.0,6,0.0
+P4_spectral_entropy,Hjorth,-,P4,0.0,0,0.0
+P4_sef50,Hjorth,-,P4,0.0002820128380941848,5,0.0
+P4_sef95,Hjorth,-,P4,0.0,0,0.0
+O1_delta1_log_power,log band power,delta1,O1,0.0,0,0.0
+O1_delta1_relative_power,relative band power,delta1,O1,0.0,4,0.0
+O1_delta2_log_power,log band power,delta2,O1,0.0,2,0.0
+O1_delta2_relative_power,relative band power,delta2,O1,0.001995383257356783,6,0.0
+O1_theta1_log_power,log band power,theta1,O1,0.0,5,0.0
+O1_theta1_relative_power,relative band power,theta1,O1,0.00801230687648058,6,0.02142895758152008
+O1_theta2_log_power,log band power,theta2,O1,0.0,0,0.0
+O1_theta2_relative_power,relative band power,theta2,O1,0.0,4,0.0
+O1_alpha1_log_power,log band power,alpha1,O1,0.0007343702794363102,5,0.0
+O1_alpha1_relative_power,relative band power,alpha1,O1,0.0,5,0.0
+O1_alpha2_log_power,log band power,alpha2,O1,0.0003055756096728146,5,0.0
+O1_alpha2_relative_power,relative band power,alpha2,O1,0.00024354203681771955,4,0.0008982015424408019
+O1_beta1_log_power,log band power,beta1,O1,0.0023288774924973645,5,0.004533651750534773
+O1_beta1_relative_power,relative band power,beta1,O1,0.0,0,0.0
+O1_beta2_log_power,log band power,beta2,O1,0.0,4,0.0
+O1_beta2_relative_power,relative band power,beta2,O1,0.0,0,0.0
+O1_aperiodic_exponent,Hjorth,-,O1,0.0,4,0.0
+O1_aperiodic_offset,Hjorth,-,O1,0.0,3,0.0
+O1_alpha_peak_freq,Hjorth,-,O1,0.0,0,0.0
+O1_alpha_peak_height,Hjorth,-,O1,0.0018269610591232777,6,0.010961766354739666
+O1_spectral_entropy,Hjorth,-,O1,0.0,0,0.0
+O1_sef50,Hjorth,-,O1,0.0062817036814522,5,0.001341136172413826
+O1_sef95,Hjorth,-,O1,0.0,0,0.0
+O2_delta1_log_power,log band power,delta1,O2,0.0,0,0.0
+O2_delta1_relative_power,relative band power,delta1,O2,0.00044862386615326005,5,0.0
+O2_delta2_log_power,log band power,delta2,O2,0.0,0,0.0
+O2_delta2_relative_power,relative band power,delta2,O2,0.00438374172275265,6,0.01616918295621872
+O2_theta1_log_power,log band power,theta1,O2,0.0,3,0.0
+O2_theta1_relative_power,relative band power,theta1,O2,0.01208218683799108,6,0.00452091870829463
+O2_theta2_log_power,log band power,theta2,O2,0.0,0,0.0
+O2_theta2_relative_power,relative band power,theta2,O2,0.00011908529753175874,5,0.0
+O2_alpha1_log_power,log band power,alpha1,O2,0.000425114412792027,5,0.0
+O2_alpha1_relative_power,relative band power,alpha1,O2,0.0004916315277417501,5,0.0
+O2_alpha2_log_power,log band power,alpha2,O2,4.885773402444708e-06,5,0.0
+O2_alpha2_relative_power,relative band power,alpha2,O2,9.174820540162425e-05,5,0.0
+O2_beta1_log_power,log band power,beta1,O2,0.0008710408631789809,5,0.0002546006871853024
+O2_beta1_relative_power,relative band power,beta1,O2,0.0,0,0.0
+O2_beta2_log_power,log band power,beta2,O2,0.0014032069678554155,5,0.00010096618643729016
+O2_beta2_relative_power,relative band power,beta2,O2,0.0,0,0.0
+O2_aperiodic_exponent,Hjorth,-,O2,0.0013427515029131125,3,0.00043509824899956584
+O2_aperiodic_offset,Hjorth,-,O2,0.0003326690833394726,3,0.0011048384476453066
+O2_alpha_peak_freq,Hjorth,-,O2,0.0,0,0.0
+O2_alpha_peak_height,Hjorth,-,O2,0.00022474587118873993,6,0.0
+O2_spectral_entropy,Hjorth,-,O2,0.0,0,0.0
+O2_sef50,Hjorth,-,O2,0.0,5,0.0
+O2_sef95,Hjorth,-,O2,0.0,0,0.0
+F7_delta1_log_power,log band power,delta1,F7,0.0,4,0.0
+F7_delta1_relative_power,relative band power,delta1,F7,0.0,1,0.0
+F7_delta2_log_power,log band power,delta2,F7,0.0006456664996221662,5,0.0
+F7_delta2_relative_power,relative band power,delta2,F7,0.00047155139327514917,4,0.00048304765368811786
+F7_theta1_log_power,log band power,theta1,F7,0.004022902321594302,6,0.0
+F7_theta1_relative_power,relative band power,theta1,F7,0.0018361799314637512,6,0.0009023285238072276
+F7_theta2_log_power,log band power,theta2,F7,0.006919096418035527,5,0.01511432509869337
+F7_theta2_relative_power,relative band power,theta2,F7,5.16833970323205e-05,4,0.0
+F7_alpha1_log_power,log band power,alpha1,F7,0.0,0,0.0
+F7_alpha1_relative_power,relative band power,alpha1,F7,0.0,5,0.0
+F7_alpha2_log_power,log band power,alpha2,F7,0.0,1,0.0
+F7_alpha2_relative_power,relative band power,alpha2,F7,0.0009972512076880473,5,0.00010166129504796118
+F7_beta1_log_power,log band power,beta1,F7,0.0,0,0.0
+F7_beta1_relative_power,relative band power,beta1,F7,0.001294407983853792,5,0.0011856608325615525
+F7_beta2_log_power,log band power,beta2,F7,0.0,0,0.0
+F7_beta2_relative_power,relative band power,beta2,F7,6.734951360461612e-05,1,0.0
+F7_aperiodic_exponent,Hjorth,-,F7,1.532614866543251e-05,2,0.0
+F7_aperiodic_offset,Hjorth,-,F7,0.0,5,0.0
+F7_alpha_peak_freq,Hjorth,-,F7,0.003383466857485473,5,0.00768981734290719
+F7_alpha_peak_height,Hjorth,-,F7,0.0,5,0.0
+F7_spectral_entropy,Hjorth,-,F7,0.0,0,0.0
+F7_sef50,Hjorth,-,F7,0.0,0,0.0
+F7_sef95,Hjorth,-,F7,0.0,0,0.0
+F8_delta1_log_power,log band power,delta1,F8,0.0,0,0.0
+F8_delta1_relative_power,relative band power,delta1,F8,0.0,0,0.0
+F8_delta2_log_power,log band power,delta2,F8,0.0,0,0.0
+F8_delta2_relative_power,relative band power,delta2,F8,0.0,4,0.0
+F8_theta1_log_power,log band power,theta1,F8,0.001964768278412521,4,0.0017978933174163103
+F8_theta1_relative_power,relative band power,theta1,F8,0.000549516577545243,6,0.0
+F8_theta2_log_power,log band power,theta2,F8,0.0,1,0.0
+F8_theta2_relative_power,relative band power,theta2,F8,0.0001188011762375633,4,0.0
+F8_alpha1_log_power,log band power,alpha1,F8,6.415547492603461e-05,3,0.0
+F8_alpha1_relative_power,relative band power,alpha1,F8,6.777000574705501e-05,5,0.0
+F8_alpha2_log_power,log band power,alpha2,F8,0.00012166401332554717,4,0.0
+F8_alpha2_relative_power,relative band power,alpha2,F8,7.29543292739739e-06,5,0.0
+F8_beta1_log_power,log band power,beta1,F8,0.0,0,0.0
+F8_beta1_relative_power,relative band power,beta1,F8,0.0,1,0.0
+F8_beta2_log_power,log band power,beta2,F8,0.0,0,0.0
+F8_beta2_relative_power,relative band power,beta2,F8,0.0,0,0.0
+F8_aperiodic_exponent,Hjorth,-,F8,0.0,0,0.0
+F8_aperiodic_offset,Hjorth,-,F8,0.0,0,0.0
+F8_alpha_peak_freq,Hjorth,-,F8,0.003108780481852591,5,0.0035899023059755564
+F8_alpha_peak_height,Hjorth,-,F8,0.0006152773275971413,6,0.0
+F8_spectral_entropy,Hjorth,-,F8,0.0,0,0.0
+F8_sef50,Hjorth,-,F8,0.0,0,0.0
+F8_sef95,Hjorth,-,F8,0.0,0,0.0
+T3_delta1_log_power,log band power,delta1,T3,7.370347157120705e-05,4,0.0
+T3_delta1_relative_power,relative band power,delta1,T3,0.00034314852382522076,4,0.0017920302925631404
+T3_delta2_log_power,log band power,delta2,T3,2.644348326915254e-05,5,0.0
+T3_delta2_relative_power,relative band power,delta2,T3,0.0002324910407575468,5,0.0
+T3_theta1_log_power,log band power,theta1,T3,0.004134619647326569,6,0.0
+T3_theta1_relative_power,relative band power,theta1,T3,0.006440368510084227,6,0.002709382912144065
+T3_theta2_log_power,log band power,theta2,T3,0.0002554515958763659,4,0.0
+T3_theta2_relative_power,relative band power,theta2,T3,0.0011779728883993812,5,0.002266368828713894
+T3_alpha1_log_power,log band power,alpha1,T3,0.0,0,0.0
+T3_alpha1_relative_power,relative band power,alpha1,T3,0.0003542022459441796,4,0.0
+T3_alpha2_log_power,log band power,alpha2,T3,0.0008246953996907299,5,0.0004248199693392962
+T3_alpha2_relative_power,relative band power,alpha2,T3,0.00312391835420082,5,0.0
+T3_beta1_log_power,log band power,beta1,T3,0.0047874182152251405,4,0.0058619012124836445
+T3_beta1_relative_power,relative band power,beta1,T3,0.014806764821211496,6,0.021292343735694885
+T3_beta2_log_power,log band power,beta2,T3,0.000424977857619524,1,0.0
+T3_beta2_relative_power,relative band power,beta2,T3,0.00015321940494080385,4,0.0
+T3_aperiodic_exponent,Hjorth,-,T3,0.0011702128686010838,4,0.0038322776090353727
+T3_aperiodic_offset,Hjorth,-,T3,0.0009025344625115395,4,0.0
+T3_alpha_peak_freq,Hjorth,-,T3,0.006173873009781043,5,0.007757790852338076
+T3_alpha_peak_height,Hjorth,-,T3,0.0009582409790406624,5,0.0
+T3_spectral_entropy,Hjorth,-,T3,0.0,3,0.0
+T3_sef50,Hjorth,-,T3,3.371570346644148e-05,4,0.0
+T3_sef95,Hjorth,-,T3,0.0,0,0.0
+T4_delta1_log_power,log band power,delta1,T4,0.0,0,0.0
+T4_delta1_relative_power,relative band power,delta1,T4,0.0,0,0.0
+T4_delta2_log_power,log band power,delta2,T4,0.0,3,0.0
+T4_delta2_relative_power,relative band power,delta2,T4,0.0,1,0.0
+T4_theta1_log_power,log band power,theta1,T4,0.0005751850549131632,5,0.0
+T4_theta1_relative_power,relative band power,theta1,T4,0.010167529728884498,6,0.0
+T4_theta2_log_power,log band power,theta2,T4,0.0021899110094333687,4,0.007271546870470047
+T4_theta2_relative_power,relative band power,theta2,T4,0.0,4,0.0
+T4_alpha1_log_power,log band power,alpha1,T4,0.0,0,0.0
+T4_alpha1_relative_power,relative band power,alpha1,T4,0.0,4,0.0
+T4_alpha2_log_power,log band power,alpha2,T4,0.00018513648440906158,4,0.00024481251602992415
+T4_alpha2_relative_power,relative band power,alpha2,T4,0.0005610195997481545,5,0.0
+T4_beta1_log_power,log band power,beta1,T4,0.0,0,0.0
+T4_beta1_relative_power,relative band power,beta1,T4,0.0,5,0.0
+T4_beta2_log_power,log band power,beta2,T4,0.0,0,0.0
+T4_beta2_relative_power,relative band power,beta2,T4,0.0,0,0.0
+T4_aperiodic_exponent,Hjorth,-,T4,0.0,0,0.0
+T4_aperiodic_offset,Hjorth,-,T4,0.0,2,0.0
+T4_alpha_peak_freq,Hjorth,-,T4,0.002398070879280567,5,0.0022466862574219704
+T4_alpha_peak_height,Hjorth,-,T4,0.0007795364799676463,5,0.0
+T4_spectral_entropy,Hjorth,-,T4,0.0,0,0.0
+T4_sef50,Hjorth,-,T4,0.0,0,0.0
+T4_sef95,Hjorth,-,T4,0.0,0,0.0
+T5_delta1_log_power,log band power,delta1,T5,0.0,0,0.0
+T5_delta1_relative_power,relative band power,delta1,T5,2.1550508487659197e-05,5,0.0
+T5_delta2_log_power,log band power,delta2,T5,0.0,2,0.0
+T5_delta2_relative_power,relative band power,delta2,T5,0.0012441205908544362,6,0.0011803536908701062
+T5_theta1_log_power,log band power,theta1,T5,4.897492666107913e-05,5,0.0
+T5_theta1_relative_power,relative band power,theta1,T5,0.06429859344886306,6,0.0933060273528099
+T5_theta2_log_power,log band power,theta2,T5,0.0,0,0.0
+T5_theta2_relative_power,relative band power,theta2,T5,0.0006112464082737764,5,0.0
+T5_alpha1_log_power,log band power,alpha1,T5,0.0024047687960167727,5,0.0
+T5_alpha1_relative_power,relative band power,alpha1,T5,0.0,5,0.0
+T5_alpha2_log_power,log band power,alpha2,T5,0.0,5,0.0
+T5_alpha2_relative_power,relative band power,alpha2,T5,0.0003208185468489925,5,0.0
+T5_beta1_log_power,log band power,beta1,T5,0.0025112670846283436,5,0.0029382079374045134
+T5_beta1_relative_power,relative band power,beta1,T5,0.001376355707179755,4,0.007692983839660883
+T5_beta2_log_power,log band power,beta2,T5,0.0012659740168601274,5,0.0006776864174753428
+T5_beta2_relative_power,relative band power,beta2,T5,0.0,0,0.0
+T5_aperiodic_exponent,Hjorth,-,T5,0.0012820139527320862,3,0.0026677893474698067
+T5_aperiodic_offset,Hjorth,-,T5,0.0,2,0.0
+T5_alpha_peak_freq,Hjorth,-,T5,0.0006422760343411937,4,0.0010773170506581664
+T5_alpha_peak_height,Hjorth,-,T5,1.9977737489777308e-05,6,0.0
+T5_spectral_entropy,Hjorth,-,T5,0.0,0,0.0
+T5_sef50,Hjorth,-,T5,0.0003850253609319528,4,0.0
+T5_sef95,Hjorth,-,T5,0.0,0,0.0
+T6_delta1_log_power,log band power,delta1,T6,0.0,0,0.0
+T6_delta1_relative_power,relative band power,delta1,T6,0.0,4,0.0
+T6_delta2_log_power,log band power,delta2,T6,0.0,4,0.0
+T6_delta2_relative_power,relative band power,delta2,T6,0.006262408142598967,6,0.0
+T6_theta1_log_power,log band power,theta1,T6,0.0004947187262587249,5,0.0008228850783780217
+T6_theta1_relative_power,relative band power,theta1,T6,0.06755593190609943,6,0.03968093544244766
+T6_theta2_log_power,log band power,theta2,T6,0.0,0,0.0
+T6_theta2_relative_power,relative band power,theta2,T6,0.001096694419781367,5,0.001119457883760333
+T6_alpha1_log_power,log band power,alpha1,T6,0.0,4,0.0
+T6_alpha1_relative_power,relative band power,alpha1,T6,0.0,5,0.0
+T6_alpha2_log_power,log band power,alpha2,T6,6.42452941974625e-05,5,0.0
+T6_alpha2_relative_power,relative band power,alpha2,T6,0.0,4,0.0
+T6_beta1_log_power,log band power,beta1,T6,0.00151059825050955,5,0.0002225298958364874
+T6_beta1_relative_power,relative band power,beta1,T6,4.2964156212595604e-05,4,0.0
+T6_beta2_log_power,log band power,beta2,T6,4.4536529458127916e-05,3,0.0002672191767487675
+T6_beta2_relative_power,relative band power,beta2,T6,0.0,0,0.0
+T6_aperiodic_exponent,Hjorth,-,T6,1.0975048401936268e-05,3,0.0
+T6_aperiodic_offset,Hjorth,-,T6,0.0,3,0.0
+T6_alpha_peak_freq,Hjorth,-,T6,0.0,3,0.0
+T6_alpha_peak_height,Hjorth,-,T6,0.00038163483259268105,6,0.0
+T6_spectral_entropy,Hjorth,-,T6,0.0,0,0.0
+T6_sef50,Hjorth,-,T6,0.0,4,0.0
+T6_sef95,Hjorth,-,T6,0.0,0,0.0
+Fz_delta1_log_power,log band power,delta1,Fz,0.0,0,0.0
+Fz_delta1_relative_power,relative band power,delta1,Fz,0.0,0,0.0
+Fz_delta2_log_power,log band power,delta2,Fz,0.0,4,0.0
+Fz_delta2_relative_power,relative band power,delta2,Fz,0.0006632851727772504,5,0.0
+Fz_theta1_log_power,log band power,theta1,Fz,0.00034588505513966084,5,0.0
+Fz_theta1_relative_power,relative band power,theta1,Fz,0.023458705443772487,6,0.02544480934739113
+Fz_theta2_log_power,log band power,theta2,Fz,0.0,1,0.0
+Fz_theta2_relative_power,relative band power,theta2,Fz,0.00042764758594178903,4,0.0008249795064330101
+Fz_alpha1_log_power,log band power,alpha1,Fz,0.0,4,0.0
+Fz_alpha1_relative_power,relative band power,alpha1,Fz,0.00010529151768423617,5,0.0
+Fz_alpha2_log_power,log band power,alpha2,Fz,5.189396324567497e-05,4,0.0
+Fz_alpha2_relative_power,relative band power,alpha2,Fz,0.0,5,0.0
+Fz_beta1_log_power,log band power,beta1,Fz,0.0005522719875443727,3,0.0
+Fz_beta1_relative_power,relative band power,beta1,Fz,0.0,4,0.0
+Fz_beta2_log_power,log band power,beta2,Fz,0.00020457539721974172,4,0.0011461019748821855
+Fz_beta2_relative_power,relative band power,beta2,Fz,0.0006479425258779278,3,0.0032939112279564142
+Fz_aperiodic_exponent,Hjorth,-,Fz,0.00018537824144004844,5,0.0
+Fz_aperiodic_offset,Hjorth,-,Fz,0.00023783729799712697,5,0.0
+Fz_alpha_peak_freq,Hjorth,-,Fz,0.0,1,0.0
+Fz_alpha_peak_height,Hjorth,-,Fz,0.0002816639219721158,6,0.0
+Fz_spectral_entropy,Hjorth,-,Fz,0.0,0,0.0
+Fz_sef50,Hjorth,-,Fz,0.0,4,0.0
+Fz_sef95,Hjorth,-,Fz,0.0,0,0.0
+Cz_delta1_log_power,log band power,delta1,Cz,0.0,0,0.0
+Cz_delta1_relative_power,relative band power,delta1,Cz,0.0,0,0.0
+Cz_delta2_log_power,log band power,delta2,Cz,0.0,0,0.0
+Cz_delta2_relative_power,relative band power,delta2,Cz,0.00043871450664786,5,0.0016977746272459626
+Cz_theta1_log_power,log band power,theta1,Cz,0.0,4,0.0
+Cz_theta1_relative_power,relative band power,theta1,Cz,0.00035675013593087596,6,0.0
+Cz_theta2_log_power,log band power,theta2,Cz,0.0,0,0.0
+Cz_theta2_relative_power,relative band power,theta2,Cz,0.000832973086896042,4,0.0006542684859596193
+Cz_alpha1_log_power,log band power,alpha1,Cz,0.0,4,0.0
+Cz_alpha1_relative_power,relative band power,alpha1,Cz,0.0,4,0.0
+Cz_alpha2_log_power,log band power,alpha2,Cz,5.2194169256836176e-05,4,0.0
+Cz_alpha2_relative_power,relative band power,alpha2,Cz,1.0078429113491438e-05,4,6.047057468094863e-05
+Cz_beta1_log_power,log band power,beta1,Cz,5.380974713868151e-05,1,0.0
+Cz_beta1_relative_power,relative band power,beta1,Cz,0.0,0,0.0
+Cz_beta2_log_power,log band power,beta2,Cz,0.0002596912478717665,1,0.0
+Cz_beta2_relative_power,relative band power,beta2,Cz,0.0,1,0.0
+Cz_aperiodic_exponent,Hjorth,-,Cz,0.0006441008202576389,4,0.0
+Cz_aperiodic_offset,Hjorth,-,Cz,0.0,3,0.0
+Cz_alpha_peak_freq,Hjorth,-,Cz,0.0,0,0.0
+Cz_alpha_peak_height,Hjorth,-,Cz,0.00030416341420883936,6,0.0
+Cz_spectral_entropy,Hjorth,-,Cz,0.0,0,0.0
+Cz_sef50,Hjorth,-,Cz,0.0,4,0.0
+Cz_sef95,Hjorth,-,Cz,0.0,0,0.0
+Pz_delta1_log_power,log band power,delta1,Pz,0.0,0,0.0
+Pz_delta1_relative_power,relative band power,delta1,Pz,0.0,3,0.0
+Pz_delta2_log_power,log band power,delta2,Pz,0.0,1,0.0
+Pz_delta2_relative_power,relative band power,delta2,Pz,0.00026565484586171806,5,0.0003038939321413636
+Pz_theta1_log_power,log band power,theta1,Pz,0.0017035326066737373,5,0.0011969419429078698
+Pz_theta1_relative_power,relative band power,theta1,Pz,0.0018232195870950818,6,0.003337378380820155
+Pz_theta2_log_power,log band power,theta2,Pz,0.0,0,0.0
+Pz_theta2_relative_power,relative band power,theta2,Pz,0.00010866848363851507,5,0.0
+Pz_alpha1_log_power,log band power,alpha1,Pz,0.0017390118458327681,4,0.004764902871102095
+Pz_alpha1_relative_power,relative band power,alpha1,Pz,0.0019361886176435898,5,0.004292528610676527
+Pz_alpha2_log_power,log band power,alpha2,Pz,0.0,4,0.0
+Pz_alpha2_relative_power,relative band power,alpha2,Pz,0.0009037371103962263,4,0.0
+Pz_beta1_log_power,log band power,beta1,Pz,0.0014715920842718333,4,0.0
+Pz_beta1_relative_power,relative band power,beta1,Pz,4.262221773387864e-05,4,0.0
+Pz_beta2_log_power,log band power,beta2,Pz,0.0009548644496438404,4,0.000494819541927427
+Pz_beta2_relative_power,relative band power,beta2,Pz,0.0,0,0.0
+Pz_aperiodic_exponent,Hjorth,-,Pz,0.00029965777745625627,5,0.0
+Pz_aperiodic_offset,Hjorth,-,Pz,8.088420630277444e-05,3,0.0
+Pz_alpha_peak_freq,Hjorth,-,Pz,0.0004319459937202434,4,0.00026519165839999914
+Pz_alpha_peak_height,Hjorth,-,Pz,0.0002623016868407528,6,0.0
+Pz_spectral_entropy,Hjorth,-,Pz,0.0,0,0.0
+Pz_sef50,Hjorth,-,Pz,0.0005247488443274051,5,0.0
+Pz_sef95,Hjorth,-,Pz,0.0,0,0.0
+Fp1-Fp2_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-F3_delta_coh,coherence,delta,pair,0.0004961773908386627,3,0.0
+Fp1-F4_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-C3_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-C4_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-P3_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-P4_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-O1_delta_coh,coherence,delta,pair,5.318835125459979e-05,1,0.0
+Fp1-O2_delta_coh,coherence,delta,pair,0.0,1,0.0
+Fp1-F7_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-F8_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-T3_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-T4_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-T6_delta_coh,coherence,delta,pair,1.3296021885859469e-05,4,0.0
+Fp1-Fz_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-F3_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-F4_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-C3_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-C4_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-P3_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-P4_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-O1_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-O2_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-F7_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-F8_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-T3_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-T4_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-T6_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-Fz_delta_coh,coherence,delta,pair,0.004227088841920097,4,0.007472892291843891
+Fp2-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp2-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+F3-F4_delta_coh,coherence,delta,pair,0.0,0,0.0
+F3-C3_delta_coh,coherence,delta,pair,0.0,0,0.0
+F3-C4_delta_coh,coherence,delta,pair,0.0,1,0.0
+F3-P3_delta_coh,coherence,delta,pair,0.0,0,0.0
+F3-P4_delta_coh,coherence,delta,pair,0.0,2,0.0
+F3-O1_delta_coh,coherence,delta,pair,0.000301562463088582,1,0.0
+F3-O2_delta_coh,coherence,delta,pair,0.0007338584400713444,1,0.0
+F3-F7_delta_coh,coherence,delta,pair,0.0,0,0.0
+F3-F8_delta_coh,coherence,delta,pair,0.0,0,0.0
+F3-T3_delta_coh,coherence,delta,pair,0.0,0,0.0
+F3-T4_delta_coh,coherence,delta,pair,0.00016567413695156574,2,0.0
+F3-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+F3-T6_delta_coh,coherence,delta,pair,0.00035901837206135195,3,0.0
+F3-Fz_delta_coh,coherence,delta,pair,0.00023178401170298457,1,0.0
+F3-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+F3-Pz_delta_coh,coherence,delta,pair,0.0,1,0.0
+F4-C3_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-C4_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-P3_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-P4_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-O1_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-O2_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-F7_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-F8_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-T3_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-T4_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-T6_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-Fz_delta_coh,coherence,delta,pair,4.390163424735268e-05,3,0.0
+F4-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+F4-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-C4_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-P3_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-P4_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-O1_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-O2_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-F7_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-F8_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-T3_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-T4_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-T6_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-Fz_delta_coh,coherence,delta,pair,0.0,0,0.0
+C3-Cz_delta_coh,coherence,delta,pair,0.00015665001895589134,1,0.0
+C3-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+C4-P3_delta_coh,coherence,delta,pair,0.0,0,0.0
+C4-P4_delta_coh,coherence,delta,pair,0.0,0,0.0
+C4-O1_delta_coh,coherence,delta,pair,0.0,0,0.0
+C4-O2_delta_coh,coherence,delta,pair,0.0,0,0.0
+C4-F7_delta_coh,coherence,delta,pair,0.0,0,0.0
+C4-F8_delta_coh,coherence,delta,pair,0.0,0,0.0
+C4-T3_delta_coh,coherence,delta,pair,0.0,0,0.0
+C4-T4_delta_coh,coherence,delta,pair,0.0,0,0.0
+C4-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+C4-T6_delta_coh,coherence,delta,pair,0.0,2,0.0
+C4-Fz_delta_coh,coherence,delta,pair,0.0,0,0.0
+C4-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+C4-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+P3-P4_delta_coh,coherence,delta,pair,0.0,0,0.0
+P3-O1_delta_coh,coherence,delta,pair,0.0,1,0.0
+P3-O2_delta_coh,coherence,delta,pair,0.0,0,0.0
+P3-F7_delta_coh,coherence,delta,pair,0.0,0,0.0
+P3-F8_delta_coh,coherence,delta,pair,0.0,0,0.0
+P3-T3_delta_coh,coherence,delta,pair,0.0,0,0.0
+P3-T4_delta_coh,coherence,delta,pair,0.0,0,0.0
+P3-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+P3-T6_delta_coh,coherence,delta,pair,0.0,0,0.0
+P3-Fz_delta_coh,coherence,delta,pair,0.0,0,0.0
+P3-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+P3-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+P4-O1_delta_coh,coherence,delta,pair,0.0,0,0.0
+P4-O2_delta_coh,coherence,delta,pair,6.506261221754055e-05,3,0.0
+P4-F7_delta_coh,coherence,delta,pair,0.0,0,0.0
+P4-F8_delta_coh,coherence,delta,pair,0.0,0,0.0
+P4-T3_delta_coh,coherence,delta,pair,0.0,0,0.0
+P4-T4_delta_coh,coherence,delta,pair,0.0,0,0.0
+P4-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+P4-T6_delta_coh,coherence,delta,pair,4.262095414257298e-05,3,0.0
+P4-Fz_delta_coh,coherence,delta,pair,0.0,2,0.0
+P4-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+P4-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+O1-O2_delta_coh,coherence,delta,pair,0.0,0,0.0
+O1-F7_delta_coh,coherence,delta,pair,0.0,0,0.0
+O1-F8_delta_coh,coherence,delta,pair,0.0,0,0.0
+O1-T3_delta_coh,coherence,delta,pair,0.0,0,0.0
+O1-T4_delta_coh,coherence,delta,pair,0.0,0,0.0
+O1-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+O1-T6_delta_coh,coherence,delta,pair,0.0,0,0.0
+O1-Fz_delta_coh,coherence,delta,pair,0.0,1,0.0
+O1-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+O1-Pz_delta_coh,coherence,delta,pair,0.0,1,0.0
+O2-F7_delta_coh,coherence,delta,pair,0.0,2,0.0
+O2-F8_delta_coh,coherence,delta,pair,0.0,0,0.0
+O2-T3_delta_coh,coherence,delta,pair,0.0,0,0.0
+O2-T4_delta_coh,coherence,delta,pair,0.0,0,0.0
+O2-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+O2-T6_delta_coh,coherence,delta,pair,0.0,0,0.0
+O2-Fz_delta_coh,coherence,delta,pair,0.0,0,0.0
+O2-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+O2-Pz_delta_coh,coherence,delta,pair,0.0,4,0.0
+F7-F8_delta_coh,coherence,delta,pair,0.0,0,0.0
+F7-T3_delta_coh,coherence,delta,pair,0.00011511254706420004,2,0.0
+F7-T4_delta_coh,coherence,delta,pair,0.0,0,0.0
+F7-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+F7-T6_delta_coh,coherence,delta,pair,9.83387750845092e-06,1,0.0
+F7-Fz_delta_coh,coherence,delta,pair,0.0,0,0.0
+F7-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+F7-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+F8-T3_delta_coh,coherence,delta,pair,0.0,0,0.0
+F8-T4_delta_coh,coherence,delta,pair,0.0,0,0.0
+F8-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+F8-T6_delta_coh,coherence,delta,pair,0.0,0,0.0
+F8-Fz_delta_coh,coherence,delta,pair,0.0,0,0.0
+F8-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+F8-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+T3-T4_delta_coh,coherence,delta,pair,0.0,0,0.0
+T3-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+T3-T6_delta_coh,coherence,delta,pair,0.0,0,0.0
+T3-Fz_delta_coh,coherence,delta,pair,0.0,0,0.0
+T3-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+T3-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+T4-T5_delta_coh,coherence,delta,pair,0.0,0,0.0
+T4-T6_delta_coh,coherence,delta,pair,0.0,0,0.0
+T4-Fz_delta_coh,coherence,delta,pair,0.0,0,0.0
+T4-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+T4-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+T5-T6_delta_coh,coherence,delta,pair,0.0,0,0.0
+T5-Fz_delta_coh,coherence,delta,pair,0.000211594063633432,2,0.000616816570982337
+T5-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+T5-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+T6-Fz_delta_coh,coherence,delta,pair,0.0,0,0.0
+T6-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+T6-Pz_delta_coh,coherence,delta,pair,3.138075893123945e-05,3,0.00018828455358743668
+Fz-Cz_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fz-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+Cz-Pz_delta_coh,coherence,delta,pair,0.0,0,0.0
+Fp1-Fp2_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp1-F3_theta_coh,coherence,theta,pair,0.0006868987499425808,1,0.0
+Fp1-F4_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp1-C3_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp1-C4_theta_coh,coherence,theta,pair,0.0,3,0.0
+Fp1-P3_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp1-P4_theta_coh,coherence,theta,pair,9.157647339937587e-05,2,0.0
+Fp1-O1_theta_coh,coherence,theta,pair,0.0,1,0.0
+Fp1-O2_theta_coh,coherence,theta,pair,0.0003175046294927597,2,0.00027654366567730904
+Fp1-F7_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp1-F8_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp1-T3_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp1-T4_theta_coh,coherence,theta,pair,0.0,1,0.0
+Fp1-T5_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp1-T6_theta_coh,coherence,theta,pair,0.005153092943752806,4,0.004658354911953211
+Fp1-Fz_theta_coh,coherence,theta,pair,0.0009898549566666286,1,0.0
+Fp1-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp1-Pz_theta_coh,coherence,theta,pair,0.0,1,0.0
+Fp2-F3_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-F4_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-C3_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-C4_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-P3_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-P4_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-O1_theta_coh,coherence,theta,pair,0.0007969914780308803,1,0.0
+Fp2-O2_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-F7_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-F8_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-T3_theta_coh,coherence,theta,pair,0.0006373414362315089,2,0.0
+Fp2-T4_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-T5_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-T6_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-Fz_theta_coh,coherence,theta,pair,0.001392997180422147,4,0.0015402855351567268
+Fp2-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp2-Pz_theta_coh,coherence,theta,pair,0.0,0,0.0
+F3-F4_theta_coh,coherence,theta,pair,0.0,0,0.0
+F3-C3_theta_coh,coherence,theta,pair,0.0,0,0.0
+F3-C4_theta_coh,coherence,theta,pair,0.0,4,0.0
+F3-P3_theta_coh,coherence,theta,pair,0.0,0,0.0
+F3-P4_theta_coh,coherence,theta,pair,0.00021876265236642212,5,0.0
+F3-O1_theta_coh,coherence,theta,pair,0.0,0,0.0
+F3-O2_theta_coh,coherence,theta,pair,0.0004779824133341511,1,0.0
+F3-F7_theta_coh,coherence,theta,pair,0.0,0,0.0
+F3-F8_theta_coh,coherence,theta,pair,0.0,0,0.0
+F3-T3_theta_coh,coherence,theta,pair,0.0,2,0.0
+F3-T4_theta_coh,coherence,theta,pair,0.001023393211653456,5,0.0014422307722270489
+F3-T5_theta_coh,coherence,theta,pair,0.0,0,0.0
+F3-T6_theta_coh,coherence,theta,pair,0.0024744134473924837,4,0.0
+F3-Fz_theta_coh,coherence,theta,pair,0.0,0,0.0
+F3-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+F3-Pz_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-C3_theta_coh,coherence,theta,pair,0.0004741101147374138,4,0.0
+F4-C4_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-P3_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-P4_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-O1_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-O2_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-F7_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-F8_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-T3_theta_coh,coherence,theta,pair,0.0,1,0.0
+F4-T4_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-T5_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-T6_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-Fz_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+F4-Pz_theta_coh,coherence,theta,pair,0.0,0,0.0
+C3-C4_theta_coh,coherence,theta,pair,9.810283275631566e-05,4,0.00046527766971848905
+C3-P3_theta_coh,coherence,theta,pair,0.00011518012615852058,1,0.0
+C3-P4_theta_coh,coherence,theta,pair,0.0,1,0.0
+C3-O1_theta_coh,coherence,theta,pair,0.0,0,0.0
+C3-O2_theta_coh,coherence,theta,pair,0.0,0,0.0
+C3-F7_theta_coh,coherence,theta,pair,0.0,1,0.0
+C3-F8_theta_coh,coherence,theta,pair,0.0,0,0.0
+C3-T3_theta_coh,coherence,theta,pair,0.00029406168808539707,2,0.0
+C3-T4_theta_coh,coherence,theta,pair,0.0,0,0.0
+C3-T5_theta_coh,coherence,theta,pair,0.0008145181151727835,4,0.0
+C3-T6_theta_coh,coherence,theta,pair,0.0,0,0.0
+C3-Fz_theta_coh,coherence,theta,pair,0.0,0,0.0
+C3-Cz_theta_coh,coherence,theta,pair,0.0,1,0.0
+C3-Pz_theta_coh,coherence,theta,pair,0.0,0,0.0
+C4-P3_theta_coh,coherence,theta,pair,0.0,0,0.0
+C4-P4_theta_coh,coherence,theta,pair,0.0,1,0.0
+C4-O1_theta_coh,coherence,theta,pair,0.001045263052219525,5,0.0017464654520154
+C4-O2_theta_coh,coherence,theta,pair,0.0,0,0.0
+C4-F7_theta_coh,coherence,theta,pair,0.0,4,0.0
+C4-F8_theta_coh,coherence,theta,pair,0.0001557237507464985,1,0.0
+C4-T3_theta_coh,coherence,theta,pair,0.0,0,0.0
+C4-T4_theta_coh,coherence,theta,pair,0.0,0,0.0
+C4-T5_theta_coh,coherence,theta,pair,0.0,0,0.0
+C4-T6_theta_coh,coherence,theta,pair,0.0,4,0.0
+C4-Fz_theta_coh,coherence,theta,pair,0.0,0,0.0
+C4-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+C4-Pz_theta_coh,coherence,theta,pair,6.061903938340644e-05,2,0.0
+P3-P4_theta_coh,coherence,theta,pair,0.0,0,0.0
+P3-O1_theta_coh,coherence,theta,pair,0.003518784767948091,3,0.010777372866868973
+P3-O2_theta_coh,coherence,theta,pair,0.0,0,0.0
+P3-F7_theta_coh,coherence,theta,pair,0.0,0,0.0
+P3-F8_theta_coh,coherence,theta,pair,0.0,0,0.0
+P3-T3_theta_coh,coherence,theta,pair,0.0,0,0.0
+P3-T4_theta_coh,coherence,theta,pair,0.0,0,0.0
+P3-T5_theta_coh,coherence,theta,pair,4.587910370901227e-05,3,0.0
+P3-T6_theta_coh,coherence,theta,pair,0.0,1,0.0
+P3-Fz_theta_coh,coherence,theta,pair,0.0,1,0.0
+P3-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+P3-Pz_theta_coh,coherence,theta,pair,0.0,0,0.0
+P4-O1_theta_coh,coherence,theta,pair,0.0,1,0.0
+P4-O2_theta_coh,coherence,theta,pair,0.010633196914568543,5,0.012409429997205734
+P4-F7_theta_coh,coherence,theta,pair,0.0,0,0.0
+P4-F8_theta_coh,coherence,theta,pair,0.0,0,0.0
+P4-T3_theta_coh,coherence,theta,pair,0.0,0,0.0
+P4-T4_theta_coh,coherence,theta,pair,0.0032463092841984085,5,0.0
+P4-T5_theta_coh,coherence,theta,pair,0.0,0,0.0
+P4-T6_theta_coh,coherence,theta,pair,0.0025519653815232837,5,0.0036004900466650724
+P4-Fz_theta_coh,coherence,theta,pair,0.0026290598325431347,4,0.0
+P4-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+P4-Pz_theta_coh,coherence,theta,pair,0.0,0,0.0
+O1-O2_theta_coh,coherence,theta,pair,0.0,0,0.0
+O1-F7_theta_coh,coherence,theta,pair,0.0,0,0.0
+O1-F8_theta_coh,coherence,theta,pair,0.0,0,0.0
+O1-T3_theta_coh,coherence,theta,pair,0.0,0,0.0
+O1-T4_theta_coh,coherence,theta,pair,0.0,0,0.0
+O1-T5_theta_coh,coherence,theta,pair,0.0,0,0.0
+O1-T6_theta_coh,coherence,theta,pair,0.0,0,0.0
+O1-Fz_theta_coh,coherence,theta,pair,0.0,0,0.0
+O1-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+O1-Pz_theta_coh,coherence,theta,pair,0.0006035095818030337,4,0.0
+O2-F7_theta_coh,coherence,theta,pair,1.831528182568339e-05,1,0.0
+O2-F8_theta_coh,coherence,theta,pair,0.0,0,0.0
+O2-T3_theta_coh,coherence,theta,pair,0.00013671016010145345,4,0.0
+O2-T4_theta_coh,coherence,theta,pair,3.25235232594423e-05,4,0.0
+O2-T5_theta_coh,coherence,theta,pair,0.0,0,0.0
+O2-T6_theta_coh,coherence,theta,pair,0.0,1,0.0
+O2-Fz_theta_coh,coherence,theta,pair,0.0,0,0.0
+O2-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+O2-Pz_theta_coh,coherence,theta,pair,0.0038937596254982054,5,0.004537853877991438
+F7-F8_theta_coh,coherence,theta,pair,0.0,0,0.0
+F7-T3_theta_coh,coherence,theta,pair,0.0012818414737315227,4,0.0
+F7-T4_theta_coh,coherence,theta,pair,0.0,0,0.0
+F7-T5_theta_coh,coherence,theta,pair,0.0,1,0.0
+F7-T6_theta_coh,coherence,theta,pair,0.0002038801903836429,1,0.0
+F7-Fz_theta_coh,coherence,theta,pair,0.0,0,0.0
+F7-Cz_theta_coh,coherence,theta,pair,0.0006495598548402389,1,0.0
+F7-Pz_theta_coh,coherence,theta,pair,0.0,0,0.0
+F8-T3_theta_coh,coherence,theta,pair,4.212632484268397e-05,2,0.0
+F8-T4_theta_coh,coherence,theta,pair,0.0,0,0.0
+F8-T5_theta_coh,coherence,theta,pair,0.0,0,0.0
+F8-T6_theta_coh,coherence,theta,pair,8.195056580007076e-05,1,0.0
+F8-Fz_theta_coh,coherence,theta,pair,0.0,0,0.0
+F8-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+F8-Pz_theta_coh,coherence,theta,pair,0.0,0,0.0
+T3-T4_theta_coh,coherence,theta,pair,0.0,2,0.0
+T3-T5_theta_coh,coherence,theta,pair,0.0,0,0.0
+T3-T6_theta_coh,coherence,theta,pair,0.0,3,0.0
+T3-Fz_theta_coh,coherence,theta,pair,0.0,0,0.0
+T3-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+T3-Pz_theta_coh,coherence,theta,pair,0.0,0,0.0
+T4-T5_theta_coh,coherence,theta,pair,0.0,0,0.0
+T4-T6_theta_coh,coherence,theta,pair,0.0,1,0.0
+T4-Fz_theta_coh,coherence,theta,pair,2.7475570580766846e-05,3,0.0
+T4-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+T4-Pz_theta_coh,coherence,theta,pair,0.0001987800933420658,1,0.0011926805600523949
+T5-T6_theta_coh,coherence,theta,pair,0.0,2,0.0
+T5-Fz_theta_coh,coherence,theta,pair,0.0,0,0.0
+T5-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+T5-Pz_theta_coh,coherence,theta,pair,0.0,1,0.0
+T6-Fz_theta_coh,coherence,theta,pair,0.0007732521432141463,1,0.0
+T6-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+T6-Pz_theta_coh,coherence,theta,pair,0.003276596932361523,5,0.0
+Fz-Cz_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fz-Pz_theta_coh,coherence,theta,pair,5.135130777489394e-05,1,0.0
+Cz-Pz_theta_coh,coherence,theta,pair,0.0,0,0.0
+Fp1-Fp2_alpha_coh,coherence,alpha,pair,0.0022905689547769725,6,0.001988459611311555
+Fp1-F3_alpha_coh,coherence,alpha,pair,0.000280282130309691,2,0.0
+Fp1-F4_alpha_coh,coherence,alpha,pair,0.011920964941964485,6,0.0
+Fp1-C3_alpha_coh,coherence,alpha,pair,0.0,2,0.0
+Fp1-C4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+Fp1-P3_alpha_coh,coherence,alpha,pair,9.179556097175616e-05,3,0.0004926001420244575
+Fp1-P4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+Fp1-O1_alpha_coh,coherence,alpha,pair,2.1361219599687804e-05,3,0.0
+Fp1-O2_alpha_coh,coherence,alpha,pair,0.0,1,0.0
+Fp1-F7_alpha_coh,coherence,alpha,pair,0.00038322511439522106,4,0.0
+Fp1-F8_alpha_coh,coherence,alpha,pair,0.0003062980346536885,5,0.0
+Fp1-T3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+Fp1-T4_alpha_coh,coherence,alpha,pair,0.00012701502904140702,4,0.0
+Fp1-T5_alpha_coh,coherence,alpha,pair,0.001194406203770389,4,0.0028083305805921555
+Fp1-T6_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+Fp1-Fz_alpha_coh,coherence,alpha,pair,0.002900040718183542,4,0.00036373367765918374
+Fp1-Cz_alpha_coh,coherence,alpha,pair,0.0,4,0.0
+Fp1-Pz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+Fp2-F3_alpha_coh,coherence,alpha,pair,0.0010956052380303543,5,0.0
+Fp2-F4_alpha_coh,coherence,alpha,pair,0.0011765377906461556,4,0.0035016231704503298
+Fp2-C3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+Fp2-C4_alpha_coh,coherence,alpha,pair,0.0,1,0.0
+Fp2-P3_alpha_coh,coherence,alpha,pair,0.00036857626400887966,1,0.0
+Fp2-P4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+Fp2-O1_alpha_coh,coherence,alpha,pair,2.417372646353518e-05,1,0.0
+Fp2-O2_alpha_coh,coherence,alpha,pair,0.0,2,0.0
+Fp2-F7_alpha_coh,coherence,alpha,pair,0.0007902058229471246,6,0.0
+Fp2-F8_alpha_coh,coherence,alpha,pair,0.001380563000566326,5,0.00028980468050576746
+Fp2-T3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+Fp2-T4_alpha_coh,coherence,alpha,pair,0.00830975811307629,5,0.011947550810873508
+Fp2-T5_alpha_coh,coherence,alpha,pair,0.0006204553258915743,1,0.0
+Fp2-T6_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+Fp2-Fz_alpha_coh,coherence,alpha,pair,0.00018386687831177065,3,0.00046189132262952626
+Fp2-Cz_alpha_coh,coherence,alpha,pair,3.328019374748692e-05,3,0.00019968116248492151
+Fp2-Pz_alpha_coh,coherence,alpha,pair,0.0001374793616074991,2,0.0007713402737863362
+F3-F4_alpha_coh,coherence,alpha,pair,0.017115647594134014,6,0.0
+F3-C3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F3-C4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F3-P3_alpha_coh,coherence,alpha,pair,2.5240187824238092e-05,4,0.0
+F3-P4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F3-O1_alpha_coh,coherence,alpha,pair,4.7202061978168786e-05,4,0.0
+F3-O2_alpha_coh,coherence,alpha,pair,0.0,4,0.0
+F3-F7_alpha_coh,coherence,alpha,pair,0.004557162329244117,5,0.0
+F3-F8_alpha_coh,coherence,alpha,pair,0.012320012281027934,6,0.0
+F3-T3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F3-T4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F3-T5_alpha_coh,coherence,alpha,pair,0.00032925407867878675,5,0.0
+F3-T6_alpha_coh,coherence,alpha,pair,0.0,1,0.0
+F3-Fz_alpha_coh,coherence,alpha,pair,0.0029420905436078706,6,0.0
+F3-Cz_alpha_coh,coherence,alpha,pair,0.0,5,0.0
+F3-Pz_alpha_coh,coherence,alpha,pair,0.0,1,0.0
+F4-C3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F4-C4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F4-P3_alpha_coh,coherence,alpha,pair,0.0005112725727182502,5,0.0
+F4-P4_alpha_coh,coherence,alpha,pair,0.0,2,0.0
+F4-O1_alpha_coh,coherence,alpha,pair,0.0,5,0.0
+F4-O2_alpha_coh,coherence,alpha,pair,0.0019367387430975214,6,0.0
+F4-F7_alpha_coh,coherence,alpha,pair,0.00030027628721048433,6,0.0
+F4-F8_alpha_coh,coherence,alpha,pair,0.010395101349179944,5,0.017826564610004425
+F4-T3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F4-T4_alpha_coh,coherence,alpha,pair,0.002001684309410242,6,0.0008403508691117167
+F4-T5_alpha_coh,coherence,alpha,pair,0.0004143954429309815,5,0.0
+F4-T6_alpha_coh,coherence,alpha,pair,0.0,1,0.0
+F4-Fz_alpha_coh,coherence,alpha,pair,0.0,5,0.0
+F4-Cz_alpha_coh,coherence,alpha,pair,0.00019294335894907513,4,0.0
+F4-Pz_alpha_coh,coherence,alpha,pair,0.0001321486100399246,3,0.0
+C3-C4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+C3-P3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+C3-P4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+C3-O1_alpha_coh,coherence,alpha,pair,0.0,4,0.0
+C3-O2_alpha_coh,coherence,alpha,pair,0.0,2,0.0
+C3-F7_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+C3-F8_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+C3-T3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+C3-T4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+C3-T5_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+C3-T6_alpha_coh,coherence,alpha,pair,0.0,2,0.0
+C3-Fz_alpha_coh,coherence,alpha,pair,0.0,2,0.0
+C3-Cz_alpha_coh,coherence,alpha,pair,0.0,1,0.0
+C3-Pz_alpha_coh,coherence,alpha,pair,0.0,3,0.0
+C4-P3_alpha_coh,coherence,alpha,pair,0.0,4,0.0
+C4-P4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+C4-O1_alpha_coh,coherence,alpha,pair,0.0009847110292563837,6,0.0
+C4-O2_alpha_coh,coherence,alpha,pair,0.0,3,0.0
+C4-F7_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+C4-F8_alpha_coh,coherence,alpha,pair,0.00013920628892568251,3,0.0
+C4-T3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+C4-T4_alpha_coh,coherence,alpha,pair,0.00024562771795899607,3,0.0013769418001174927
+C4-T5_alpha_coh,coherence,alpha,pair,1.3917834924844405e-05,4,0.0
+C4-T6_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+C4-Fz_alpha_coh,coherence,alpha,pair,0.0,4,0.0
+C4-Cz_alpha_coh,coherence,alpha,pair,0.0,3,0.0
+C4-Pz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P3-P4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P3-O1_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P3-O2_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P3-F7_alpha_coh,coherence,alpha,pair,0.0,4,0.0
+P3-F8_alpha_coh,coherence,alpha,pair,0.0008451305329799652,5,0.0
+P3-T3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P3-T4_alpha_coh,coherence,alpha,pair,0.0005647877599888792,6,0.0
+P3-T5_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P3-T6_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P3-Fz_alpha_coh,coherence,alpha,pair,0.003957663934367399,3,0.004968220833688974
+P3-Cz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P3-Pz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P4-O1_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P4-O2_alpha_coh,coherence,alpha,pair,0.002707574050873518,2,0.0
+P4-F7_alpha_coh,coherence,alpha,pair,0.00010899811362226804,4,0.0
+P4-F8_alpha_coh,coherence,alpha,pair,3.9981874579098076e-05,3,0.0
+P4-T3_alpha_coh,coherence,alpha,pair,0.00027880211321947473,4,0.0002758472110144794
+P4-T4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P4-T5_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P4-T6_alpha_coh,coherence,alpha,pair,0.00016691989731043577,1,0.0
+P4-Fz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P4-Cz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+P4-Pz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+O1-O2_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+O1-F7_alpha_coh,coherence,alpha,pair,0.0008013311695928375,5,0.0
+O1-F8_alpha_coh,coherence,alpha,pair,0.0,4,0.0
+O1-T3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+O1-T4_alpha_coh,coherence,alpha,pair,0.0004402363362411658,6,0.0
+O1-T5_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+O1-T6_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+O1-Fz_alpha_coh,coherence,alpha,pair,0.0,4,0.0
+O1-Cz_alpha_coh,coherence,alpha,pair,0.01094586270240446,6,0.004290508572012186
+O1-Pz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+O2-F7_alpha_coh,coherence,alpha,pair,0.00010819902430133273,4,0.0
+O2-F8_alpha_coh,coherence,alpha,pair,0.00040279864333570004,6,0.0
+O2-T3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+O2-T4_alpha_coh,coherence,alpha,pair,0.0,1,0.0
+O2-T5_alpha_coh,coherence,alpha,pair,0.0,1,0.0
+O2-T6_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+O2-Fz_alpha_coh,coherence,alpha,pair,0.0,4,0.0
+O2-Cz_alpha_coh,coherence,alpha,pair,0.0009582919689516226,5,0.0
+O2-Pz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F7-F8_alpha_coh,coherence,alpha,pair,0.0004359687736723572,2,0.002004111185669899
+F7-T3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F7-T4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F7-T5_alpha_coh,coherence,alpha,pair,0.0,4,0.0
+F7-T6_alpha_coh,coherence,alpha,pair,4.324526040970037e-05,4,0.0
+F7-Fz_alpha_coh,coherence,alpha,pair,0.017664164770394564,6,0.04049789905548096
+F7-Cz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F7-Pz_alpha_coh,coherence,alpha,pair,0.0,1,0.0
+F8-T3_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F8-T4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F8-T5_alpha_coh,coherence,alpha,pair,0.002154577950326105,5,0.0023617211263626814
+F8-T6_alpha_coh,coherence,alpha,pair,0.000182637517961363,2,0.001095825107768178
+F8-Fz_alpha_coh,coherence,alpha,pair,0.025321957228394847,6,0.03891546279191971
+F8-Cz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+F8-Pz_alpha_coh,coherence,alpha,pair,0.0,3,0.0
+T3-T4_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+T3-T5_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+T3-T6_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+T3-Fz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+T3-Cz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+T3-Pz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+T4-T5_alpha_coh,coherence,alpha,pair,0.000384942769111755,5,0.00018501264275982976
+T4-T6_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+T4-Fz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+T4-Cz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+T4-Pz_alpha_coh,coherence,alpha,pair,0.0007912120781838894,6,0.0
+T5-T6_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+T5-Fz_alpha_coh,coherence,alpha,pair,0.0034592241378656277,5,0.0
+T5-Cz_alpha_coh,coherence,alpha,pair,0.0007832754830208918,5,0.0010194896021857858
+T5-Pz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+T6-Fz_alpha_coh,coherence,alpha,pair,0.0,1,0.0
+T6-Cz_alpha_coh,coherence,alpha,pair,0.0,3,0.0
+T6-Pz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+Fz-Cz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+Fz-Pz_alpha_coh,coherence,alpha,pair,0.0,1,0.0
+Cz-Pz_alpha_coh,coherence,alpha,pair,0.0,0,0.0
+Fp1-Fp2_beta_coh,coherence,beta,pair,0.001079427485819906,3,0.0016908287070691586
+Fp1-F3_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-F4_beta_coh,coherence,beta,pair,0.00042845865633959573,4,0.0
+Fp1-C3_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-C4_beta_coh,coherence,beta,pair,0.0025319229365171245,5,0.0
+Fp1-P3_beta_coh,coherence,beta,pair,2.5912699735878657e-05,1,0.0
+Fp1-P4_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-O1_beta_coh,coherence,beta,pair,0.0,1,0.0
+Fp1-O2_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-F7_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-F8_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-T3_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-T4_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-T5_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-T6_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-Fz_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-Pz_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp2-F3_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp2-F4_beta_coh,coherence,beta,pair,0.0005582665520099302,2,0.0
+Fp2-C3_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp2-C4_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp2-P3_beta_coh,coherence,beta,pair,0.0002730321139097214,1,0.0
+Fp2-P4_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp2-O1_beta_coh,coherence,beta,pair,0.0003659783784920971,1,0.0
+Fp2-O2_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp2-F7_beta_coh,coherence,beta,pair,0.0019548909088674313,4,0.004934317898005247
+Fp2-F8_beta_coh,coherence,beta,pair,0.0003610939214316507,2,0.0
+Fp2-T3_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp2-T4_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp2-T5_beta_coh,coherence,beta,pair,0.0008265278302133083,1,0.0
+Fp2-T6_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp2-Fz_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp2-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp2-Pz_beta_coh,coherence,beta,pair,0.0003686913987621665,1,0.0
+F3-F4_beta_coh,coherence,beta,pair,0.0,3,0.0
+F3-C3_beta_coh,coherence,beta,pair,0.0,0,0.0
+F3-C4_beta_coh,coherence,beta,pair,0.0003286775609012693,3,0.00044029002310708165
+F3-P3_beta_coh,coherence,beta,pair,0.0,0,0.0
+F3-P4_beta_coh,coherence,beta,pair,0.0,0,0.0
+F3-O1_beta_coh,coherence,beta,pair,0.0003676860360428691,1,0.0
+F3-O2_beta_coh,coherence,beta,pair,0.0,0,0.0
+F3-F7_beta_coh,coherence,beta,pair,0.0,0,0.0
+F3-F8_beta_coh,coherence,beta,pair,0.0,0,0.0
+F3-T3_beta_coh,coherence,beta,pair,0.0,0,0.0
+F3-T4_beta_coh,coherence,beta,pair,0.0,0,0.0
+F3-T5_beta_coh,coherence,beta,pair,0.0,0,0.0
+F3-T6_beta_coh,coherence,beta,pair,0.0,0,0.0
+F3-Fz_beta_coh,coherence,beta,pair,0.0005970340110555602,4,0.0016540256328880787
+F3-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+F3-Pz_beta_coh,coherence,beta,pair,0.0,0,0.0
+F4-C3_beta_coh,coherence,beta,pair,0.0,0,0.0
+F4-C4_beta_coh,coherence,beta,pair,0.0,0,0.0
+F4-P3_beta_coh,coherence,beta,pair,0.0015773561414486419,4,0.0022316845133900642
+F4-P4_beta_coh,coherence,beta,pair,0.0,0,0.0
+F4-O1_beta_coh,coherence,beta,pair,0.0029745534605657062,4,0.007700343616306782
+F4-O2_beta_coh,coherence,beta,pair,0.0007259448951420685,3,0.002112905029207468
+F4-F7_beta_coh,coherence,beta,pair,0.0,0,0.0
+F4-F8_beta_coh,coherence,beta,pair,4.030418252417197e-05,1,0.0
+F4-T3_beta_coh,coherence,beta,pair,0.0,0,0.0
+F4-T4_beta_coh,coherence,beta,pair,0.0,0,0.0
+F4-T5_beta_coh,coherence,beta,pair,0.00046147867882003385,4,0.0
+F4-T6_beta_coh,coherence,beta,pair,0.0,0,0.0
+F4-Fz_beta_coh,coherence,beta,pair,0.0006680764878789583,4,0.0001278398558497429
+F4-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+F4-Pz_beta_coh,coherence,beta,pair,0.0023289383583081267,3,0.0
+C3-C4_beta_coh,coherence,beta,pair,0.0,0,0.0
+C3-P3_beta_coh,coherence,beta,pair,0.0010360014469673235,2,0.003631864208728075
+C3-P4_beta_coh,coherence,beta,pair,0.0,0,0.0
+C3-O1_beta_coh,coherence,beta,pair,0.0,0,0.0
+C3-O2_beta_coh,coherence,beta,pair,0.0,1,0.0
+C3-F7_beta_coh,coherence,beta,pair,0.0,0,0.0
+C3-F8_beta_coh,coherence,beta,pair,0.0,0,0.0
+C3-T3_beta_coh,coherence,beta,pair,0.0,0,0.0
+C3-T4_beta_coh,coherence,beta,pair,0.0,0,0.0
+C3-T5_beta_coh,coherence,beta,pair,0.001013699375713865,2,0.0027494491077959538
+C3-T6_beta_coh,coherence,beta,pair,0.0014301679815010477,3,0.0
+C3-Fz_beta_coh,coherence,beta,pair,0.0,0,0.0
+C3-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+C3-Pz_beta_coh,coherence,beta,pair,0.0,0,0.0
+C4-P3_beta_coh,coherence,beta,pair,0.0,0,0.0
+C4-P4_beta_coh,coherence,beta,pair,0.0,0,0.0
+C4-O1_beta_coh,coherence,beta,pair,0.0017377198382746428,5,0.004482527729123831
+C4-O2_beta_coh,coherence,beta,pair,0.0,0,0.0
+C4-F7_beta_coh,coherence,beta,pair,0.0,0,0.0
+C4-F8_beta_coh,coherence,beta,pair,0.0,0,0.0
+C4-T3_beta_coh,coherence,beta,pair,0.0,0,0.0
+C4-T4_beta_coh,coherence,beta,pair,0.0,0,0.0
+C4-T5_beta_coh,coherence,beta,pair,0.0001874150378474345,4,0.0
+C4-T6_beta_coh,coherence,beta,pair,0.00037714572439047817,2,0.0
+C4-Fz_beta_coh,coherence,beta,pair,0.0,0,0.0
+C4-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+C4-Pz_beta_coh,coherence,beta,pair,0.0019990982254967093,4,0.006723565049469471
+P3-P4_beta_coh,coherence,beta,pair,0.0,0,0.0
+P3-O1_beta_coh,coherence,beta,pair,0.0,0,0.0
+P3-O2_beta_coh,coherence,beta,pair,0.0,0,0.0
+P3-F7_beta_coh,coherence,beta,pair,0.0,0,0.0
+P3-F8_beta_coh,coherence,beta,pair,0.0,0,0.0
+P3-T3_beta_coh,coherence,beta,pair,0.0,0,0.0
+P3-T4_beta_coh,coherence,beta,pair,0.0,4,0.0
+P3-T5_beta_coh,coherence,beta,pair,0.0,0,0.0
+P3-T6_beta_coh,coherence,beta,pair,0.0,0,0.0
+P3-Fz_beta_coh,coherence,beta,pair,0.00021554477280005813,1,0.0
+P3-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+P3-Pz_beta_coh,coherence,beta,pair,0.0,0,0.0
+P4-O1_beta_coh,coherence,beta,pair,0.0,0,0.0
+P4-O2_beta_coh,coherence,beta,pair,0.008949065580964088,5,0.01379360631108284
+P4-F7_beta_coh,coherence,beta,pair,0.0012237965517366927,3,0.003095900407060981
+P4-F8_beta_coh,coherence,beta,pair,0.0,0,0.0
+P4-T3_beta_coh,coherence,beta,pair,0.0,3,0.0
+P4-T4_beta_coh,coherence,beta,pair,0.0004927827831124887,3,0.002112600253894925
+P4-T5_beta_coh,coherence,beta,pair,0.0,0,0.0
+P4-T6_beta_coh,coherence,beta,pair,0.00032846878699880716,3,0.00016499093908350915
+P4-Fz_beta_coh,coherence,beta,pair,0.0,0,0.0
+P4-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+P4-Pz_beta_coh,coherence,beta,pair,0.0,0,0.0
+O1-O2_beta_coh,coherence,beta,pair,0.0,0,0.0
+O1-F7_beta_coh,coherence,beta,pair,0.0,0,0.0
+O1-F8_beta_coh,coherence,beta,pair,0.0,0,0.0
+O1-T3_beta_coh,coherence,beta,pair,0.0,0,0.0
+O1-T4_beta_coh,coherence,beta,pair,0.0,0,0.0
+O1-T5_beta_coh,coherence,beta,pair,0.0,0,0.0
+O1-T6_beta_coh,coherence,beta,pair,0.0,0,0.0
+O1-Fz_beta_coh,coherence,beta,pair,0.0,1,0.0
+O1-Cz_beta_coh,coherence,beta,pair,0.0025913502904586494,4,0.003631142433732748
+O1-Pz_beta_coh,coherence,beta,pair,0.0006004924653097987,2,0.0
+O2-F7_beta_coh,coherence,beta,pair,0.0,0,0.0
+O2-F8_beta_coh,coherence,beta,pair,0.0,0,0.0
+O2-T3_beta_coh,coherence,beta,pair,0.0,0,0.0
+O2-T4_beta_coh,coherence,beta,pair,2.5753814649457734e-05,1,0.0
+O2-T5_beta_coh,coherence,beta,pair,0.0,0,0.0
+O2-T6_beta_coh,coherence,beta,pair,0.0,0,0.0
+O2-Fz_beta_coh,coherence,beta,pair,0.0,0,0.0
+O2-Cz_beta_coh,coherence,beta,pair,0.00018222812407960495,4,0.0
+O2-Pz_beta_coh,coherence,beta,pair,0.0009662322020934274,3,0.0
+F7-F8_beta_coh,coherence,beta,pair,0.0,0,0.0
+F7-T3_beta_coh,coherence,beta,pair,0.0,0,0.0
+F7-T4_beta_coh,coherence,beta,pair,0.0,0,0.0
+F7-T5_beta_coh,coherence,beta,pair,0.0,0,0.0
+F7-T6_beta_coh,coherence,beta,pair,0.0,0,0.0
+F7-Fz_beta_coh,coherence,beta,pair,0.0,0,0.0
+F7-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+F7-Pz_beta_coh,coherence,beta,pair,0.0,1,0.0
+F8-T3_beta_coh,coherence,beta,pair,0.00019646261353045702,1,0.0
+F8-T4_beta_coh,coherence,beta,pair,0.0,0,0.0
+F8-T5_beta_coh,coherence,beta,pair,0.0,0,0.0
+F8-T6_beta_coh,coherence,beta,pair,0.0,0,0.0
+F8-Fz_beta_coh,coherence,beta,pair,0.0,2,0.0
+F8-Cz_beta_coh,coherence,beta,pair,0.00011605845065787435,1,0.0
+F8-Pz_beta_coh,coherence,beta,pair,0.0,0,0.0
+T3-T4_beta_coh,coherence,beta,pair,0.0,0,0.0
+T3-T5_beta_coh,coherence,beta,pair,0.0,0,0.0
+T3-T6_beta_coh,coherence,beta,pair,0.0,0,0.0
+T3-Fz_beta_coh,coherence,beta,pair,0.0,0,0.0
+T3-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+T3-Pz_beta_coh,coherence,beta,pair,0.0,0,0.0
+T4-T5_beta_coh,coherence,beta,pair,0.0,0,0.0
+T4-T6_beta_coh,coherence,beta,pair,0.0,0,0.0
+T4-Fz_beta_coh,coherence,beta,pair,0.0,1,0.0
+T4-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+T4-Pz_beta_coh,coherence,beta,pair,0.0,0,0.0
+T5-T6_beta_coh,coherence,beta,pair,0.0,0,0.0
+T5-Fz_beta_coh,coherence,beta,pair,0.0,0,0.0
+T5-Cz_beta_coh,coherence,beta,pair,0.002923019230365753,4,0.0
+T5-Pz_beta_coh,coherence,beta,pair,0.0,0,0.0
+T6-Fz_beta_coh,coherence,beta,pair,0.0,0,0.0
+T6-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+T6-Pz_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fz-Cz_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fz-Pz_beta_coh,coherence,beta,pair,0.0,0,0.0
+Cz-Pz_beta_coh,coherence,beta,pair,0.0,0,0.0
+Fp1-Fp2_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-F3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-F4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-C3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-C4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-P3_gamma_coh,coherence,gamma,pair,0.00014702843812604746,1,0.0
+Fp1-P4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-O1_gamma_coh,coherence,gamma,pair,0.0,1,0.0
+Fp1-O2_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-F7_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-F8_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-T3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-F3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-F4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-C3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-C4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-P3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-P4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-O1_gamma_coh,coherence,gamma,pair,0.0,1,0.0
+Fp2-O2_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-F7_gamma_coh,coherence,gamma,pair,2.536367780218522e-05,1,0.0
+Fp2-F8_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-T3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp2-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-F4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-C3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-C4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-P3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-P4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-O1_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-O2_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-F7_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-F8_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-T3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F3-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-C3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-C4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-P3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-P4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-O1_gamma_coh,coherence,gamma,pair,1.4668697986053303e-05,1,0.0
+F4-O2_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-F7_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-F8_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-T3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F4-Pz_gamma_coh,coherence,gamma,pair,0.0,1,0.0
+C3-C4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C3-P3_gamma_coh,coherence,gamma,pair,0.0,1,0.0
+C3-P4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C3-O1_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C3-O2_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C3-F7_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C3-F8_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C3-T3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C3-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C3-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C3-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C3-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C3-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C3-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C4-P3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C4-P4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C4-O1_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C4-O2_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C4-F7_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C4-F8_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C4-T3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C4-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C4-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C4-T6_gamma_coh,coherence,gamma,pair,0.00041957424643139046,1,0.0
+C4-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C4-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+C4-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P3-P4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P3-O1_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P3-O2_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P3-F7_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P3-F8_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P3-T3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P3-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P3-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P3-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P3-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P3-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P3-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P4-O1_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P4-O2_gamma_coh,coherence,gamma,pair,0.00014386550174094737,2,0.0
+P4-F7_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P4-F8_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P4-T3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P4-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P4-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P4-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P4-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P4-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+P4-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O1-O2_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O1-F7_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O1-F8_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O1-T3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O1-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O1-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O1-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O1-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O1-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O1-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O2-F7_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O2-F8_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O2-T3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O2-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O2-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O2-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O2-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O2-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+O2-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F7-F8_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F7-T3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F7-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F7-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F7-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F7-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F7-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F7-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F8-T3_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F8-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F8-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F8-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F8-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F8-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+F8-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T3-T4_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T3-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T3-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T3-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T3-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T3-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T4-T5_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T4-T6_gamma_coh,coherence,gamma,pair,0.0003619221970438957,1,0.0
+T4-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T4-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T4-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T5-T6_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T5-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T5-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T5-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T6-Fz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T6-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+T6-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fz-Cz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fz-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Cz-Pz_gamma_coh,coherence,gamma,pair,0.0,0,0.0
+Fp1-Fp2_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-F3_delta1_scoh,sub-band coherence,delta1,pair,0.0,1,0.0
+Fp1-F4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-C3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-C4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-P3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-P4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-O1_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-O2_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-F7_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-F8_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-T3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-F3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-F4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-C3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-C4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-P3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-P4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-O1_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-O2_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-F7_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-F8_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-T3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,1,0.0
+Fp2-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp2-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-F4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-C3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-C4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-P3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-P4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-O1_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-O2_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-F7_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-F8_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-T3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,1,0.0
+F3-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F3-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-C3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-C4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-P3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-P4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-O1_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-O2_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-F7_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-F8_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-T3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F4-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-C4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-P3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-P4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-O1_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-O2_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-F7_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-F8_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-T3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C3-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,1,0.0
+C3-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-P3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-P4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-O1_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-O2_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-F7_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-F8_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-T3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+C4-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P3-P4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P3-O1_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P3-O2_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P3-F7_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P3-F8_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P3-T3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P3-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P3-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P3-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P3-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P3-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P3-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P4-O1_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P4-O2_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P4-F7_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P4-F8_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P4-T3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P4-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P4-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P4-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P4-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P4-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+P4-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O1-O2_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O1-F7_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O1-F8_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O1-T3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O1-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O1-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O1-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O1-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O1-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O1-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O2-F7_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O2-F8_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O2-T3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O2-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O2-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O2-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O2-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O2-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+O2-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,1,0.0
+F7-F8_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F7-T3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F7-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F7-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F7-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F7-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F7-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F7-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F8-T3_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F8-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F8-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F8-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F8-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F8-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+F8-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T3-T4_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T3-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T3-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T3-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T3-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T3-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T4-T5_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T4-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T4-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T4-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T4-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T5-T6_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T5-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T5-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T5-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T6-Fz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T6-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+T6-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fz-Cz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fz-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Cz-Pz_delta1_scoh,sub-band coherence,delta1,pair,0.0,0,0.0
+Fp1-Fp2_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-F3_delta2_scoh,sub-band coherence,delta2,pair,0.0007589626329718158,3,0.0022874469868838787
+Fp1-F4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-C3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-C4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-P3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-P4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-O1_delta2_scoh,sub-band coherence,delta2,pair,4.839734174311161e-05,1,0.0
+Fp1-O2_delta2_scoh,sub-band coherence,delta2,pair,0.0006841296174873909,1,0.0
+Fp1-F7_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-F8_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-T3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0001432443871938934,4,0.0
+Fp1-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.00010313715514106055,2,0.0
+Fp1-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-F3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-F4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-C3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-C4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-P3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-P4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-O1_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-O2_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-F7_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-F8_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-T3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.004250214318744838,4,0.004761849530041218
+Fp2-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp2-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F3-F4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F3-C3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F3-C4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F3-P3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F3-P4_delta2_scoh,sub-band coherence,delta2,pair,0.0,3,0.0
+F3-O1_delta2_scoh,sub-band coherence,delta2,pair,0.00021245749667286873,1,0.0
+F3-O2_delta2_scoh,sub-band coherence,delta2,pair,0.00027441074295590323,1,0.0
+F3-F7_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F3-F8_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F3-T3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F3-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,3,0.0
+F3-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F3-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,3,0.0
+F3-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0002691000699996948,1,0.0
+F3-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F3-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,1,0.0
+F4-C3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-C4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-P3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-P4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-O1_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-O2_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-F7_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-F8_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-T3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0,2,0.0
+F4-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F4-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-C4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-P3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-P4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-O1_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-O2_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-F7_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-F8_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-T3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C3-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,1,0.0
+C3-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C4-P3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C4-P4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C4-O1_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C4-O2_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C4-F7_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C4-F8_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C4-T3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C4-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C4-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C4-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,1,0.0
+C4-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C4-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+C4-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P3-P4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P3-O1_delta2_scoh,sub-band coherence,delta2,pair,0.0,1,0.0
+P3-O2_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P3-F7_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P3-F8_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P3-T3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P3-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P3-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P3-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P3-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0,1,0.0
+P3-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P3-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P4-O1_delta2_scoh,sub-band coherence,delta2,pair,0.0009961235336959362,1,0.0
+P4-O2_delta2_scoh,sub-band coherence,delta2,pair,3.6206205550115556e-05,4,0.0
+P4-F7_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P4-F8_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P4-T3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P4-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P4-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P4-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,4,0.0
+P4-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0,3,0.0
+P4-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+P4-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O1-O2_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O1-F7_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O1-F8_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O1-T3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O1-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O1-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O1-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O1-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O1-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O1-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,2,0.0
+O2-F7_delta2_scoh,sub-band coherence,delta2,pair,0.0,2,0.0
+O2-F8_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O2-T3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O2-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O2-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O2-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O2-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O2-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+O2-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,4,0.0
+F7-F8_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F7-T3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F7-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F7-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F7-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,3,0.0
+F7-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F7-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F7-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F8-T3_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F8-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F8-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F8-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F8-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F8-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+F8-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T3-T4_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T3-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T3-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T3-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T3-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T3-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T4-T5_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T4-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T4-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T4-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T4-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T5-T6_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T5-Fz_delta2_scoh,sub-band coherence,delta2,pair,5.682909492558489e-05,4,0.0
+T5-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T5-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T6-Fz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T6-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+T6-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,4,0.0
+Fz-Cz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fz-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Cz-Pz_delta2_scoh,sub-band coherence,delta2,pair,0.0,0,0.0
+Fp1-Fp2_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp1-F3_theta1_scoh,sub-band coherence,theta1,pair,0.0013428772799670696,3,0.0013089542044326663
+Fp1-F4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp1-C3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp1-C4_theta1_scoh,sub-band coherence,theta1,pair,0.0,2,0.0
+Fp1-P3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp1-P4_theta1_scoh,sub-band coherence,theta1,pair,3.460270333259056e-05,2,0.0
+Fp1-O1_theta1_scoh,sub-band coherence,theta1,pair,0.00046175241004675627,3,0.0
+Fp1-O2_theta1_scoh,sub-band coherence,theta1,pair,1.9489654126421858e-05,3,0.0
+Fp1-F7_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp1-F8_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp1-T3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp1-T4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp1-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp1-T6_theta1_scoh,sub-band coherence,theta1,pair,0.003981561943267782,5,0.005345798563212156
+Fp1-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.0009169338348632058,4,0.0017995447851717472
+Fp1-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp1-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+Fp2-F3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-F4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-C3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-C4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-P3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-P4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-O1_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+Fp2-O2_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-F7_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-F8_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-T3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-T4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+Fp2-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.002641315145107607,4,0.0038762958720326424
+Fp2-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp2-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F3-F4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F3-C3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F3-C4_theta1_scoh,sub-band coherence,theta1,pair,0.0,4,0.0
+F3-P3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F3-P4_theta1_scoh,sub-band coherence,theta1,pair,0.0,4,0.0
+F3-O1_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F3-O2_theta1_scoh,sub-band coherence,theta1,pair,0.00038779136472536874,5,0.0
+F3-F7_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F3-F8_theta1_scoh,sub-band coherence,theta1,pair,0.0003902659130593141,1,0.0
+F3-T3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F3-T4_theta1_scoh,sub-band coherence,theta1,pair,0.0005589965027562963,5,0.0006939797895029187
+F3-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F3-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0008780056765923897,5,0.0
+F3-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.0003397709224373102,1,0.0
+F3-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F3-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+F4-C3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F4-C4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F4-P3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F4-P4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F4-O1_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F4-O2_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F4-F7_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F4-F8_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F4-T3_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+F4-T4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F4-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,2,0.0
+F4-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F4-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F4-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F4-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C3-C4_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+C3-P3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C3-P4_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+C3-O1_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C3-O2_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C3-F7_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+C3-F8_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C3-T3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C3-T4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C3-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+C3-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C3-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C3-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C3-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C4-P3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C4-P4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C4-O1_theta1_scoh,sub-band coherence,theta1,pair,0.0,4,0.0
+C4-O2_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C4-F7_theta1_scoh,sub-band coherence,theta1,pair,0.0,4,0.0
+C4-F8_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+C4-T3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C4-T4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C4-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C4-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0,4,0.0
+C4-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C4-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+C4-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,2,0.0
+P3-P4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P3-O1_theta1_scoh,sub-band coherence,theta1,pair,0.0009589866385795176,3,0.0012211314169690013
+P3-O2_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P3-F7_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P3-F8_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P3-T3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P3-T4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P3-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,2,0.0
+P3-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P3-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.00012596877058967948,3,0.0
+P3-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P3-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P4-O1_theta1_scoh,sub-band coherence,theta1,pair,0.0,3,0.0
+P4-O2_theta1_scoh,sub-band coherence,theta1,pair,0.0006698238818595806,5,0.0
+P4-F7_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P4-F8_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P4-T3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P4-T4_theta1_scoh,sub-band coherence,theta1,pair,1.990064265555702e-05,5,0.0
+P4-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P4-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0004630608600564301,5,0.0
+P4-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.0002359074424020946,5,0.0
+P4-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+P4-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+O1-O2_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+O1-F7_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+O1-F8_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+O1-T3_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+O1-T4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+O1-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+O1-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+O1-Fz_theta1_scoh,sub-band coherence,theta1,pair,8.75199621077627e-05,3,0.0
+O1-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+O1-Pz_theta1_scoh,sub-band coherence,theta1,pair,4.088398418389261e-05,4,0.0
+O2-F7_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+O2-F8_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+O2-T3_theta1_scoh,sub-band coherence,theta1,pair,0.0,2,0.0
+O2-T4_theta1_scoh,sub-band coherence,theta1,pair,0.00018102504933873811,4,0.0
+O2-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+O2-T6_theta1_scoh,sub-band coherence,theta1,pair,7.409189614312102e-05,3,0.0
+O2-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.0,3,0.0
+O2-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+O2-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0014447574164175119,5,0.0
+F7-F8_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F7-T3_theta1_scoh,sub-band coherence,theta1,pair,2.118547126883641e-05,1,0.0
+F7-T4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F7-T5_theta1_scoh,sub-band coherence,theta1,pair,0.00010186616176118453,1,0.0
+F7-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+F7-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F7-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F7-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F8-T3_theta1_scoh,sub-band coherence,theta1,pair,0.00015417139123504361,1,0.0
+F8-T4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F8-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F8-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F8-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+F8-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+F8-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+T3-T4_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+T3-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+T3-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+T3-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+T3-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+T3-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+T4-T5_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+T4-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+T4-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+T4-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+T4-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+T5-T6_theta1_scoh,sub-band coherence,theta1,pair,0.0,3,0.0
+T5-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.00013293581044611832,3,0.0
+T5-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+T5-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,1,0.0
+T6-Fz_theta1_scoh,sub-band coherence,theta1,pair,0.0,3,0.0
+T6-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+T6-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0007132580503821373,5,0.0
+Fz-Cz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fz-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.000681466811026136,3,0.0
+Cz-Pz_theta1_scoh,sub-band coherence,theta1,pair,0.0,0,0.0
+Fp1-Fp2_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-F3_theta2_scoh,sub-band coherence,theta2,pair,0.0021478373867770038,1,0.0
+Fp1-F4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-C3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-C4_theta2_scoh,sub-band coherence,theta2,pair,4.1893363231793046e-05,2,0.0
+Fp1-P3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-P4_theta2_scoh,sub-band coherence,theta2,pair,4.2769325470241405e-05,2,0.0
+Fp1-O1_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-O2_theta2_scoh,sub-band coherence,theta2,pair,3.760028387963151e-05,1,0.0
+Fp1-F7_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-F8_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-T3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-T4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-T5_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0010245939095815022,4,0.0
+Fp1-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,1,0.0
+Fp2-F3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-F4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-C3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-C4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-P3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-P4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-O1_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-O2_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-F7_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-F8_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-T3_theta2_scoh,sub-band coherence,theta2,pair,0.0,1,0.0
+Fp2-T4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-T5_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp2-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F3-F4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F3-C3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F3-C4_theta2_scoh,sub-band coherence,theta2,pair,2.478447762162735e-05,4,0.0
+F3-P3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F3-P4_theta2_scoh,sub-band coherence,theta2,pair,0.0,3,0.0
+F3-O1_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F3-O2_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F3-F7_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F3-F8_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F3-T3_theta2_scoh,sub-band coherence,theta2,pair,0.0,3,0.0
+F3-T4_theta2_scoh,sub-band coherence,theta2,pair,0.000975501878807942,4,0.0019637050572782755
+F3-T5_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F3-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0007503299663464228,1,0.0
+F3-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F3-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F3-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-C3_theta2_scoh,sub-band coherence,theta2,pair,0.0,4,0.0
+F4-C4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-P3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-P4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-O1_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-O2_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-F7_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-F8_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-T3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-T4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-T5_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F4-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C3-C4_theta2_scoh,sub-band coherence,theta2,pair,0.00011896746582351625,3,0.0
+C3-P3_theta2_scoh,sub-band coherence,theta2,pair,0.00011036371385368209,1,0.0
+C3-P4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C3-O1_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C3-O2_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C3-F7_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C3-F8_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C3-T3_theta2_scoh,sub-band coherence,theta2,pair,0.0,3,0.0
+C3-T4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C3-T5_theta2_scoh,sub-band coherence,theta2,pair,0.00018726502700398365,4,0.0
+C3-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C3-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C3-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0002395178695830206,1,0.0
+C3-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C4-P3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C4-P4_theta2_scoh,sub-band coherence,theta2,pair,0.000682487307737271,1,0.0
+C4-O1_theta2_scoh,sub-band coherence,theta2,pair,0.00030777035135542974,4,0.0006630621501244605
+C4-O2_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C4-F7_theta2_scoh,sub-band coherence,theta2,pair,0.0,4,0.0
+C4-F8_theta2_scoh,sub-band coherence,theta2,pair,6.832353149851163e-05,1,0.0
+C4-T3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C4-T4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C4-T5_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C4-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0,4,0.0
+C4-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C4-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+C4-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P3-P4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P3-O1_theta2_scoh,sub-band coherence,theta2,pair,0.0,3,0.0
+P3-O2_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P3-F7_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P3-F8_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P3-T3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P3-T4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P3-T5_theta2_scoh,sub-band coherence,theta2,pair,0.00039946082203338545,2,0.0
+P3-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P3-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P3-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P3-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P4-O1_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P4-O2_theta2_scoh,sub-band coherence,theta2,pair,0.0022062238228196898,5,0.0
+P4-F7_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P4-F8_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P4-T3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P4-T4_theta2_scoh,sub-band coherence,theta2,pair,0.0004920090674810732,5,0.0017912507755681872
+P4-T5_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P4-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0030904056232733033,5,0.004172696731984615
+P4-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,1,0.0
+P4-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+P4-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O1-O2_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O1-F7_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O1-F8_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O1-T3_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O1-T4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O1-T5_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O1-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O1-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O1-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,1,0.0
+O1-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.00015823710903835794,3,0.0009494226542301476
+O2-F7_theta2_scoh,sub-band coherence,theta2,pair,0.00017794390441849828,1,0.0
+O2-F8_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O2-T3_theta2_scoh,sub-band coherence,theta2,pair,4.074489879712928e-06,4,0.0
+O2-T4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O2-T5_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O2-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O2-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+O2-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,1,0.0
+O2-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.001644899040305366,4,0.0
+F7-F8_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F7-T3_theta2_scoh,sub-band coherence,theta2,pair,0.0,4,0.0
+F7-T4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F7-T5_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F7-T6_theta2_scoh,sub-band coherence,theta2,pair,0.00021209220479552945,1,0.0
+F7-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F7-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.00048342428635805845,1,0.0
+F7-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F8-T3_theta2_scoh,sub-band coherence,theta2,pair,0.0,1,0.0
+F8-T4_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F8-T5_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F8-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F8-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F8-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+F8-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T3-T4_theta2_scoh,sub-band coherence,theta2,pair,0.00047318129024157923,2,0.0
+T3-T5_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T3-T6_theta2_scoh,sub-band coherence,theta2,pair,0.000693695061878922,4,0.0001651851343922317
+T3-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T3-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T3-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T4-T5_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T4-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0,1,0.0
+T4-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T4-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T4-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T5-T6_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T5-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T5-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T5-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T6-Fz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T6-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+T6-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0003431833271558086,4,0.0
+Fz-Cz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fz-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Cz-Pz_theta2_scoh,sub-band coherence,theta2,pair,0.0,0,0.0
+Fp1-Fp2_alpha1_scoh,sub-band coherence,alpha1,pair,0.002724043132426838,5,0.0044761416502296925
+Fp1-F3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0001753281297472616,3,0.0
+Fp1-F4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0012944465464291473,6,0.0
+Fp1-C3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+Fp1-C4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fp1-P3_alpha1_scoh,sub-band coherence,alpha1,pair,8.255148228878777e-05,4,0.0
+Fp1-P4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fp1-O1_alpha1_scoh,sub-band coherence,alpha1,pair,4.025160160381347e-05,3,0.0
+Fp1-O2_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fp1-F7_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+Fp1-F8_alpha1_scoh,sub-band coherence,alpha1,pair,0.0002544128389369386,5,0.0
+Fp1-T3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fp1-T4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0008104834705591202,3,0.0027670871932059526
+Fp1-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.00013844138690425703,4,0.00030929033528082073
+Fp1-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fp1-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+Fp1-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0005487130705053763,4,8.533270010957494e-05
+Fp1-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fp2-F3_alpha1_scoh,sub-band coherence,alpha1,pair,0.000659360783174634,4,0.0
+Fp2-F4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0017847082732866208,4,0.004889656789600849
+Fp2-C3_alpha1_scoh,sub-band coherence,alpha1,pair,4.253459822696944e-05,2,0.0
+Fp2-C4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fp2-P3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fp2-P4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fp2-O1_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,1,0.0
+Fp2-O2_alpha1_scoh,sub-band coherence,alpha1,pair,9.278864793789883e-05,3,0.0
+Fp2-F7_alpha1_scoh,sub-band coherence,alpha1,pair,0.0010029113133593153,5,0.0
+Fp2-F8_alpha1_scoh,sub-band coherence,alpha1,pair,0.0003925140044884756,5,0.0
+Fp2-T3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fp2-T4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0006221011450785833,4,0.0013814223930239677
+Fp2-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.00011417049487742285,1,0.0
+Fp2-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fp2-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+Fp2-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+Fp2-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F3-F4_alpha1_scoh,sub-band coherence,alpha1,pair,2.145485389822473e-05,6,0.0
+F3-C3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F3-C4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F3-P3_alpha1_scoh,sub-band coherence,alpha1,pair,0.00022351645748130977,4,0.0006752419867552817
+F3-P4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F3-O1_alpha1_scoh,sub-band coherence,alpha1,pair,6.762957976510127e-05,4,0.0
+F3-O2_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+F3-F7_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+F3-F8_alpha1_scoh,sub-band coherence,alpha1,pair,0.0007010046004628142,6,0.0
+F3-T3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F3-T4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F3-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.00010938231328812738,4,0.0006562938797287643
+F3-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F3-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.000389699824154377,5,0.0
+F3-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,5,0.0
+F3-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F4-C3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F4-C4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F4-P3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F4-P4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F4-O1_alpha1_scoh,sub-band coherence,alpha1,pair,0.00012812546143929163,5,0.0
+F4-O2_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,5,0.0
+F4-F7_alpha1_scoh,sub-band coherence,alpha1,pair,0.00044151767284953775,6,0.0
+F4-F8_alpha1_scoh,sub-band coherence,alpha1,pair,0.0023689821052054563,5,0.0
+F4-T3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F4-T4_alpha1_scoh,sub-band coherence,alpha1,pair,2.822263437944154e-05,4,0.0
+F4-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.0005616285149396086,4,0.0
+F4-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,1,0.0
+F4-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.00022170974019293985,5,0.0
+F4-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+F4-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,6.576498950986813e-05,1,0.0
+C3-C4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C3-P3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C3-P4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C3-O1_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+C3-O2_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+C3-F7_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C3-F8_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C3-T3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C3-T4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C3-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C3-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C3-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+C3-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,3,0.0
+C3-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,3,0.0
+C4-P3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C4-P4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C4-O1_alpha1_scoh,sub-band coherence,alpha1,pair,7.527106451258685e-05,5,0.0
+C4-O2_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,3,0.0
+C4-F7_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C4-F8_alpha1_scoh,sub-band coherence,alpha1,pair,1.3307921714537466e-05,2,7.98475302872248e-05
+C4-T3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C4-T4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C4-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.00045638383987049264,3,0.0
+C4-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+C4-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,3,0.0
+C4-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0004899951163679361,3,0.0
+C4-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P3-P4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P3-O1_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P3-O2_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P3-F7_alpha1_scoh,sub-band coherence,alpha1,pair,4.613634276514252e-05,4,0.0
+P3-F8_alpha1_scoh,sub-band coherence,alpha1,pair,0.0030967892137899375,5,0.0035035540349781513
+P3-T3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P3-T4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0002476489753462374,5,0.0
+P3-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P3-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P3-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,3,0.0
+P3-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P3-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P4-O1_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P4-O2_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P4-F7_alpha1_scoh,sub-band coherence,alpha1,pair,0.0007653758996942391,4,0.0002872906916309148
+P4-F8_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+P4-T3_alpha1_scoh,sub-band coherence,alpha1,pair,5.1687510373691716e-05,1,0.0
+P4-T4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P4-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P4-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.00024541380116716027,2,0.0
+P4-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P4-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+P4-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+O1-O2_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+O1-F7_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+O1-F8_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+O1-T3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+O1-T4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0005596753374751037,4,0.0
+O1-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+O1-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+O1-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.00022078491747379303,5,0.0
+O1-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.000761778040517432,5,0.000857383303809911
+O1-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+O2-F7_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,3,0.0
+O2-F8_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+O2-T3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+O2-T4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+O2-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,2,0.0
+O2-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+O2-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.00029815642240767676,4,0.0
+O2-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,5,0.0
+O2-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F7-F8_alpha1_scoh,sub-band coherence,alpha1,pair,0.00014416365593206137,4,0.000432574626756832
+F7-T3_alpha1_scoh,sub-band coherence,alpha1,pair,0.00016086625206905106,1,0.0
+F7-T4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F7-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+F7-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.00016096562709814558,4,0.0
+F7-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,5,0.0
+F7-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F7-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F8-T3_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F8-T4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F8-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.0018669147345159824,5,0.0
+F8-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,3,0.0
+F8-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.000186653109267354,5,0.0
+F8-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+F8-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,1,0.0
+T3-T4_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+T3-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+T3-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+T3-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+T3-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+T3-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+T4-T5_alpha1_scoh,sub-band coherence,alpha1,pair,0.000512909609824419,2,0.0
+T4-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+T4-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+T4-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+T4-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0005366947152651846,5,0.0
+T5-T6_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+T5-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0009768107580991152,4,0.00014518255193252116
+T5-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.00036762609670404345,5,0.00013015870354138315
+T5-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+T6-Fz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,1,0.0
+T6-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,4,0.0
+T6-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fz-Cz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fz-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Cz-Pz_alpha1_scoh,sub-band coherence,alpha1,pair,0.0,0,0.0
+Fp1-Fp2_alpha2_scoh,sub-band coherence,alpha2,pair,0.0007766848041986426,5,0.0
+Fp1-F3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+Fp1-F4_alpha2_scoh,sub-band coherence,alpha2,pair,0.012077284753710652,6,0.0
+Fp1-C3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp1-C4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp1-P3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+Fp1-P4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp1-O1_alpha2_scoh,sub-band coherence,alpha2,pair,9.08025382765724e-06,2,0.0
+Fp1-O2_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+Fp1-F7_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,3,0.0
+Fp1-F8_alpha2_scoh,sub-band coherence,alpha2,pair,0.0009221559400126959,4,0.0006530407699756324
+Fp1-T3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp1-T4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,2,0.0
+Fp1-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.00013785596820525825,1,0.0
+Fp1-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp1-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0004293839738238603,3,0.0008379078353755176
+Fp1-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp1-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0031751192485292754,1,0.0
+Fp2-F3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,4,0.0
+Fp2-F4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0007737851653170461,3,0.000335902877850458
+Fp2-C3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp2-C4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp2-P3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+Fp2-P4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp2-O1_alpha2_scoh,sub-band coherence,alpha2,pair,0.00019880690767119327,1,0.0
+Fp2-O2_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+Fp2-F7_alpha2_scoh,sub-band coherence,alpha2,pair,8.502843168874581e-05,4,0.0
+Fp2-F8_alpha2_scoh,sub-band coherence,alpha2,pair,0.0005217297584749758,4,0.0
+Fp2-T3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp2-T4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0003866403130814433,3,0.0
+Fp2-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp2-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp2-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp2-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp2-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,5.582697728338341e-05,2,0.00033496186370030046
+F3-F4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0027379105401147776,6,0.0021244464442133904
+F3-C3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F3-C4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F3-P3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0007640175754204392,2,0.0005737652536481619
+F3-P4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F3-O1_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,3,0.0
+F3-O2_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+F3-F7_alpha2_scoh,sub-band coherence,alpha2,pair,0.0001493868257966824,4,0.0
+F3-F8_alpha2_scoh,sub-band coherence,alpha2,pair,9.389215847477317e-05,5,0.0
+F3-T3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F3-T4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F3-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+F3-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F3-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,4,0.0
+F3-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,2,0.0
+F3-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F4-C3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F4-C4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F4-P3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,4,0.0
+F4-P4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+F4-O1_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,4,0.0
+F4-O2_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,4,0.0
+F4-F7_alpha2_scoh,sub-band coherence,alpha2,pair,0.00021669705165550113,5,0.0
+F4-F8_alpha2_scoh,sub-band coherence,alpha2,pair,0.006823260880385836,4,0.006566991098225117
+F4-T3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F4-T4_alpha2_scoh,sub-band coherence,alpha2,pair,0.000389658787753433,5,0.00034957670141011477
+F4-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0003741548862308264,2,0.0022449293173849583
+F4-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F4-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,4,0.0
+F4-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,2,0.0
+F4-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,3,0.0
+C3-C4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C3-P3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C3-P4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C3-O1_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C3-O2_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C3-F7_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C3-F8_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C3-T3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C3-T4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C3-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C3-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,2,0.0
+C3-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C3-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C3-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C4-P3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,3,0.0
+C4-P4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C4-O1_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,5,0.0
+C4-O2_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C4-F7_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C4-F8_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C4-T3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C4-T4_alpha2_scoh,sub-band coherence,alpha2,pair,0.00045092846266925335,2,0.0012911870144307613
+C4-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,4,0.0
+C4-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C4-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+C4-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+C4-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P3-P4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P3-O1_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P3-O2_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P3-F7_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,2,0.0
+P3-F8_alpha2_scoh,sub-band coherence,alpha2,pair,0.000564097116390864,5,0.0
+P3-T3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P3-T4_alpha2_scoh,sub-band coherence,alpha2,pair,2.7178265251374494e-05,6,0.0
+P3-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P3-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P3-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+P3-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P3-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P4-O1_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P4-O2_alpha2_scoh,sub-band coherence,alpha2,pair,0.001419223650979499,2,0.0
+P4-F7_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,2,0.0
+P4-F8_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P4-T3_alpha2_scoh,sub-band coherence,alpha2,pair,0.00011368135892553255,4,0.0005829299334436655
+P4-T4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P4-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P4-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P4-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P4-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+P4-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+O1-O2_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+O1-F7_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,3,0.0
+O1-F8_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,3,0.0
+O1-T3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+O1-T4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,4,0.0
+O1-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+O1-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+O1-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,3,0.0
+O1-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,3,0.0
+O1-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+O2-F7_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,2,0.0
+O2-F8_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,3,0.0
+O2-T3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+O2-T4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+O2-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+O2-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+O2-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+O2-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,2,0.0
+O2-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F7-F8_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F7-T3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F7-T4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F7-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F7-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,3,0.0
+F7-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.00036858435487374663,6,0.0
+F7-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F7-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+F8-T3_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F8-T4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F8-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0013350539132564638,5,0.0016311355866491795
+F8-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F8-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.006115238740070102,6,0.0
+F8-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+F8-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,2,0.0
+T3-T4_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+T3-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+T3-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,2,0.0
+T3-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+T3-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+T3-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+T4-T5_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,5,0.0
+T4-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+T4-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+T4-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+T4-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.00015898878336884081,5,0.0
+T5-T6_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+T5-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+T5-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,3,0.0
+T5-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+T6-Fz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+T6-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,1,0.0
+T6-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fz-Cz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fz-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Cz-Pz_alpha2_scoh,sub-band coherence,alpha2,pair,0.0,0,0.0
+Fp1-Fp2_beta1_scoh,sub-band coherence,beta1,pair,0.00084294890499829,4,0.0016481811180710793
+Fp1-F3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp1-F4_beta1_scoh,sub-band coherence,beta1,pair,6.528437370434403e-05,4,0.0
+Fp1-C3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp1-C4_beta1_scoh,sub-band coherence,beta1,pair,0.001214649926017349,3,0.0
+Fp1-P3_beta1_scoh,sub-band coherence,beta1,pair,0.0,1,0.0
+Fp1-P4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp1-O1_beta1_scoh,sub-band coherence,beta1,pair,0.0,1,0.0
+Fp1-O2_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp1-F7_beta1_scoh,sub-band coherence,beta1,pair,0.00013364870877315602,1,0.0
+Fp1-F8_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp1-T3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp1-T4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp1-T5_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp1-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp1-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp1-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp1-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp2-F3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp2-F4_beta1_scoh,sub-band coherence,beta1,pair,0.0008882113615982234,2,0.0
+Fp2-C3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp2-C4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp2-P3_beta1_scoh,sub-band coherence,beta1,pair,0.0005533380899578333,1,0.0
+Fp2-P4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp2-O1_beta1_scoh,sub-band coherence,beta1,pair,4.892357780287663e-05,1,0.0
+Fp2-O2_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp2-F7_beta1_scoh,sub-band coherence,beta1,pair,0.0006004313133113707,4,0.0005656421999447048
+Fp2-F8_beta1_scoh,sub-band coherence,beta1,pair,0.0003497972890424232,3,0.0005628007929772139
+Fp2-T3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp2-T4_beta1_scoh,sub-band coherence,beta1,pair,0.0,1,0.0
+Fp2-T5_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp2-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp2-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp2-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp2-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0001515244560626646,1,0.0
+F3-F4_beta1_scoh,sub-band coherence,beta1,pair,0.0,4,0.0
+F3-C3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F3-C4_beta1_scoh,sub-band coherence,beta1,pair,0.0,2,0.0
+F3-P3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F3-P4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F3-O1_beta1_scoh,sub-band coherence,beta1,pair,0.0,1,0.0
+F3-O2_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F3-F7_beta1_scoh,sub-band coherence,beta1,pair,0.0005899280464897553,1,0.0
+F3-F8_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F3-T3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F3-T4_beta1_scoh,sub-band coherence,beta1,pair,0.0,1,0.0
+F3-T5_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F3-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,1,0.0
+F3-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.00122863498593991,4,0.0015382369747385383
+F3-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F3-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F4-C3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F4-C4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F4-P3_beta1_scoh,sub-band coherence,beta1,pair,0.00041216492536477745,4,0.0
+F4-P4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F4-O1_beta1_scoh,sub-band coherence,beta1,pair,0.0,3,0.0
+F4-O2_beta1_scoh,sub-band coherence,beta1,pair,0.0,2,0.0
+F4-F7_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F4-F8_beta1_scoh,sub-band coherence,beta1,pair,8.024452836252749e-05,1,0.0
+F4-T3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F4-T4_beta1_scoh,sub-band coherence,beta1,pair,0.0,1,0.0
+F4-T5_beta1_scoh,sub-band coherence,beta1,pair,0.0,4,0.0
+F4-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F4-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,4,0.0
+F4-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F4-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0032494207844138145,2,0.0
+C3-C4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C3-P3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C3-P4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C3-O1_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C3-O2_beta1_scoh,sub-band coherence,beta1,pair,0.0,1,0.0
+C3-F7_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C3-F8_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C3-T3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C3-T4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C3-T5_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C3-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,3,0.0
+C3-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C3-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C3-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C4-P3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C4-P4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C4-O1_beta1_scoh,sub-band coherence,beta1,pair,0.0008140282200959822,5,0.0
+C4-O2_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C4-F7_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C4-F8_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C4-T3_beta1_scoh,sub-band coherence,beta1,pair,1.934968410447861e-05,1,0.0
+C4-T4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C4-T5_beta1_scoh,sub-band coherence,beta1,pair,1.81432296813e-05,4,0.0
+C4-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C4-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+C4-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,3,0.0
+C4-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P3-P4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P3-O1_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P3-O2_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P3-F7_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P3-F8_beta1_scoh,sub-band coherence,beta1,pair,0.0003031415702328862,4,0.0
+P3-T3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P3-T4_beta1_scoh,sub-band coherence,beta1,pair,0.00048035212482015294,4,0.0
+P3-T5_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P3-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P3-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P3-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P3-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P4-O1_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P4-O2_beta1_scoh,sub-band coherence,beta1,pair,0.0050892177581166225,5,0.006510771811008453
+P4-F7_beta1_scoh,sub-band coherence,beta1,pair,0.0015307639647896092,3,0.00168052245862782
+P4-F8_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P4-T3_beta1_scoh,sub-band coherence,beta1,pair,0.0,4,0.0
+P4-T4_beta1_scoh,sub-band coherence,beta1,pair,0.0006720619276165962,3,0.004032371565699577
+P4-T5_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P4-T6_beta1_scoh,sub-band coherence,beta1,pair,0.00038218974562672275,4,0.0005234868731349707
+P4-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P4-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+P4-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O1-O2_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O1-F7_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O1-F8_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O1-T3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O1-T4_beta1_scoh,sub-band coherence,beta1,pair,0.0,1,0.0
+O1-T5_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O1-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O1-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,1,0.0
+O1-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,4,0.0
+O1-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0,2,0.0
+O2-F7_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O2-F8_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O2-T3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O2-T4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O2-T5_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O2-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O2-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+O2-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,4,0.0
+O2-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0008356098163252076,4,0.0
+F7-F8_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F7-T3_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F7-T4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F7-T5_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F7-T6_beta1_scoh,sub-band coherence,beta1,pair,0.00037224745998779934,1,0.0
+F7-Fz_beta1_scoh,sub-band coherence,beta1,pair,6.280181696638465e-05,4,0.0
+F7-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F7-Pz_beta1_scoh,sub-band coherence,beta1,pair,4.9989382508404866e-05,2,0.0
+F8-T3_beta1_scoh,sub-band coherence,beta1,pair,0.0007485846387377629,3,0.0014683437766507268
+F8-T4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F8-T5_beta1_scoh,sub-band coherence,beta1,pair,0.00022998839267529547,3,0.000435228634160012
+F8-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F8-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.00015545496717095375,3,0.0
+F8-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+F8-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T3-T4_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T3-T5_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T3-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T3-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T3-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T3-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T4-T5_beta1_scoh,sub-band coherence,beta1,pair,0.00011357726179994643,1,0.0
+T4-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T4-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,1,0.0
+T4-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T4-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.00021290519604614624,4,0.0
+T5-T6_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T5-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T5-Cz_beta1_scoh,sub-band coherence,beta1,pair,2.1323729015421122e-05,4,0.0
+T5-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0,1,0.0
+T6-Fz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T6-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+T6-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0005935703520663083,4,0.0009437722037546337
+Fz-Cz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fz-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Cz-Pz_beta1_scoh,sub-band coherence,beta1,pair,0.0,0,0.0
+Fp1-Fp2_beta2_scoh,sub-band coherence,beta2,pair,0.00023360494136189422,1,0.0
+Fp1-F3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp1-F4_beta2_scoh,sub-band coherence,beta2,pair,0.00123744960486268,3,0.0
+Fp1-C3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp1-C4_beta2_scoh,sub-band coherence,beta2,pair,0.0011958467851703365,4,0.0027295600157231092
+Fp1-P3_beta2_scoh,sub-band coherence,beta2,pair,0.0,1,0.0
+Fp1-P4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp1-O1_beta2_scoh,sub-band coherence,beta2,pair,0.0012189263943582773,1,0.0
+Fp1-O2_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp1-F7_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp1-F8_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp1-T3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp1-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp1-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp1-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp1-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp1-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp1-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-F3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-F4_beta2_scoh,sub-band coherence,beta2,pair,0.0002564522243725757,1,0.0
+Fp2-C3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-C4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-P3_beta2_scoh,sub-band coherence,beta2,pair,5.2163610234856606e-05,1,0.0
+Fp2-P4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-O1_beta2_scoh,sub-band coherence,beta2,pair,0.0,1,0.0
+Fp2-O2_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-F7_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-F8_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-T3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fp2-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-F4_beta2_scoh,sub-band coherence,beta2,pair,0.0,1,0.0
+F3-C3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-C4_beta2_scoh,sub-band coherence,beta2,pair,8.395657641813159e-05,1,0.0
+F3-P3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-P4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-O1_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-O2_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-F7_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-F8_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-T3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F3-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F4-C3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F4-C4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F4-P3_beta2_scoh,sub-band coherence,beta2,pair,0.00043972458903832984,4,0.00019205881108064204
+F4-P4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F4-O1_beta2_scoh,sub-band coherence,beta2,pair,0.0022342143881057077,4,0.004948993679136038
+F4-O2_beta2_scoh,sub-band coherence,beta2,pair,0.0,1,0.0
+F4-F7_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F4-F8_beta2_scoh,sub-band coherence,beta2,pair,0.0005812776119758686,1,0.0
+F4-T3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F4-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F4-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0,2,0.0
+F4-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F4-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0002442250649134318,4,0.0
+F4-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F4-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0006906591103567431,4,0.0
+C3-C4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C3-P3_beta2_scoh,sub-band coherence,beta2,pair,0.0014865737175568938,3,0.004234812688082457
+C3-P4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C3-O1_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C3-O2_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C3-F7_beta2_scoh,sub-band coherence,beta2,pair,0.00015220746475582322,1,0.0
+C3-F8_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C3-T3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C3-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C3-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0011727281380444765,2,0.004912561271339655
+C3-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,1,0.0
+C3-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C3-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C3-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C4-P3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C4-P4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C4-O1_beta2_scoh,sub-band coherence,beta2,pair,8.437770763218093e-05,4,0.0
+C4-O2_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C4-F7_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C4-F8_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C4-T3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C4-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C4-T5_beta2_scoh,sub-band coherence,beta2,pair,6.566774391103536e-05,4,0.0
+C4-T6_beta2_scoh,sub-band coherence,beta2,pair,0.00035698302478219074,2,0.0
+C4-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C4-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+C4-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.002843489870429039,5,0.003592774271965027
+P3-P4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P3-O1_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P3-O2_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P3-F7_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P3-F8_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P3-T3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P3-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P3-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P3-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P3-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0013882385877271493,1,0.0
+P3-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P3-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P4-O1_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P4-O2_beta2_scoh,sub-band coherence,beta2,pair,0.00941056051912407,5,0.013288103975355625
+P4-F7_beta2_scoh,sub-band coherence,beta2,pair,0.0,1,0.0
+P4-F8_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P4-T3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P4-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P4-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P4-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0001550700884157171,2,0.0
+P4-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P4-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+P4-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O1-O2_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O1-F7_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O1-F8_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O1-T3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O1-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O1-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O1-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O1-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O1-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0027356824139133096,4,0.0035434062592685223
+O1-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O2-F7_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O2-F8_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O2-T3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O2-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O2-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O2-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O2-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+O2-Cz_beta2_scoh,sub-band coherence,beta2,pair,3.050363496489202e-05,4,0.0
+O2-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,1,0.0
+F7-F8_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F7-T3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F7-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F7-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F7-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F7-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F7-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F7-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F8-T3_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F8-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F8-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F8-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F8-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F8-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+F8-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T3-T4_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T3-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T3-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T3-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T3-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T3-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T4-T5_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T4-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T4-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T4-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T4-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T5-T6_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T5-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T5-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,1,0.0
+T5-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T6-Fz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T6-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+T6-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fz-Cz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Fz-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0
+Cz-Pz_beta2_scoh,sub-band coherence,beta2,pair,0.0,0,0.0

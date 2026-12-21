@@ -1,0 +1,8 @@
+check,n,value
+AUC within sex=F,AD 24 / CN 11,0.9431818181818181
+AUC within sex=M,AD 12 / CN 18,0.9185185185185185
+"Spearman rho, p_ad vs age, within AD",36,-0.07605552896526686
+"Spearman rho, p_ad vs age, within CN",29,0.07187876349593547
+"Spearman rho, p_ad vs MMSE, within AD (lower MMSE = more severe)",36,0.0035454179519815187
+"AUC, all 65 participants",65,0.9302681992337165
+"AUC, excluding 5 flagged participants",60,0.9278280542986425
